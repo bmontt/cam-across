@@ -48,11 +48,12 @@ export function neighbours(date, { first, last }) {
 /**
  * The latest day whose puzzle is open.
  * @param {string} today YYYY-MM-DD, from nyToday()
- * @param {{ last: string, preview?: boolean }} range `last` is the last day that has a puzzle; `preview` opens them all
- * @returns {string} today, or `last` when the puzzles end sooner or preview is on
+ * @param {{ first: string, last: string, preview?: boolean }} range the first and the last day that has a puzzle; `preview` opens them all
+ * @returns {string} today; `first` before the puzzles start (the first puzzle is open early); `last` when they end sooner or preview is on
  */
-export function latestOpen(today, { last, preview = false }) {
-  return preview || last < today ? last : today;
+export function latestOpen(today, { first, last, preview = false }) {
+  if (preview || last < today) return last;
+  return today < first ? first : today;
 }
 
 /**

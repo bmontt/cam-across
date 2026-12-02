@@ -52,22 +52,21 @@ async function start() {
   const today = nyToday();
   const preview = previewMode();
   const asked = new URLSearchParams(location.search).get('date');
-  let date = /^\d{4}-\d{2}-\d{2}$/.test(asked || '') ? asked : today;
-  if (!asked && date > manifest.last) date = manifest.last;
+  range = { first: manifest.launch, last: manifest.last, preview };
+  limit = latestOpen(today, range);
+  // without a date in the address: today's puzzle, the first one before the puzzles start, the last one after they end
+  const date = /^\d{4}-\d{2}-\d{2}$/.test(asked || '') ? asked : latestOpen(today, { ...range, preview: false });
 
   usePalette(date);
-  if (date < manifest.launch || date > manifest.last) {
-    if (date < manifest.launch && !asked) return locked(manifest.launch, 'The first puzzle');
-    $('dateline').innerHTML = `No puzzle for this date. Puzzles run from ${longDate(manifest.launch)} to ${longDate(manifest.last)}. <a href="/archive">Open the archive</a>`;
+  if (date < range.first || date > range.last) {
+    $('dateline').innerHTML = `No puzzle for this date. Puzzles run from ${longDate(range.first)} to ${longDate(range.last)}. <a href="/archive">Open the archive</a>`;
     return;
   }
-  if (date > today && !preview) return locked(date, 'This puzzle');
+  if (date > limit) return locked(date, 'This puzzle');
 
   const res = await fetch(`/puzzles/${date}.json`);
   if (!res.ok) throw new Error(`puzzle ${date} missing`);
   P = await res.json();
-  range = { first: manifest.launch, last: manifest.last, preview };
-  limit = latestOpen(today, range);
   days = neighbours(P.date, { first: range.first, last: limit });
   palette = usePalette(P.date, P.mood);
   build();

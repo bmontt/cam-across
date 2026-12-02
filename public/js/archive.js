@@ -1,5 +1,5 @@
 // Calendar of every puzzle: solved state, and future dates locked with their date shown.
-import { nyToday, longDate, fmtTime } from './dates.js';
+import { nyToday, longDate, fmtTime, latestOpen } from './dates.js';
 import { store, previewMode, solvedMap } from './store.js';
 import { initPage, loadManifest } from './page.js';
 import { usePalette } from './theme.js';
@@ -64,14 +64,14 @@ function showStats(solved, context) {
 
 loadManifest().then((manifest) => {
   const today = nyToday();
-  const preview = previewMode();
+  const limit = latestOpen(today, { first: manifest.launch, last: manifest.last, preview: previewMode() }); // the last open day
   const dark = document.documentElement.dataset.theme === 'dark';
   const solved = solvedMap();
   const byDate = new Map(manifest.puzzles.map((p) => [p.date, p]));
   usePalette(today, byDate.get(today)?.mood ?? null);
   showStats(solved, {
     today,
-    open: manifest.puzzles.filter((p) => preview || p.date <= today).length,
+    open: manifest.puzzles.filter((p) => p.date <= limit).length,
     labels: Object.fromEntries(manifest.puzzles.map((p) => [p.date, p.label])),
   });
   card.hidden = false;
@@ -92,7 +92,7 @@ loadManifest().then((manifest) => {
     for (let d = 1; d <= days; d++) {
       const date = `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
       const p = byDate.get(date);
-      const open = p && (date <= today || preview);
+      const open = p && date <= limit;
       const cell = document.createElement(open ? 'a' : 'span');
       cell.className = 'day';
       cell.textContent = d;

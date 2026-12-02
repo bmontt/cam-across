@@ -117,10 +117,12 @@ test('the days next to a date stop at the first and the last open puzzle', () =>
   assert.deepEqual(neighbours('2027-01-02', range), { prev: '2027-01-01', next: null });
 });
 
-test('latestOpen is today, unless the puzzles end sooner or preview is on', () => {
-  assert.equal(latestOpen('2026-12-27', { last: '2027-12-24' }), '2026-12-27');
-  assert.equal(latestOpen('2028-01-01', { last: '2027-12-24' }), '2027-12-24');
-  assert.equal(latestOpen('2026-12-27', { last: '2027-12-24', preview: true }), '2027-12-24');
+test('latestOpen is today; the first puzzle before the start; the last one after the end or in preview', () => {
+  const range = { first: '2026-12-25', last: '2027-12-24' };
+  assert.equal(latestOpen('2026-12-27', range), '2026-12-27');
+  assert.equal(latestOpen('2026-12-01', range), '2026-12-25');
+  assert.equal(latestOpen('2028-01-01', range), '2027-12-24');
+  assert.equal(latestOpen('2026-12-27', { ...range, preview: true }), '2027-12-24');
 });
 
 test('newPuzzle offers the new day only to a page that shows the latest puzzle', () => {
