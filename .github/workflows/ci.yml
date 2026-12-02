@@ -1,0 +1,19 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # lint for unseeded randomness, then unit, property, determinism and bank-version tests
+      - name: Lint and unit tests
+        run: npm test
+      # second machine check: every committed puzzle must equal a fresh generation, byte for byte
+      - name: Verify all puzzles regenerate identically
+        run: npm run build
+      # load, type, solve and navigate the real site in headless Chrome (ubuntu-latest ships google-chrome)
+      - name: Browser smoke test
+        run: npm run smoke -- --require-chrome
