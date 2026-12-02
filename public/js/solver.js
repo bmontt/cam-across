@@ -271,7 +271,11 @@ function paint(i) {
 /** The previous-day and next-day links (the toolbar's and the More menu's), and the short date between them. */
 function paintDays() {
   const short = longDate(P.date, { weekday: 'short', month: 'short', day: 'numeric' });
-  $('dayShort').textContent = short;
+  const [weekday, monthDay] = short.split(', ');
+  const wd = document.createElement('span'); // a narrow phone shows the month and the day only
+  wd.className = 'wd';
+  wd.textContent = `${weekday}, `;
+  $('dayShort').replaceChildren(wd, monthDay);
   $('menuDay').textContent = short;
   for (const [ids, to, label] of [[['prevDay', 'menuPrev'], days.prev, 'Previous day'], [['nextDay', 'menuNext'], days.next, 'Next day']]) {
     for (const a of ids.map($)) {

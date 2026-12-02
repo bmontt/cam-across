@@ -320,16 +320,26 @@ body.touch .kbd { display: grid; grid-template-columns: minmax(0, 1fr); }
   body.touch .clues { display: none; }
 }
 
-/* ── narrow phones: the timer stays on the top row, the menus move to the row of the logo's M ── */
+/* ── narrow phones: two lines. The day sits on the logo's top row, between the logo and the buttons; the timer and the menus share one taller line beside the logo's tail ── */
 @media (max-width: 479px) {
   .toolbar { display: contents; }
-  .tl { grid-area: 1 / 2; justify-self: end; margin-right: calc(var(--t) + 2 * var(--g)); }
-  /* a phone shows the date between the chevrons: the top row has no room for it, so the day control takes the row under the timer and Pause */
-  body.touch .tl { grid-area: 1 / 2 / 3 / 3; justify-self: start; margin: 0 0 0 8px; display: grid; grid-template-columns: auto auto 1fr; grid-template-rows: var(--t) var(--t); align-content: start; }
-  body.touch .tl .days { grid-area: 2 / 1 / 3 / 4; justify-self: start; }
-  .tr { grid-area: 3 / 2 / 4 / 4; justify-self: end; }
-  .toolbar .text { padding: 0 7px; font-size: 15px; }
-  .timer { font-size: 15px; }
+  .tl { grid-area: 1 / 2 / 4 / 3; min-width: 0; display: grid; grid-template-columns: auto auto minmax(0, 1fr); grid-template-rows: var(--t) minmax(0, 1fr); gap: var(--g) 2px; align-items: center; }
+  .tl .days { grid-area: 1 / 1 / 2 / 4; justify-self: center; align-items: center; height: var(--t); }
+  .tl .days .icon { width: 26px; }
+  .days .dayof { padding: 0 2px; }
+  .days .wd { display: none; }
+  /* the line starts under the logo's black square, one gap after the tail */
+  .tl :is(.timer, button) { position: relative; left: calc(-3 * (var(--t) + var(--g)) + 10px); }
+  .tl .timer { grid-area: 2 / 1; min-width: 0; font-size: 17px; }
+  .tl > button { grid-area: 2 / 2; }
+  .tr { grid-area: 2 / 2 / 4 / 4; justify-self: end; align-self: center; gap: 2px; }
+  .toolbar :is(.tl > button, .menu > .icon) { width: 32px; height: 32px; border-radius: 6px; }
+  .toolbar .text { height: 32px; padding: 0 9px; border-radius: 6px; font-size: 16px; }
+@media (max-width: 349px) {
+  .toolbar .text { padding: 0 5px; font-size: 15px; }
+  .tl .timer { font-size: 15px; }
+  .toolbar :is(.tl > button, .menu > .icon) { width: 26px; }
+  .tl .days .icon { width: 20px; }
 }
 
 /* ── phones: the grid centred, one dock (crossing clue, clue, keys) ── */
