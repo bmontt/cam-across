@@ -100,6 +100,7 @@ test('only a machine\'s own address counts as a development host', () => {
 // ── the service worker ──
 
 const swSource = read('sw.js');
+const SHELL_CACHE = `cam-across-shell-${/const VERSION = (\d+)/.exec(swSource)[1]}`;
 
 /** Every file the three pages load at start: their styles, scripts and manifest, the scripts' static imports, and the scenes. */
 function shellFromDisk() {
@@ -229,7 +230,7 @@ test('a page is kept by its path, so any ?date= opens the kept page offline', as
   sw.net.online = false;
   const res = await sw.fire('fetch', sw.get('/?date=2027-03-01', 'navigate'));
   assert.equal(await res.text(), 'network:https://cam.test/?date=2026-12-25&preview=on&sw=on');
-  assert.equal([...sw.stores.get('cam-across-shell-1').keys()].join(), 'https://cam.test/');
+  assert.equal([...sw.stores.get(SHELL_CACHE).keys()].join(), 'https://cam.test/');
 });
 
 test('a failed answer is passed on and not kept', async () => {
@@ -237,13 +238,14 @@ test('a failed answer is passed on and not kept', async () => {
   sw.net.status = 404;
   const res = await sw.fire('fetch', sw.get('/nowhere'));
   assert.equal(res.status, 404);
-  assert.equal(await (await sw.open('cam-across-shell-1')).match('/nowhere'), undefined);
+  assert.equal(await (await sw.open(SHELL_CACHE)).match('/nowhere'), undefined);
 });
 
-test('the worker leaves other methods and other sites alone', async () => {
+test('the worker leaves other methods, other sites and the functions of /api alone', async () => {
   const sw = worker();
   assert.equal(await sw.fire('fetch', { request: { ...sw.get('/x').request, method: 'POST' } }), undefined);
   assert.equal(await sw.fire('fetch', sw.get('https://elsewhere.test/x')), undefined);
+  for (const api of ['/api/config', '/api/progress', '/api/session']) assert.equal(await sw.fire('fetch', sw.get(api)), undefined, `${api} goes to the network, uncached`);
   assert.equal(await sw.fire('fetch', { request: { ...sw.get('/x').request, headers: { has: (n) => n === 'range' } } }), undefined);
 });
 
@@ -253,14 +255,14 @@ test('install keeps the whole shell, fetched fresh', async () => {
   const listed = Function(`return (${/const SHELL = (\[[\s\S]*?\n\]);/.exec(swSource)[1]});`)();
   assert.equal(sw.calls.length, listed.length);
   assert.ok(sw.calls.every((r) => r.cache === 'reload'));
-  assert.equal(sw.stores.get('cam-across-shell-1').size, listed.length);
+  assert.equal(sw.stores.get(SHELL_CACHE).size, listed.length);
 });
 
 test('activate removes old shells and keeps the current shell and every puzzle', async () => {
   const sw = worker();
-  for (const name of ['cam-across-shell-0', 'cam-across-shell-1', 'cam-across-puzzles', 'other-app']) await sw.open(name);
+  for (const name of ['cam-across-shell-0', SHELL_CACHE, 'cam-across-puzzles', 'other-app']) await sw.open(name);
   await sw.fire('activate', {});
-  assert.deepEqual([...sw.stores.keys()].sort(), ['cam-across-puzzles', 'cam-across-shell-1', 'other-app']);
+  assert.deepEqual([...sw.stores.keys()].sort(), ['cam-across-puzzles', SHELL_CACHE, 'other-app']);
 });
 
 test('the page can ask the worker to keep puzzles; only puzzle files are kept, and kept ones are not fetched again', async () => {

@@ -6,6 +6,7 @@ import { usePalette } from './theme.js';
 import { holidayFor, paletteFor } from './palette.js';
 import { assemble } from './ascii.js';
 import { summarize } from './stats.js';
+import { startAccount, accountRow } from './account.js';
 
 initPage();
 const el = document.getElementById('months');
@@ -29,7 +30,7 @@ function showStats(solved, context) {
     const a = node('a', '', 'today\u2019s puzzle');
     a.href = '/';
     p.append(a, ' and your numbers start here.');
-    card.append(p);
+    card.append(p, accountRow());
     return;
   }
   const time = (secs) => (secs === null ? '\u2013' : fmtTime(secs));
@@ -60,6 +61,16 @@ function showStats(solved, context) {
     by.append(node('p', 'stat-h', 'Average time by difficulty'), rows);
     card.append(by);
   }
+  card.append(accountRow());
+}
+
+/** A day's mark: solved, started (it has a saved state) or open, and the title that says so. */
+function paintDay(cell, solved) {
+  const done = !!solved[cell.dataset.date];
+  const started = !done && !!store.get(`p:${cell.dataset.date}`, null);
+  cell.classList.toggle('solved', done);
+  cell.classList.toggle('started', started);
+  cell.title = cell.dataset.label + (done ? ' \u00b7 solved' : started ? ' \u00b7 started' : '');
 }
 
 loadManifest().then((manifest) => {
@@ -69,11 +80,12 @@ loadManifest().then((manifest) => {
   const solved = solvedMap();
   const byDate = new Map(manifest.puzzles.map((p) => [p.date, p]));
   usePalette(today, byDate.get(today)?.mood ?? null);
-  showStats(solved, {
+  const context = {
     today,
     open: manifest.puzzles.filter((p) => p.date <= limit).length,
     labels: Object.fromEntries(manifest.puzzles.map((p) => [p.date, p.label])),
-  });
+  };
+  showStats(solved, context);
   card.hidden = false;
   el.textContent = '';
   let [y, m] = manifest.launch.split('-').map(Number);
@@ -107,10 +119,9 @@ loadManifest().then((manifest) => {
         }
         if (open) {
           cell.href = `/?date=${date}`;
-          let state = '';
-          if (solved[date]) { cell.classList.add('solved'); state = ' · solved'; }
-          else if (store.get(`p:${date}`, null)) { cell.classList.add('started'); state = ' · started'; }
-          cell.title = label + state;
+          cell.dataset.date = date;
+          cell.dataset.label = label;
+          paintDay(cell, solved);
         } else {
           cell.classList.add('locked');
           cell.title = `Comes out on ${longDate(date)}`;
@@ -125,4 +136,10 @@ loadManifest().then((manifest) => {
     if (++m > 12) { m = 1; y++; }
   }
   assemble(document.body, { ms: 950, origin: [0.5, 0.2] }); // the page minus the header; takes over a page hand-off
+  // a sync that brought progress from another device: the numbers and the marks follow it
+  startAccount({ first: manifest.launch, last: manifest.last }, () => {
+    const now = solvedMap();
+    showStats(now, context);
+    for (const cell of el.querySelectorAll('.day[data-date]')) paintDay(cell, now);
+  });
 }).catch(() => { el.textContent = 'The archive did not load. Check the connection, then load the page again.'; });

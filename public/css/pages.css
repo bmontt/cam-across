@@ -18,6 +18,12 @@
 .stats .stat-row .stat-t { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
 .stat-track { height: 10px; border-radius: 5px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--tline); overflow: hidden; }
 .stat-track i { display: block; height: 100%; border-radius: 5px; background: var(--hl-cell); box-shadow: inset 0 0 0 1px var(--accent); }
+/* the account row: what signing in does, or how the sync stands, and its button */
+.stats .stats-account { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.stats .stats-account[hidden] { display: none; }
+.stats-account span { min-width: 0; line-height: 1.25; }
+.stats-account .text { flex: none; padding: 6px 10px; font-size: 14px; font-weight: 600; color: var(--fg); }
+.stats.empty .stats-account { margin-top: 10px; }
 @media (min-width: 761px) {
   .stats:not(:has(.stat-by)) { grid-template-columns: minmax(0, 1fr); }
   .stats:not(:has(.stat-by)) .stat-tiles { grid-template-columns: repeat(6, minmax(0, 1fr)); }

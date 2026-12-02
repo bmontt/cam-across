@@ -1,12 +1,13 @@
 // The service worker: the site opens offline, and a change that is deployed reaches the next load.
 // Every same-site request goes to the network first, with a revalidation of the browser's own cache, and
 // falls back to the copy kept here when the network fails or takes longer than SLOW_MS. Nothing is
-// served stale while the network answers, so a new day or a new file is never hidden.
+// served stale while the network answers, so a new day or a new file is never hidden. The functions
+// under /api are not touched: they are never cached and have no fallback.
 // Two caches: the shell (pages, styles, scripts; replaced when VERSION changes) and the puzzles
 // (kept for good, so a puzzle that was opened once stays openable). test/site.test.js checks SHELL
 // against the files the pages load.
 
-const VERSION = 1; // bump to throw away the cached shell
+const VERSION = 2; // bump to throw away the cached shell
 const SHELL_CACHE = `cam-across-shell-${VERSION}`;
 const PUZZLE_CACHE = 'cam-across-puzzles';
 const SLOW_MS = 4000;
@@ -17,9 +18,9 @@ const PUZZLE_URL = /^\/puzzles\/(\d{4}-\d{2}-\d{2}|manifest)\.json$/;
 const SHELL = [
   '/', '/archive', '/about', '/manifest.webmanifest',
   '/css/about.css', '/css/pages.css', '/css/rail.css', '/css/site.css', '/css/transitions.css',
-  '/js/about.js', '/js/accessories.js', '/js/ambient-field-2d.js', '/js/ambient-field.js', '/js/ambient.js', '/js/archive.js',
+  '/js/about.js', '/js/accessories.js', '/js/account.js', '/js/ambient-field-2d.js', '/js/ambient-field.js', '/js/ambient.js', '/js/archive.js',
   '/js/ascii.js', '/js/boot.js', '/js/celebrate.js', '/js/dates.js', '/js/game.js', '/js/page.js', '/js/palette.js',
-  '/js/rail.js', '/js/solver.js', '/js/stats.js', '/js/store.js', '/js/theme.js', '/js/transitions.js', '/js/ui.js',
+  '/js/rail.js', '/js/solver.js', '/js/stats.js', '/js/store.js', '/js/sync.js', '/js/theme.js', '/js/transitions.js', '/js/ui.js',
   '/js/scenes/christmas-eve.js', '/js/scenes/christmas.js', '/js/scenes/columbus-day.js', '/js/scenes/day-clay.js',
   '/js/scenes/day-copper.js', '/js/scenes/day-harbor.js', '/js/scenes/day-indigo.js', '/js/scenes/day-lavender.js',
   '/js/scenes/day-moss.js', '/js/scenes/day-ochre.js', '/js/scenes/day-pine.js', '/js/scenes/day-plum.js',
@@ -96,7 +97,7 @@ self.addEventListener('activate', (event) => event.waitUntil(
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   const url = new URL(request.url);
-  if (request.method !== 'GET' || url.origin !== self.location.origin || request.headers.has('range')) return;
+  if (request.method !== 'GET' || url.origin !== self.location.origin || request.headers.has('range') || url.pathname.startsWith('/api/')) return; // the functions of api/ always go to the network
   event.respondWith(networkFirst(event, url));
 });
 

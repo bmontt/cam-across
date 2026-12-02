@@ -7,6 +7,7 @@ import { initPage, loadManifest } from './page.js';
 import { usePalette } from './theme.js';
 import { holidayFor } from './palette.js';
 import { createRail } from './rail.js';
+import { startAccount, noteChange, noteSolve } from './account.js';
 import { assemble, dissolve, decode, reduced } from './ascii.js';
 import { celebrate, openCard } from './celebrate.js';
 import { WRONG, REVEALED, WAS_WRONG, buildModel, entryAt as entryIndex, turn, isFull, stepCell, nextEntry as nextIndex, landingCell, scopeCells, gridState, helpText, shareText, cellLabel, clueSpeech } from './game.js';
@@ -40,6 +41,7 @@ let limit = '';        // the latest open day, as of the last look at the date
 let spoken = -1;       // the entry whose clue was announced last
 let speaking = false;  // announcements start once the board is built
 let cardFrom = null;   // what had focus before the result card opened
+let edited = false;    // the person changed the grid since the page loaded: a sync does not replace it
 
 initPage();
 start().catch((err) => {
@@ -77,10 +79,8 @@ function locked(date, what) {
 }
 
 // ── state ────────────────────────────────────────────────────────────────────
-function build() {
-  model = buildModel(P);
-  ({ cells, entries } = model);
-
+/** Take the letters, the marks and the progress from the saved state of this puzzle; a puzzle with none starts empty. */
+function readSaved() {
   const saved = store.get(`p:${P.date}`, null);
   letters = cells.map(() => '');
   flags = cells.map(() => 0);
@@ -90,6 +90,13 @@ function build() {
     flags = [...saved.flags].map(Number);
     prog = { secs: saved.secs || 0, solved: !!saved.solved, checks: saved.checks || 0, reveals: saved.reveals || 0 };
   }
+}
+
+function build() {
+  model = buildModel(P);
+  ({ cells, entries } = model);
+
+  readSaved();
 
   render();
   syncTimerUi();
@@ -103,6 +110,15 @@ function build() {
   fitAll();
   assemble(document.body, { ms: 1000, origin: [0.32, 0.45] }); // the page minus the header; takes over a page hand-off
   emit('load', { date: P.date, size: model.size, weekday: P.weekday, solved: prog.solved });
+  startAccount(range, adoptSynced);
+}
+
+/** A sync changed saved puzzles: show the open one again, unless the person has changed it since the page loaded. */
+function adoptSynced(dates) {
+  if (!P || edited || !dates.includes(P.date)) return;
+  readSaved();
+  afterBulkChange();
+  announce(prog.solved ? 'This puzzle was solved on another device' : 'This puzzle was updated from another device');
 }
 
 // ── one line of text everywhere ──────────────────────────────────────────────
@@ -134,12 +150,24 @@ function fitAll() {
   if (entries.length) { fitClueList(); fitClueBar(); }
 }
 
+/**
+ * Save the open puzzle. `updated` moves only when the letters or the help changed (the clock saves
+ * every second), and a puzzle that is still empty has none, so opening a puzzle never beats progress
+ * made on another device.
+ */
 function save() {
-  store.set(`p:${P.date}`, {
+  const state = {
     letters: letters.map((x) => x || '.').join(''),
     flags: flags.join(''),
     secs: prog.secs, solved: prog.solved, checks: prog.checks, reveals: prog.reveals,
-  });
+  };
+  const kept = store.get(`p:${P.date}`, null);
+  const before = kept ?? { letters: '.'.repeat(cells.length), flags: '0'.repeat(cells.length), solved: false, checks: 0, reveals: 0 };
+  const changed = ['letters', 'flags', 'solved', 'checks', 'reveals'].some((key) => before[key] !== state[key]);
+  store.set(`p:${P.date}`, { ...state, updated: changed ? Date.now() : kept?.updated ?? 0 });
+  if (!changed) return;
+  edited = true;
+  noteChange();
 }
 
 // ── render ───────────────────────────────────────────────────────────────────
@@ -527,6 +555,7 @@ function checkDone() {
     solved[P.date] = { on: nyToday(), secs: prog.secs, clean };
     store.set('solved', solved);
   }
+  noteSolve();
   // the fastest solve with no help; the card says when this one beats it
   const best = store.get('best', null);
   newBest = clean && best !== null && prog.secs < best;

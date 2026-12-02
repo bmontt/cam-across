@@ -263,6 +263,19 @@ body.paused :is(.cluelist .clue, .cluelist .pat, .cluebar .inner, .crossline) { 
 .primary { background: var(--go); color: var(--on-go); border: 0; }
 .secondary { background: none; border: 1px solid var(--line); color: var(--fg); }
 
+/* ── account window: the card, with its lines allowed to wrap and its buttons in a column ── */
+.account h2 { white-space: normal; overflow-wrap: anywhere; padding-inline: 28px; }
+.account .muted { margin-top: 6px; white-space: normal; text-wrap: balance; }
+.account-slot { display: grid; place-items: center; margin-top: 16px; }
+.account-slot:empty, .account-note:empty, .account-problem:empty { display: none; }
+.account-google { display: grid; place-items: center; min-height: 44px; }
+.account-note, .account-problem { margin: 14px 0 0; font-size: 14px; text-wrap: balance; }
+.account-note { color: var(--muted); }
+.account-problem { color: var(--wrong); }
+.account .actions { flex-direction: column; width: min(260px, 100%); margin-inline: auto; }
+.account .actions > :is(.primary, .secondary) { flex: none; max-width: none; }
+.account .actions > :disabled { opacity: 0.55; cursor: default; }
+
 .toast { white-space: nowrap; position: fixed; left: 50%; top: calc(var(--bar-h) + 8px); transform: translateX(-50%); z-index: 70; background: var(--fg); color: var(--bg); padding: 10px 16px; border-radius: 8px; font-size: 15px; display: none; gap: 12px; align-items: center; max-width: calc(100vw - 24px); }
 .toast.show { display: flex; }
 /* a note that stays until it is dismissed: a new puzzle is out; a toast moves under it */
