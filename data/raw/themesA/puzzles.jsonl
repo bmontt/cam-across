@@ -1,0 +1,80 @@
+{"a":"ANAGRAMS","t":1,"k":"word","c":["LISTEN and SILENT, e.g.","Rearrangements signaled by 'mixed' or 'wild' in cryptic crossword clues"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"SCRABBLE","t":1,"k":"proper","c":["Board game with 100 lettered tiles","Alfred Butts's word game, once called Criss-Crosswords"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"ACROSTIC","t":2,"k":"word","c":["Puzzle or poem whose first letters spell a message","Quotation puzzle solved by transferring clue answers into a grid"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CRYPTICS","t":3,"k":"word","c":["British-style crosswords with wordplay in every clue","Puzzles whose clues each hide a definition and a second route to the answer"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"WORDPLAY","t":1,"k":"word","c":["Puns, anagrams and the like","2006 documentary about Will Shortz and crossword tournament solvers"],"tags":["puzzles","film"],"theme":"puzzles"}
+{"a":"PANGRAMS","t":3,"k":"word","c":["Sentences using every letter of the alphabet","Top finds in the Spelling Bee game, using all seven letters"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"NONOGRAM","t":4,"k":"word","c":["Picture logic puzzle solved with number clues along its rows and columns","Picross puzzle, generically"],"tags":["puzzles","mathcs"],"theme":"puzzles"}
+{"a":"CHARADES","t":1,"k":"word","c":["Party guessing game of acting out phrases","Cryptic crossword clues built by stringing parts together, like CAR + PET"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"REVERSAL","t":3,"k":"word","c":["Cryptic crossword clue type signaled by 'back' or 'returning'","What turns STRESSED into DESSERTS, in wordplay terms"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"DELETION","t":3,"k":"word","c":["Cryptic crossword clue type signaled by 'heartless' or 'endless'","Wordplay operation that turns FRIEND into FIEND"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"XIMENEAN","t":5,"k":"word","c":["Like cryptic crossword clues that follow strict fair-play rules","Adjective from the pen name of setter D. S. Macnutt, describing rigorously sound cryptic cluing"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"LIPOGRAM","t":4,"k":"word","c":["Wordplay feat: a text that deliberately avoids one letter","'Gadsby,' a 1939 novel without the letter E, is a famous one"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"BOSWORDS","t":5,"k":"proper","c":["Crossword tournament and online league based in the capital of Massachusetts","Puzzle competition whose punny name nods to Beantown"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"TAUTONYM","t":5,"k":"word","c":["Term made of two identical halves, like MURMUR, to wordplay fans","TARTAR or COUSCOUS, in recreational linguistics"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"ANAGRIND","t":5,"k":"word","c":["Cryptic solver's slang for a signal like 'scrambled' or 'drunk'","Blend coined by cryptic crossword fans for the part of a clue that calls for letter-mixing"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"DOUBLETS","t":4,"k":"word","c":["Lewis Carroll's name for the word ladder puzzle","Puzzle introduced in Vanity Fair in 1879 that turns HEAD into TAIL"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"SCRAMBLE","t":1,"k":"word","c":["Mix up, as the letters in a Jumble puzzle","Do the Jumble setter's job"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"QUEUEING","t":3,"k":"word","c":["Wordplay-trivia favorite with five vowels in a row","Lining up, in a British spelling prized by word buffs for its vowel streak"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CROSSWORD","t":1,"k":"word","c":["Daily newspaper grid with Across and Down clues","Diversion that debuted in the New York World on December 21, 1913"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"HOMOPHONE","t":2,"k":"word","c":["Sound-alike, such as KNIGHT for NIGHT","Cryptic crossword clue type signaled by 'we hear' or 'on the radio'"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CONTAINER","t":3,"k":"word","c":["Cryptic crossword clue type in which one part goes inside another","Wordplay device signaled by 'swallowing' or 'around' in a cryptic"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CONUNDRUM","t":2,"k":"word","c":["Riddle whose answer involves a pun","Nine-letter anagram that ends each episode of Britain's 'Countdown'"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"TOMSWIFTY","t":4,"k":"phrase","c":["Pun such as 'I need a pencil sharpener,' he said bluntly","Adverbial wordplay named for a boys' adventure hero"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CODENAMES","t":2,"k":"proper","c":["Party game in which spymasters give one-word clues","2016 Spiel des Jahres winner about linking words on a 5x5 grid"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"BLANKTILE","t":2,"k":"phrase","c":["Wild piece worth zero points in Scrabble","One of two in a Scrabble bag that can stand for any letter"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"WORDCROSS","t":4,"k":"word","c":["Original name of Arthur Wynne's 1913 newspaper puzzle","Title of the first Arthur Wynne grid puzzle, before its two halves swapped places"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CONTRONYM","t":4,"k":"word","c":["Term that is its own opposite, like CLEAVE or SANCTION","DUST or OVERSIGHT, to a wordplay fan"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"PUZZLEBOX","t":2,"k":"phrase","c":["Trick container that opens only after a sequence of hidden moves","Japanese himitsu-bako, e.g."],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"WORDSMITH","t":2,"k":"word","c":["Person skilled with language, like a crossword clue writer","Crossword constructor or punster, by craft"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"LOGOPHILE","t":4,"k":"word","c":["Lover of language, as many a crossword fan is","Word nerd, more formally"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"ANSWERKEY","t":1,"k":"phrase","c":["Solution page at the back of a puzzle book","What a stumped crossword solver may peek at"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"ODDONEOUT","t":2,"k":"phrase","c":["Classic puzzle: find the item that doesn't belong","What the solver of a 'which doesn't fit?' brainteaser seeks"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"PENTOMINO","t":4,"k":"word","c":["Five-square tile in a classic packing puzzle","One of 12 puzzle shapes named by mathematician Solomon Golomb"],"tags":["puzzles","mathcs"],"theme":"puzzles"}
+{"a":"INDICATOR","t":3,"k":"word","c":["Signal in a cryptic crossword clue, like 'broken' for an anagram","'Oddly' or 'initially,' in a cryptic crossword"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"FACETIOUS","t":3,"k":"word","c":["Wordplay favorite containing A, E, I, O and U in order","Joking adjective prized by word buffs for its alphabetical vowels"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"STRENGTHS","t":2,"k":"word","c":["Nine-letter entry with only one vowel, in word-trivia lists","Fortes; also, a famously vowel-poor entry in wordplay records"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"PALINDROME","t":2,"k":"word","c":["Wordplay that reads the same backward, like RACECAR","'A man, a plan, a canal: Panama,' for one"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"SPOONERISM","t":3,"k":"word","c":["Swap of initial sounds, as in 'blushing crow' for 'crushing blow'","Wordplay named for an Oxford don, signaled in cryptic crosswords by 'the Reverend'"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"WILLSHORTZ","t":2,"k":"proper","c":["New York Times crossword editor since 1993","NPR puzzlemaster who founded the American Crossword Puzzle Tournament"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"MERLREAGLE","t":5,"k":"proper","c":["Pun-loving Sunday crossword constructor featured in 'Wordplay'","Puzzlemaker who voiced himself in a crossword-themed episode of 'The Simpsons'"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CRISSCROSS","t":3,"k":"word","c":["Puzzle in which listed words must be fitted into an interlocking grid","Fill-in puzzle type; also, the start of Scrabble's 1938 working title"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"WORDSEARCH","t":1,"k":"phrase","c":["Puzzle with a letter grid and a list of hidden terms","Circle-the-answers puzzle on many a kids' menu"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"RUBIKSCUBE","t":1,"k":"proper","c":["Colorful 3x3x3 twisty puzzle","Puzzle with over 43 quintillion arrangements, any of them solvable in 20 moves or fewer"],"tags":["puzzles","mathcs"],"theme":"puzzles"}
+{"a":"ESCAPEROOM","t":1,"k":"phrase","c":["Group activity of solving puzzles to get out before time expires","Locked-in puzzle outing, often with a 60-minute clock"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"HIDDENWORD","t":3,"k":"phrase","c":["Cryptic crossword clue type in which the answer sits inside consecutive letters of the clue","Wordplay device signaled by 'some' or 'part of' in a cryptic"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"LETTERBANK","t":5,"k":"phrase","c":["Wordplay type in which LENS can supply SENSELESSNESS","National Puzzlers' League term for a short word whose characters, reused freely, spell a longer one"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CRYPTOGRAM","t":2,"k":"word","c":["Puzzle in which each letter stands for another","Substitution-cipher quotation in a newspaper's puzzle section"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"WORDLADDER","t":3,"k":"phrase","c":["Puzzle that changes one letter per step, as COLD to CORD to CARD to WARD to WARM","Lewis Carroll's puzzle Doublets, by its modern name"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"WORDSQUARE","t":4,"k":"phrase","c":["Puzzle grid of letters reading the same across and down","The ancient Latin SATOR arrangement is a famous one, to wordplay historians"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"MONDEGREEN","t":4,"k":"word","c":["Misheard lyric or phrase, a favorite subject of wordplay fans","Wordplay term coined by Sylvia Wright from a 'Lady' who never existed in a Scottish ballad"],"tags":["puzzles","music"],"theme":"puzzles"}
+{"a":"MASTERMIND","t":2,"k":"proper","c":["Code-breaking puzzle game with colored pegs","Peg-based deduction game often cited as a forerunner of Wordle's feedback"],"tags":["puzzles","mathcs"],"theme":"puzzles"}
+{"a":"BOOKKEEPER","t":2,"k":"word","c":["Word-trivia staple with three consecutive double letters","Ledger worker whose title is a favorite of wordplay fans for its OO-KK-EE"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"TYPEWRITER","t":2,"k":"word","c":["Word famous among puzzle fans for using only the top row of a QWERTY keyboard","Ten-letter wordplay-trivia answer spelled with only the keys Q through P"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"REBUSPUZZLE","t":2,"k":"phrase","c":["Picture riddle in which images and letters stand for words","'Eye' + 'heart' + 'ewe,' e.g."],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"DIAGRAMLESS","t":4,"k":"word","c":["Crossword variety printed without its black squares","Kind of crossword in which the solver must deduce the grid pattern"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"LOGICPUZZLE","t":2,"k":"phrase","c":["Deduction challenge solved with a grid of X's and checks","'Who owns the zebra?' is a classic one"],"tags":["puzzles","mathcs"],"theme":"puzzles"}
+{"a":"SPELLINGBEE","t":1,"k":"proper","c":["New York Times word game played on a honeycomb of seven letters","Daily word hunt whose top regular rank is Genius"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CONNECTIONS","t":1,"k":"proper","c":["New York Times game of sorting 16 words into four groups","Daily puzzle edited by Wyna Liu, with a dreaded purple category"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"LETTERBOXED","t":3,"k":"proper","c":["New York Times word game played around the sides of a square","Daily word game in which consecutive picks can't come from the same side"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"BANANAGRAMS","t":2,"k":"proper","c":["Word game with tiles sold in a yellow fruit-shaped pouch","Word game in which players shout 'Split!' and 'Peel!'"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"ARTHURWYNNE","t":4,"k":"proper","c":["Inventor of the crossword puzzle","Liverpool-born editor whose 1913 diamond-shaped grid started a puzzle craze"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"PORTMANTEAU","t":3,"k":"word","c":["Blend word like BRUNCH or SMOG","Wordplay term that Humpty Dumpty explains to Alice"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"MALAPROPISM","t":3,"k":"word","c":["Comic misuse of a word, like 'dance a flamingo'","Verbal slip, beloved of wordplay fans, named for a character in Sheridan's 'The Rivals'"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"BRAINTEASER","t":1,"k":"word","c":["Tricky puzzle or riddle","Lateral-thinking puzzle, informally"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CURTAILMENT","t":5,"k":"word","c":["Wordplay in which a word loses its last letter, as PLANET to PLANE","Tail-dropping puzzle type in the National Puzzlers' League, counterpart to a beheadment"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"ENUMERATION","t":4,"k":"word","c":["Parenthetical letter count after a cryptic crossword clue, like (5,4)","What tells a cryptic solver the lengths of an answer's words"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"JIGSAWPUZZLE","t":1,"k":"phrase","c":["Picture cut into interlocking pieces for reassembly","Pastime that began as John Spilsbury's 'dissected maps' in the 1760s"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"TREASUREHUNT","t":1,"k":"phrase","c":["Puzzle-trail search for a hidden prize","Kit Williams's book 'Masquerade' launched a famous armchair one for a golden hare"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"ENIGMATOLOGY","t":4,"k":"word","c":["Study of puzzles, Will Shortz's self-designed college major","Indiana University degree subject unique to one 1974 graduate, a future crossword editor"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"KANGAROOWORD","t":5,"k":"phrase","c":["Term that carries a synonym inside it, as MASCULINE holds MALE","OBSERVE, with SEE in its pouch, to a wordplay fan"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"SUNDAYPUZZLE","t":2,"k":"phrase","c":["Big 21x21 crossword of the week","Weekly NPR word-game segment hosted by Will Shortz"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"SCAVENGERHUNT","t":1,"k":"phrase","c":["Team game of tracking down items from a list, a cousin of the puzzle hunt","The University of Chicago holds a famously elaborate four-day one each May"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"LOLLAPUZZOOLA","t":5,"k":"proper","c":["Crossword tournament held in New York City each August","Solving competition whose name riffs on a Chicago music festival"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"DOUBLECROSTIC","t":5,"k":"proper","c":["Elizabeth Kingsley's 1934 quotation puzzle","Saturday Review puzzle type that hides an author and title in the initials of its clue answers"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"MINICROSSWORD","t":2,"k":"phrase","c":["The New York Times's daily 5x5 puzzle","Bite-size daily grid launched by Joel Fagliano in 2014"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"TONGUETWISTER","t":1,"k":"phrase","c":["Wordplay like 'She sells seashells by the seashore'","Wordplay that's a real mouthful, like 'unique New York'?"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CRUCIVERBALIST","t":4,"k":"word","c":["Crossword enthusiast or constructor, formally","Latin-rooted label for one who lives for grids and clues"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"TRIPLEWORDSCORE","t":2,"k":"phrase","c":["Red square on a Scrabble board","Each corner of a Scrabble board holds one"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"UNCOPYRIGHTABLE","t":4,"k":"word","c":["15-letter adjective cited by wordplay fans for having no repeated letters","Like material in the public domain; also, a celebrated isogram among word buffs"],"tags":["puzzles"],"theme":"puzzles"}
+{"a":"CROSSWORDPUZZLE","t":1,"k":"phrase","c":["Black-and-white grid with Across and Down clues","What Arthur Wynne introduced to newspaper readers in 1913"],"tags":["puzzles"],"theme":"puzzles"}

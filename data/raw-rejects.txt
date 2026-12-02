@@ -1,0 +1,9 @@
+len4a/part01.jsonl:1 ABLE clue contains answer
+len4a/part05.jsonl:30 EVIL clue contains answer
+len4b/part03.jsonl:49 ITSY clue contains answer
+len4c/part01.jsonl:65 PITT clue contains answer
+len4c/part02.jsonl:76 ROOM clue contains answer
+len4c/part05.jsonl:76 WORD clue contains answer
+len4c/part05.jsonl:126 ZINE clue contains answer
+len5c/part05.jsonl:70 SHEET clue contains answer
+len5d/part01.jsonl:39 THERE clue contains answer

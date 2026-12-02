@@ -1,0 +1,94 @@
+{"a":"TABLETS","t":1,"k":"word","c":["iPads, e.g.","Pill forms"],"tags":[]}
+{"a":"TACKLED","t":1,"k":"word","c":["Brought down, in football","Took on, as a problem"],"tags":["sport"]}
+{"a":"TADPOLE","t":2,"k":"word","c":["Baby frog","Future croaker"],"tags":["science"]}
+{"a":"TANGENT","t":2,"k":"word","c":["Line touching a circle at one point","Digression"],"tags":["mathcs"]}
+{"a":"TANGLED","t":1,"k":"word","c":["In knots","Disney's Rapunzel film"],"tags":["film"]}
+{"a":"TAPIOCA","t":2,"k":"word","c":["Pudding starch","Bubble tea pearl material"],"tags":["food"]}
+{"a":"TEACHER","t":1,"k":"word","c":["Classroom leader","Apple recipient, stereotypically"],"tags":[]}
+{"a":"TEAPOTS","t":2,"k":"word","c":["Vessels with spouts","Short and stout things, in a children's song"],"tags":["food"]}
+{"a":"TEENAGE","t":1,"k":"word","c":["Like high schoolers","\"___ Mutant Ninja Turtles\""],"tags":[]}
+{"a":"TEMPEST","t":3,"k":"word","c":["Violent storm","Shakespeare play featuring Prospero, with \"The\""],"tags":[]}
+{"a":"TENSION","t":1,"k":"word","c":["Tautness","Suspense"],"tags":[]}
+{"a":"TERMITE","t":2,"k":"word","c":["Wood-eating insect","Mound builder of the savanna"],"tags":["science"]}
+{"a":"TERRACE","t":2,"k":"word","c":["Patio","Hillside farming step"],"tags":[]}
+{"a":"TERRIER","t":2,"k":"word","c":["Scottish ___","Toto, for one"],"tags":["film"]}
+{"a":"THEATER","t":1,"k":"word","c":["Place for plays","Operating room, in Britain"],"tags":["film"]}
+{"a":"THIMBLE","t":2,"k":"word","c":["Sewer's finger protector","Classic Monopoly token"],"tags":["puzzles"]}
+{"a":"THIRSTY","t":1,"k":"word","c":["Needing a drink","Like a marathoner at mile 20, probably"],"tags":[]}
+{"a":"THISTLE","t":3,"k":"word","c":["Prickly plant","National flower of Scotland"],"tags":["world"]}
+{"a":"THOUGHT","t":1,"k":"word","c":["Idea","Penny's worth?"],"tags":[]}
+{"a":"THUNDER","t":1,"k":"word","c":["Storm rumble","Oklahoma City basketball team"],"tags":["sport","science"]}
+{"a":"TIGHTEN","t":2,"k":"word","c":["Make more snug","Turn clockwise, as a screw, usually"],"tags":[]}
+{"a":"TOASTER","t":1,"k":"word","c":["Appliance with slots","Best man, at times"],"tags":["food"]}
+{"a":"TONIGHT","t":1,"k":"word","c":["This evening","\"West Side Story\" duet"],"tags":["music"]}
+{"a":"TOPPING","t":1,"k":"word","c":["Pepperoni or sprinkles","Surpassing"],"tags":["food"]}
+{"a":"TOURIST","t":1,"k":"word","c":["Sightseer","One with a guidebook and a camera"],"tags":["travel"]}
+{"a":"TRAFFIC","t":1,"k":"word","c":["Rush hour woe","Website visitors, collectively"],"tags":["travel","mathcs"]}
+{"a":"TRANSIT","t":2,"k":"word","c":["Buses and subways, collectively","New Jersey ___ (commuter rail operator)"],"tags":["home","travel"]}
+{"a":"TRAPEZE","t":2,"k":"word","c":["Circus swing","Flying act's bar"],"tags":[]}
+{"a":"TRAVELS","t":1,"k":"word","c":["Goes on trips","Takes too many steps, in basketball"],"tags":["travel","sport"]}
+{"a":"TREETOP","t":2,"k":"word","c":["High perch for a bird","Where the cradle rocks, in a lullaby"],"tags":[]}
+{"a":"TRIBUTE","t":2,"k":"word","c":["Homage","Kind of band that plays another act's hits"],"tags":["music"]}
+{"a":"TRILOGY","t":2,"k":"word","c":["Three-part series","\"The Lord of the Rings\", e.g."],"tags":["film"]}
+{"a":"TRIPLET","t":2,"k":"word","c":["One of three born together","Three notes played in the time of two"],"tags":["music"]}
+{"a":"TROLLEY","t":2,"k":"word","c":["Streetcar","Ride to the Neighborhood of Make-Believe"],"tags":["home","travel"]}
+{"a":"TROPICS","t":2,"k":"word","c":["Hot zone near the equator","Cancer and Capricorn"],"tags":["world"]}
+{"a":"TROUBLE","t":1,"k":"word","c":["Difficulty","Board game with a Pop-O-Matic die"],"tags":["puzzles"]}
+{"a":"TRUMPET","t":1,"k":"word","c":["Brass instrument with three valves","Louis Armstrong's horn"],"tags":["music"]}
+{"a":"TUESDAY","t":1,"k":"word","c":["Day after Monday","Easy-ish day for a New York Times crossword"],"tags":["puzzles"]}
+{"a":"TUITION","t":2,"k":"word","c":["College cost","Bursar's bill"],"tags":[]}
+{"a":"TURBINE","t":3,"k":"word","c":["Wind farm machine","Jet engine part"],"tags":["science"]}
+{"a":"TURKEYS","t":1,"k":"word","c":["Thanksgiving birds","Bowling feats of three straight strikes"],"tags":["food","sport"]}
+{"a":"TURNIPS","t":2,"k":"word","c":["Root vegetables","Purple-topped roots"],"tags":["food"]}
+{"a":"TURTLES","t":1,"k":"word","c":["Shelled reptiles","Chocolate-caramel-pecan candies"],"tags":["food","science"]}
+{"a":"TWINKLE","t":1,"k":"word","c":["Sparkle like a star","Word repeated before \"little star\""],"tags":[]}
+{"a":"TWISTER","t":1,"k":"word","c":["Tongue ___","Game played on a mat of colored dots"],"tags":["puzzles"]}
+{"a":"TARTANS","t":3,"k":"word","c":["Plaid patterns of Scottish clans","Carnegie Mellon's athletic teams"],"tags":["home"]}
+{"a":"TORONTO","t":1,"k":"proper","c":["Largest city in Canada","Blue Jays' home"],"tags":["world","sport"]}
+{"a":"TUSCANY","t":2,"k":"proper","c":["Italian region containing Florence","Chianti's region"],"tags":["world","travel"]}
+{"a":"TRENTON","t":2,"k":"proper","c":["Capital of New Jersey","City where Washington won a battle after crossing the Delaware"],"tags":["home","world"]}
+{"a":"TUNISIA","t":3,"k":"proper","c":["North African country between Algeria and Libya","Site of ancient Carthage"],"tags":["world"]}
+{"a":"TOLSTOY","t":2,"k":"proper","c":["\"War and Peace\" author","Russian count who wrote of Levin and Kitty"],"tags":["world"]}
+{"a":"TOSTADA","t":2,"k":"word","c":["Crispy flat tortilla dish","Its name is Spanish for \"toasted\""],"tags":["food"]}
+{"a":"TRISECT","t":4,"k":"word","c":["Cut into three equal parts","Do to an angle what compass and straightedge can't, in general"],"tags":["mathcs"]}
+{"a":"TWELFTH","t":2,"k":"word","c":["Like December, among months","\"___ Night\" (Shakespeare comedy)"],"tags":[]}
+{"a":"TRIVIAL","t":2,"k":"word","c":["Unimportant","Like a proof left to the reader, supposedly"],"tags":["mathcs"]}
+{"a":"TANGRAM","t":3,"k":"word","c":["Seven-piece Chinese puzzle","Dissection puzzle with five triangles, a square and a parallelogram"],"tags":["puzzles"]}
+{"a":"TIMEOUT","t":1,"k":"word","c":["Break in a game","Toddler's cooling-off period"],"tags":["sport"]}
+{"a":"TAKEOUT","t":1,"k":"word","c":["Food to go","Order not eaten in"],"tags":["food"]}
+{"a":"TRYOUTS","t":2,"k":"word","c":["Auditions for a team","Events after which rosters get set"],"tags":["sport"]}
+{"a":"TREMOLO","t":4,"k":"word","c":["Wavering musical effect","Rapid repetition of a single note"],"tags":["music"]}
+{"a":"TOCCATA","t":4,"k":"word","c":["Showy keyboard piece","Bach's \"___ and Fugue in D Minor\""],"tags":["music"]}
+{"a":"TRELLIS","t":3,"k":"word","c":["Garden lattice","Support for climbing roses"],"tags":[]}
+{"a":"TOPSPIN","t":3,"k":"word","c":["Forward rotation on a tennis ball","What makes a forehand dip"],"tags":["sport"]}
+{"a":"TEQUILA","t":2,"k":"word","c":["Margarita liquor","Agave spirit"],"tags":["food"]}
+{"a":"UKULELE","t":2,"k":"word","c":["Small Hawaiian guitar","Four-stringed instrument whose name means \"jumping flea\""],"tags":["music"]}
+{"a":"UMPIRES","t":1,"k":"word","c":["Baseball officials","They call them as they see them"],"tags":["sport"]}
+{"a":"UNAWARE","t":2,"k":"word","c":["Not in the know","In the dark"],"tags":[]}
+{"a":"UNCOVER","t":2,"k":"word","c":["Reveal","Dig up, as a scandal"],"tags":[]}
+{"a":"UNEARTH","t":2,"k":"word","c":["Dig up","Bring to light"],"tags":[]}
+{"a":"UNICORN","t":1,"k":"word","c":["Mythical one-horned horse","Startup valued at a billion dollars"],"tags":[]}
+{"a":"UNIFORM","t":1,"k":"word","c":["Team outfit","Kind of distribution where all outcomes are equally likely"],"tags":["mathcs","sport"]}
+{"a":"UNKNOWN","t":1,"k":"word","c":["Not familiar","x, in an equation"],"tags":["mathcs"]}
+{"a":"UNLOCKS","t":1,"k":"word","c":["Opens with a key","Earns, as a video game level"],"tags":["puzzles"]}
+{"a":"UNRAVEL","t":2,"k":"word","c":["Come apart, as a sweater","Solve, as a mystery"],"tags":["puzzles"]}
+{"a":"UPGRADE","t":1,"k":"word","c":["Improvement","Move to first class"],"tags":["travel"]}
+{"a":"UPRIGHT","t":2,"k":"word","c":["Standing tall","Kind of piano"],"tags":["music"]}
+{"a":"UPSTATE","t":2,"k":"word","c":["North of the big city","Like Albany and Buffalo, to Manhattanites"],"tags":["world"]}
+{"a":"UPTIGHT","t":2,"k":"word","c":["Tense","Stevie Wonder hit subtitled \"Everything's Alright\""],"tags":["music"]}
+{"a":"USELESS","t":1,"k":"word","c":["Of no help","Like a chocolate teapot"],"tags":[]}
+{"a":"USHERED","t":2,"k":"word","c":["Showed to a seat","Escorted down the aisle"],"tags":["film"]}
+{"a":"UTENSIL","t":2,"k":"word","c":["Fork or spoon","Spork, for one"],"tags":["food"]}
+{"a":"UTILITY","t":2,"k":"word","c":["Usefulness","Water Works or Electric Company, in Monopoly"],"tags":["puzzles"]}
+{"a":"UTOPIAN","t":3,"k":"word","c":["Ideal but impractical","Like Thomas More's imagined island"],"tags":[]}
+{"a":"UNTAMED","t":2,"k":"word","c":["Wild","Like a bronco before breaking"],"tags":[]}
+{"a":"UNEATEN","t":2,"k":"word","c":["Left on the plate","Like leftovers"],"tags":["food"]}
+{"a":"UNNERVE","t":3,"k":"word","c":["Rattle","Shake the confidence of"],"tags":[]}
+{"a":"URANIUM","t":2,"k":"word","c":["Element 92","Fuel for many nuclear reactors"],"tags":["science"]}
+{"a":"URUGUAY","t":2,"k":"proper","c":["Montevideo's country","Host and winner of the first World Cup"],"tags":["world","sport"]}
+{"a":"UPTEMPO","t":3,"k":"word","c":["Fast and lively, as music","Brisk, like a dance track"],"tags":["music"]}
+{"a":"UPSWING","t":3,"k":"word","c":["Period of improvement","Rising trend on a chart"],"tags":[]}
+{"a":"UPCLOSE","t":2,"k":"phrase","c":["At very short range","How a magician does card tricks at a table"],"tags":[]}
+{"a":"UNQUOTE","t":3,"k":"word","c":["Word said after reading someone's exact words","Spoken closing punctuation"],"tags":[]}
+{"a":"UNBOXED","t":3,"k":"word","c":["Took out of the packaging","Opened on camera for YouTube views"],"tags":[]}
+{"a":"UNPLUGS","t":2,"k":"word","c":["Disconnects from the outlet","Takes a break from screens"],"tags":[]}

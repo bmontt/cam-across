@@ -1,0 +1,111 @@
+{"a":"CABS","t":1,"k":"word","c":["Taxis","Truck drivers' compartments"],"tags":["travel"]}
+{"a":"CAFE","t":1,"k":"word","c":["Coffee shop","Spot for a croissant and a crossword"],"tags":["food"]}
+{"a":"CAGE","t":1,"k":"word","c":["Hamster's home","Batting practice enclosure"],"tags":[]}
+{"a":"CAKE","t":1,"k":"word","c":["Birthday dessert","Become encrusted"],"tags":["food"]}
+{"a":"CALF","t":1,"k":"word","c":["Baby cow","Lower leg muscle"],"tags":[]}
+{"a":"CALL","t":1,"k":"word","c":["Phone","Umpire's decision"],"tags":[]}
+{"a":"CALM","t":1,"k":"word","c":["Peaceful","Eye of a hurricane, e.g."],"tags":[]}
+{"a":"CAME","t":1,"k":"word","c":["Arrived","Placed, with \"in\""],"tags":[]}
+{"a":"CAMP","t":1,"k":"word","c":["Summer getaway for kids","Deliberately over-the-top style"],"tags":[]}
+{"a":"CANE","t":1,"k":"word","c":["Walking stick","Sugar source"],"tags":[]}
+{"a":"CANS","t":1,"k":"word","c":["Soup containers","Fires, slangily"],"tags":[]}
+{"a":"CAPE","t":1,"k":"word","c":["Superhero's garment","Cod or Fear"],"tags":["world"]}
+{"a":"CAPS","t":1,"k":"word","c":["Baseball hats","Upper limits"],"tags":[]}
+{"a":"CARD","t":1,"k":"word","c":["Ace or king","Witty person"],"tags":["puzzles"]}
+{"a":"CARE","t":1,"k":"word","c":["Be concerned","Custody"],"tags":[]}
+{"a":"CARS","t":1,"k":"word","c":["Sedans and coupes","Train units"],"tags":["travel"]}
+{"a":"CART","t":1,"k":"word","c":["Grocery store vehicle","Online shopper's holding area"],"tags":[]}
+{"a":"CASE","t":1,"k":"word","c":["Detective's assignment","Upper or lower, for letters"],"tags":[]}
+{"a":"CASH","t":1,"k":"word","c":["Bills and coins","Johnny who sang \"Ring of Fire\""],"tags":["music"]}
+{"a":"CAST","t":1,"k":"word","c":["Actors in a play","Throw, as a fishing line"],"tags":["film"]}
+{"a":"CATS","t":1,"k":"word","c":["Meowing pets","Long-running Andrew Lloyd Webber musical"],"tags":["music"]}
+{"a":"CAVE","t":1,"k":"word","c":["Bat's home","Give in under pressure"],"tags":[]}
+{"a":"CELL","t":1,"k":"word","c":["Basic unit of life","Spreadsheet box"],"tags":["science","mathcs"]}
+{"a":"CENT","t":1,"k":"word","c":["Penny","Hundredth of a euro"],"tags":[]}
+{"a":"CHAP","t":2,"k":"word","c":["Fellow, to a Brit","Get dry and cracked, as lips"],"tags":[]}
+{"a":"CHAT","t":1,"k":"word","c":["Talk casually","Messaging window"],"tags":[]}
+{"a":"CHEF","t":1,"k":"word","c":["Restaurant cook","Toque wearer"],"tags":["food"]}
+{"a":"CHEW","t":1,"k":"word","c":["Use one's molars","Mull (over)"],"tags":[]}
+{"a":"CHIN","t":1,"k":"word","c":["Part of the face below the mouth","What a pull-up brings above the bar"],"tags":[]}
+{"a":"CHIP","t":1,"k":"word","c":["Potato snack","Silicon wafer product"],"tags":["food","mathcs"]}
+{"a":"CHOP","t":1,"k":"word","c":["Cut with an ax","Pork cut"],"tags":["food"]}
+{"a":"CITE","t":2,"k":"word","c":["Quote as a source","Ticket, as a speeder"],"tags":[]}
+{"a":"CITY","t":1,"k":"word","c":["Urban area","Word after Atlantic or Jersey"],"tags":["home"]}
+{"a":"CLAM","t":1,"k":"word","c":["Chowder shellfish","Buck, slangily"],"tags":["food"]}
+{"a":"CLAN","t":2,"k":"word","c":["Scottish family group","Team of players in an online game"],"tags":[]}
+{"a":"CLAP","t":1,"k":"word","c":["Applaud","Sound of thunder"],"tags":[]}
+{"a":"CLAW","t":1,"k":"word","c":["Crab's pincer","Arcade machine grabber"],"tags":[]}
+{"a":"CLAY","t":1,"k":"word","c":["Potter's material","French Open surface"],"tags":["sport"]}
+{"a":"CLIP","t":1,"k":"word","c":["Paper fastener","Short video excerpt"],"tags":[]}
+{"a":"CLOG","t":2,"k":"word","c":["Block, as a drain","Wooden shoe"],"tags":[]}
+{"a":"CLUB","t":1,"k":"word","c":["Golf bag item","Triple-decker sandwich"],"tags":["sport","food"]}
+{"a":"CLUE","t":1,"k":"word","c":["Hint for a crossword solver","Board game with Colonel Mustard"],"tags":["puzzles"]}
+{"a":"COAL","t":1,"k":"word","c":["Black fuel","Stocking stuffer for the naughty"],"tags":[]}
+{"a":"COAT","t":1,"k":"word","c":["Winter outerwear","Layer of paint"],"tags":[]}
+{"a":"COAX","t":2,"k":"word","c":["Persuade gently","Kind of cable, for short"],"tags":[]}
+{"a":"CODE","t":1,"k":"word","c":["Programmer's output","Cipher"],"tags":["mathcs","puzzles"]}
+{"a":"COIL","t":2,"k":"word","c":["Spiral shape","Snake's pose before striking"],"tags":[]}
+{"a":"COIN","t":1,"k":"word","c":["Quarter or dime","Invent, as a phrase"],"tags":[]}
+{"a":"COLA","t":1,"k":"word","c":["Fizzy brown soft drink","Rum's mixer in a Cuba libre"],"tags":["food"]}
+{"a":"COLD","t":1,"k":"word","c":["Not hot","Far from the hidden object, in a guessing game"],"tags":["puzzles"]}
+{"a":"COMB","t":1,"k":"word","c":["Hair untangler","Search thoroughly"],"tags":[]}
+{"a":"COME","t":1,"k":"word","c":["Arrive","Word to a dog"],"tags":[]}
+{"a":"CONE","t":1,"k":"word","c":["Ice cream holder","Solid with one vertex"],"tags":["food","mathcs"]}
+{"a":"COOK","t":1,"k":"word","c":["Prepare dinner","Apple CEO Tim"],"tags":["food"]}
+{"a":"COOL","t":1,"k":"word","c":["Slightly cold","Unflappable"],"tags":[]}
+{"a":"COOP","t":2,"k":"word","c":["Chicken house","Confine, with \"up\""],"tags":[]}
+{"a":"COPE","t":2,"k":"word","c":["Deal with difficulty","Hang in there"],"tags":[]}
+{"a":"COPY","t":1,"k":"word","c":["Duplicate","Ad agency text"],"tags":[]}
+{"a":"CORD","t":1,"k":"word","c":["Thick string","Stack of firewood"],"tags":[]}
+{"a":"CORE","t":1,"k":"word","c":["Apple center","Abs and back muscles, collectively"],"tags":[]}
+{"a":"CORK","t":1,"k":"word","c":["Wine bottle stopper","Irish county"],"tags":["world"]}
+{"a":"CORN","t":1,"k":"word","c":["Cob vegetable","Cheesy humor"],"tags":["food"]}
+{"a":"COST","t":1,"k":"word","c":["Price","Set back"],"tags":[]}
+{"a":"COTS","t":2,"k":"word","c":["Folding beds","Barracks furniture"],"tags":[]}
+{"a":"COUP","t":3,"k":"word","c":["Sudden government takeover","Brilliant stroke"],"tags":["world"]}
+{"a":"COVE","t":2,"k":"word","c":["Small sheltered bay","Pirate's hideaway, perhaps"],"tags":[]}
+{"a":"COWS","t":1,"k":"word","c":["Dairy farm animals","Intimidates"],"tags":[]}
+{"a":"COZY","t":1,"k":"word","c":["Snug and warm","Teapot cover"],"tags":[]}
+{"a":"CRAB","t":1,"k":"word","c":["Sideways-walking crustacean","Grouch"],"tags":[]}
+{"a":"CRAM","t":2,"k":"word","c":["Study at the last minute","Stuff tightly"],"tags":[]}
+{"a":"CREW","t":1,"k":"word","c":["Ship's workers","Rowing sport"],"tags":["sport"]}
+{"a":"CRIB","t":1,"k":"word","c":["Baby's bed","Cheat sheet"],"tags":[]}
+{"a":"CROP","t":1,"k":"word","c":["Farm harvest","Trim, as a photo"],"tags":[]}
+{"a":"CROW","t":1,"k":"word","c":["Black bird that caws","Boast loudly"],"tags":[]}
+{"a":"CUBE","t":1,"k":"word","c":["Six-sided solid","Raise to the third power"],"tags":["mathcs"]}
+{"a":"CUBS","t":1,"k":"word","c":["Baby bears","Wrigley Field team"],"tags":["sport"]}
+{"a":"CUES","t":2,"k":"word","c":["Pool sticks","Actors' prompts"],"tags":["film"]}
+{"a":"CUFF","t":2,"k":"word","c":["End of a sleeve","Blood pressure wrap"],"tags":[]}
+{"a":"CULT","t":3,"k":"word","c":["___ classic (film with devoted fans)","Kind of following for a midnight movie"],"tags":["film"]}
+{"a":"CUPS","t":1,"k":"word","c":["Coffee holders","Half-pints"],"tags":["food"]}
+{"a":"CURB","t":1,"k":"word","c":["Edge of a sidewalk","Rein in"],"tags":[]}
+{"a":"CURE","t":1,"k":"word","c":["Heal","Preserve, as ham"],"tags":["food"]}
+{"a":"CURL","t":1,"k":"word","c":["Ringlet of hair","Biceps exercise"],"tags":[]}
+{"a":"CUTE","t":1,"k":"word","c":["Adorable","Too clever by half"],"tags":[]}
+{"a":"CUTS","t":1,"k":"word","c":["Uses scissors","Tracks on an album"],"tags":["music"]}
+{"a":"CYAN","t":3,"k":"word","c":["Greenish blue","C in CMYK"],"tags":["mathcs"]}
+{"a":"CZAR","t":3,"k":"word","c":["Russian ruler of old","Policy boss, informally"],"tags":["world"]}
+{"a":"CHAR","t":3,"k":"word","c":["Burn the surface of","One-byte data type, in C"],"tags":["mathcs","food"]}
+{"a":"CHIC","t":2,"k":"word","c":["Stylish","Shabby ___ (decor style)"],"tags":[]}
+{"a":"CHUM","t":2,"k":"word","c":["Close pal","Shark bait"],"tags":[]}
+{"a":"CEDE","t":3,"k":"word","c":["Give up, as territory","Sign away"],"tags":[]}
+{"a":"CLAD","t":3,"k":"word","c":["Dressed","Sheathed"],"tags":[]}
+{"a":"COGS","t":3,"k":"word","c":["Gear teeth","Minor players in a big machine"],"tags":[]}
+{"a":"CRUX","t":3,"k":"word","c":["Heart of the matter","Hardest move on a climbing route"],"tags":["sport"]}
+{"a":"CUSP","t":3,"k":"word","c":["On the ___ (at the brink)","Point where two zodiac signs meet"],"tags":[]}
+{"a":"CAPO","t":3,"k":"word","c":["Guitar neck clamp","Da ___ (from the top, in music)"],"tags":["music"]}
+{"a":"CODA","t":3,"k":"word","c":["Final passage of a symphony","Best Picture winner about a fishing family in Gloucester"],"tags":["music","film"]}
+{"a":"CAMO","t":2,"k":"word","c":["Hunter's pattern, briefly","Blend-in gear, informally"],"tags":[]}
+{"a":"CHAI","t":2,"k":"word","c":["Spiced Indian tea","Latte flavor with cardamom"],"tags":["food"]}
+{"a":"CHIA","t":3,"k":"word","c":["Seed in puddings","Sprouting \"Pet\" of TV ads"],"tags":["food"]}
+{"a":"COLT","t":2,"k":"word","c":["Young male horse","Indianapolis football player"],"tags":["sport"]}
+{"a":"CUBA","t":1,"k":"proper","c":["Havana's island","Largest island in the Caribbean"],"tags":["world"]}
+{"a":"CHAD","t":2,"k":"proper","c":["Country south of Libya","Bit of ballot paper in 2000 news"],"tags":["world"]}
+{"a":"CHER","t":2,"k":"proper","c":["\"Believe\" singer","Oscar winner for \"Moonstruck\""],"tags":["music","film"]}
+{"a":"COCO","t":2,"k":"proper","c":["Fashion designer Chanel","2017 Pixar film set on the Day of the Dead"],"tags":["film"]}
+{"a":"CELT","t":3,"k":"proper","c":["Ancient Briton or Gaul","Boston pro, for short"],"tags":["world","sport"]}
+{"a":"CEOS","t":2,"k":"abbr","c":["Corporate bosses: Abbr.","Board hires, briefly"],"tags":[]}
+{"a":"CTRL","t":2,"k":"abbr","c":["Key below Shift: Abbr.","Shortcut starter on a PC: Abbr."],"tags":["mathcs"]}
+{"a":"CORP","t":3,"k":"abbr","c":["Inc. relative","Part of many a company's legal name: Abbr."],"tags":[]}
+{"a":"CIAO","t":2,"k":"foreign","c":["\"Bye!\" in Italy","Roman's hello or goodbye"],"tags":["world"]}
+{"a":"CASA","t":2,"k":"foreign","c":["House, in Spanish","Home in Havana"],"tags":["world"]}

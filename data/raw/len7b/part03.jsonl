@@ -1,0 +1,76 @@
+{"a":"QUALITY","t":1,"k":"word","c":["Degree of excellence","Kind of time or control"],"tags":[]}
+{"a":"QUARTER","t":1,"k":"word","c":["25-cent coin","Period in a football game"],"tags":["sport"]}
+{"a":"QUARTET","t":2,"k":"word","c":["Group of four musicians","Barbershop group"],"tags":["music"]}
+{"a":"QUICKLY","t":1,"k":"word","c":["In a hurry","Presto"],"tags":[]}
+{"a":"QUIETER","t":1,"k":"word","c":["Less noisy","Like a library vs. a cafeteria"],"tags":[]}
+{"a":"QUILTED","t":2,"k":"word","c":["Like a padded jacket","Stitched in layers"],"tags":[]}
+{"a":"QUINTET","t":2,"k":"word","c":["Group of five musicians","Basketball starters, collectively"],"tags":["music","sport"]}
+{"a":"QUIZZED","t":2,"k":"word","c":["Tested informally","Grilled, in class"],"tags":[]}
+{"a":"QUIBBLE","t":3,"k":"word","c":["Minor objection","Split hairs"],"tags":[]}
+{"a":"QUARREL","t":2,"k":"word","c":["Argue","Spat"],"tags":[]}
+{"a":"QUANTUM","t":2,"k":"word","c":["Kind of physics or leap","Smallest discrete amount of energy"],"tags":["science"]}
+{"a":"QUALIFY","t":2,"k":"word","c":["Make the cut","Add caveats to"],"tags":["sport"]}
+{"a":"QUERIES","t":2,"k":"word","c":["Questions","Database requests"],"tags":["mathcs"]}
+{"a":"QUIXOTE","t":3,"k":"proper","c":["Cervantes's Don","Windmill tilter of fiction"],"tags":["world"]}
+{"a":"RACCOON","t":1,"k":"word","c":["Masked trash can raider","Ring-tailed mammal"],"tags":["science"]}
+{"a":"RAGTIME","t":2,"k":"word","c":["Scott Joplin's genre","E. L. Doctorow novel turned musical"],"tags":["music"]}
+{"a":"RAINBOW","t":1,"k":"word","c":["Arc after a storm","Roy G. Biv's display"],"tags":["science"]}
+{"a":"RAISINS","t":1,"k":"word","c":["Dried grapes","Oatmeal cookie bits"],"tags":["food"]}
+{"a":"RANCHER","t":2,"k":"word","c":["Cattle raiser","One with a brand"],"tags":[]}
+{"a":"RAVIOLI","t":1,"k":"word","c":["Stuffed pasta squares","Pasta pillows"],"tags":["food"]}
+{"a":"REACTOR","t":2,"k":"word","c":["Nuclear power plant's core","Site of controlled fission"],"tags":["science"]}
+{"a":"READERS","t":1,"k":"word","c":["Bookworms","Drugstore glasses"],"tags":[]}
+{"a":"REALITY","t":1,"k":"word","c":["Kind of TV","What a dreamer may need a dose of"],"tags":[]}
+{"a":"REALIZE","t":1,"k":"word","c":["Become aware of","Achieve, as a dream"],"tags":[]}
+{"a":"REBUILD","t":2,"k":"word","c":["Construct again","Endure losing seasons while developing young players"],"tags":["sport"]}
+{"a":"RECEIPT","t":1,"k":"word","c":["Proof of purchase","Paper with a total"],"tags":[]}
+{"a":"RECITAL","t":2,"k":"word","c":["Piano student's performance","Solo concert"],"tags":["music"]}
+{"a":"RECORDS","t":1,"k":"word","c":["Vinyl albums","They're made to be broken"],"tags":["music","sport"]}
+{"a":"RECYCLE","t":1,"k":"word","c":["Put in the blue bin","Give a second life"],"tags":[]}
+{"a":"REFEREE","t":1,"k":"word","c":["Whistle blower in stripes","Peer reviewer of a journal paper"],"tags":["sport"]}
+{"a":"REFLECT","t":1,"k":"word","c":["Bounce back, as light","Think deeply"],"tags":["science"]}
+{"a":"REFRAIN","t":2,"k":"word","c":["Chorus of a song","Hold back"],"tags":["music"]}
+{"a":"REGATTA","t":3,"k":"word","c":["Boat race","Series of sculling heats"],"tags":["sport"]}
+{"a":"REGULAR","t":1,"k":"word","c":["Ordinary","Having all sides and angles equal"],"tags":["mathcs"]}
+{"a":"RELEASE","t":1,"k":"word","c":["Let go","Album drop"],"tags":[]}
+{"a":"REMODEL","t":2,"k":"word","c":["Redo, as a kitchen","Give a new floor plan"],"tags":[]}
+{"a":"RENTALS","t":2,"k":"word","c":["Leased cars","Hertz fleet"],"tags":["travel"]}
+{"a":"REPLICA","t":2,"k":"word","c":["Exact copy","Museum gift shop statue, e.g."],"tags":[]}
+{"a":"REQUEST","t":1,"k":"word","c":["Ask for","Song called out to a DJ"],"tags":[]}
+{"a":"RESERVE","t":1,"k":"word","c":["Book, as a table","Backup player"],"tags":["sport"]}
+{"a":"RESPECT","t":1,"k":"word","c":["Esteem","Aretha Franklin's signature hit"],"tags":["music"]}
+{"a":"RESTART","t":1,"k":"word","c":["Boot up again","Tech support's go-to fix"],"tags":["mathcs"]}
+{"a":"RETIRED","t":1,"k":"word","c":["No longer working","Like Jackie Robinson's 42"],"tags":["sport"]}
+{"a":"RETREAT","t":2,"k":"word","c":["Fall back","Corporate getaway"],"tags":["travel"]}
+{"a":"REUNION","t":2,"k":"word","c":["Class gathering years later","French island east of Madagascar"],"tags":["world"]}
+{"a":"REVENUE","t":2,"k":"word","c":["Money coming in","Top line of an income statement"],"tags":[]}
+{"a":"REVERSE","t":1,"k":"word","c":["Gear for backing up","Kind of psychology"],"tags":[]}
+{"a":"RHUBARB","t":2,"k":"word","c":["Tart pie stalks","Heated argument, in old baseball slang"],"tags":["food","sport"]}
+{"a":"RIBBONS","t":1,"k":"word","c":["Gift wrap ties","Prizes at a county fair"],"tags":[]}
+{"a":"RICOTTA","t":2,"k":"word","c":["Lasagna cheese","Cannoli filling"],"tags":["food"]}
+{"a":"RIDDLES","t":1,"k":"word","c":["\"What has keys but can't open locks?\" and others","The Sphinx's specialty"],"tags":["puzzles"]}
+{"a":"RISOTTO","t":2,"k":"word","c":["Creamy Italian rice dish","Arborio creation"],"tags":["food"]}
+{"a":"RIVALRY","t":2,"k":"word","c":["Sibling ___","Yankees–Red Sox, e.g."],"tags":["sport"]}
+{"a":"ROASTED","t":1,"k":"word","c":["Cooked in an oven","Mocked at a celebrity dinner"],"tags":["food"]}
+{"a":"ROBOTIC","t":2,"k":"word","c":["Mechanical and stiff","Like the machines studied at Carnegie Mellon's famed institute"],"tags":["home","mathcs"]}
+{"a":"ROCKETS","t":1,"k":"word","c":["Houston basketball team","Soars"],"tags":["sport"]}
+{"a":"ROOSTER","t":1,"k":"word","c":["Dawn crower","Chinese zodiac animal for 2017"],"tags":[]}
+{"a":"ROTATED","t":2,"k":"word","c":["Turned about an axis","Moved one position, in volleyball"],"tags":["mathcs","sport"]}
+{"a":"ROUTINE","t":1,"k":"word","c":["Regular procedure","Gymnast's floor performance"],"tags":["sport"]}
+{"a":"ROYALTY","t":2,"k":"word","c":["Kings and queens","Author's payment"],"tags":[]}
+{"a":"RUNNERS","t":1,"k":"word","c":["Marathon participants","Sled blades"],"tags":["sport"]}
+{"a":"RECURSE","t":4,"k":"word","c":["Call itself, as a function","Solve a problem by solving a smaller copy of it"],"tags":["mathcs"]}
+{"a":"RUNTIME","t":3,"k":"word","c":["Length of a film","When a program executes"],"tags":["film","mathcs"]}
+{"a":"RADICAL","t":2,"k":"word","c":["Extreme","Square root sign"],"tags":["mathcs"]}
+{"a":"REBUSES","t":3,"k":"word","c":["Puzzles using pictures for words","Squares holding several letters, in crossword lingo"],"tags":["puzzles"]}
+{"a":"RETINAS","t":2,"k":"word","c":["Eye parts with rods and cones","Light-sensitive layers"],"tags":["science"]}
+{"a":"ROMANIA","t":2,"k":"proper","c":["Bucharest's country","Home of Transylvania"],"tags":["world"]}
+{"a":"ROSSINI","t":3,"k":"proper","c":["\"The Barber of Seville\" composer","Composer Gioachino born on Leap Day 1792"],"tags":["music"]}
+{"a":"RALEIGH","t":2,"k":"proper","c":["Capital of North Carolina","Sir Walter of Elizabethan exploration"],"tags":["world"]}
+{"a":"RUTGERS","t":2,"k":"proper","c":["State University of New Jersey","Scarlet Knights' school"],"tags":["home"]}
+{"a":"ROMAINE","t":2,"k":"word","c":["Caesar salad lettuce","Head with long crisp leaves"],"tags":["food"]}
+{"a":"REDEYES","t":2,"k":"word","c":["Overnight flights","Late departures?"],"tags":["travel"]}
+{"a":"RUNWAYS","t":1,"k":"word","c":["Airport strips","Fashion show paths"],"tags":["travel"]}
+{"a":"RESORTS","t":1,"k":"word","c":["Vacation spots","Turns (to)"],"tags":["travel"]}
+{"a":"ROADMAP","t":2,"k":"phrase","c":["Glove compartment item, once","Strategic plan"],"tags":["travel"]}
+{"a":"RAMADAN","t":2,"k":"proper","c":["Islamic month of fasting","It ends with Eid al-Fitr"],"tags":["world"]}

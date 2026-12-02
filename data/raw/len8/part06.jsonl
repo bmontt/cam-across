@@ -1,0 +1,136 @@
+{"a":"TAKEFIVE","t":2,"k":"phrase","c":["Go on a short break","Dave Brubeck Quartet classic in 5/4 time"],"tags":["music"]}
+{"a":"TALKSHOP","t":3,"k":"phrase","c":["Discuss work","Bore the non-colleagues at a party, maybe"],"tags":[]}
+{"a":"TIMEZONE","t":1,"k":"phrase","c":["Eastern or Pacific","It may be crossed on a long flight"],"tags":["travel","world"]}
+{"a":"TOPNOTCH","t":2,"k":"phrase","c":["First-rate","A-one"],"tags":[]}
+{"a":"TOYSTORY","t":1,"k":"proper","c":["Pixar film with Woody and Buzz","First entirely computer-animated feature film"],"tags":["film"]}
+{"a":"TRUEBLUE","t":3,"k":"phrase","c":["Staunchly loyal","1986 Madonna album"],"tags":["music"]}
+{"a":"TEDTALKS","t":3,"k":"proper","c":["Short lectures with 'ideas worth spreading'","Presentations given from a red circular rug"],"tags":[]}
+{"a":"TREETOPS","t":2,"k":"word","c":["Canopy level","Where a cradle rocks, in a lullaby"],"tags":[]}
+{"a":"TABLETOP","t":2,"k":"word","c":["Surface for a centerpiece","Kind of game played with dice and miniatures"],"tags":["puzzles"]}
+{"a":"TAILGATE","t":2,"k":"word","c":["Party in a stadium parking lot","Follow too closely"],"tags":["sport"]}
+{"a":"TEACHERS","t":1,"k":"word","c":["Classroom leaders","Apple recipients, stereotypically"],"tags":[]}
+{"a":"TEAHOUSE","t":2,"k":"word","c":["Place for oolong","Japanese garden building"],"tags":["food","world"]}
+{"a":"TENTPOLE","t":3,"k":"word","c":["Camping support","Studio's big-budget blockbuster"],"tags":["film"]}
+{"a":"TIEBREAK","t":3,"k":"word","c":["Way to settle a 6-6 tennis set","Deadlock ender"],"tags":["sport"]}
+{"a":"TIMELINE","t":2,"k":"word","c":["History class chart","Social media feed"],"tags":["world"]}
+{"a":"TOLERANT","t":2,"k":"word","c":["Open-minded","Putting up with a lot"],"tags":[]}
+{"a":"TRACKPAD","t":3,"k":"word","c":["Laptop's built-in mouse substitute","Surface for two-finger scrolling"],"tags":["mathcs"]}
+{"a":"TRANSFER","t":2,"k":"word","c":["Move to another school","Bus rider's slip"],"tags":["travel"]}
+{"a":"TROPHIES","t":1,"k":"word","c":["Awards for champions","Mantel hardware"],"tags":["sport"]}
+{"a":"TUTORIAL","t":2,"k":"word","c":["How-to lesson","Opening level that teaches a game's controls"],"tags":["puzzles"]}
+{"a":"TWEEZERS","t":2,"k":"word","c":["Splinter removers","Tool in the game Operation"],"tags":["puzzles"]}
+{"a":"UMBRELLA","t":1,"k":"word","c":["Rain shield","Rihanna hit of 2007"],"tags":["music"]}
+{"a":"UNDERDOG","t":1,"k":"word","c":["Team expected to lose","David, against Goliath"],"tags":["sport"]}
+{"a":"UNIVERSE","t":1,"k":"word","c":["Everything that exists","Marvel Cinematic ___"],"tags":["science","film"]}
+{"a":"UNLIKELY","t":1,"k":"word","c":["Improbable","Having long odds"],"tags":["mathcs"]}
+{"a":"UPSTAIRS","t":1,"k":"word","c":["On a higher floor","Aristocrats' domain on 'Downton Abbey'"],"tags":[]}
+{"a":"UPSTREAM","t":2,"k":"word","c":["Against the current","Direction salmon swim to spawn"],"tags":["science"]}
+{"a":"UKULELES","t":2,"k":"word","c":["Small Hawaiian four-strings","Instruments whose name means 'jumping flea'"],"tags":["music"]}
+{"a":"ULTIMATE","t":2,"k":"word","c":["Final","Sport played with a flying disc"],"tags":["sport"]}
+{"a":"UNSOLVED","t":2,"k":"word","c":["Like a mystery still open","Like the Riemann hypothesis"],"tags":["mathcs","puzzles"]}
+{"a":"UPCOMING","t":2,"k":"word","c":["Soon to arrive","Like films in trailers"],"tags":[]}
+{"a":"UPGRADES","t":2,"k":"word","c":["Improves, as software","Bumps to first class"],"tags":["travel","mathcs"]}
+{"a":"USERNAME","t":2,"k":"word","c":["Login ID","Handle that goes with a password"],"tags":["mathcs"]}
+{"a":"UTENSILS","t":1,"k":"word","c":["Forks and spoons","Drawer organizers hold them"],"tags":["food"]}
+{"a":"UNICORNS","t":1,"k":"word","c":["Mythical one-horned horses","Startups valued at over $1 billion"],"tags":[]}
+{"a":"UNIFORMS","t":1,"k":"word","c":["Team outfits","They're numbered on the field"],"tags":["sport"]}
+{"a":"UNDERPAR","t":2,"k":"phrase","c":["Like a birdie or an eagle","Not feeling one's best"],"tags":["sport"]}
+{"a":"USEDCARS","t":2,"k":"phrase","c":["Pre-owned vehicles","They come with some mileage"],"tags":[]}
+{"a":"UNICYCLE","t":2,"k":"word","c":["One-wheeled ride","It has pedals but no handlebars"],"tags":[]}
+{"a":"UNDERSEA","t":2,"k":"word","c":["Like coral reefs","Like Captain Nemo's realm"],"tags":["science"]}
+{"a":"UNBEATEN","t":2,"k":"word","c":["Having a perfect record","Like the 1972 Miami Dolphins"],"tags":["sport"]}
+{"a":"UNTANGLE","t":2,"k":"word","c":["Straighten out, as cords","Solve, as a knotty problem"],"tags":[]}
+{"a":"UPPERCUT","t":2,"k":"word","c":["Boxing punch thrown from below","Chin-seeking blow"],"tags":["sport"]}
+{"a":"VACATION","t":1,"k":"word","c":["Time off","1983 Chevy Chase road-trip comedy"],"tags":["travel","film"]}
+{"a":"VALUABLE","t":1,"k":"word","c":["Worth a lot","The 'V' of M.V.P."],"tags":["sport"]}
+{"a":"VANISHED","t":1,"k":"word","c":["Disappeared","Went poof"],"tags":[]}
+{"a":"VARIABLE","t":1,"k":"word","c":["x or y","Changeable"],"tags":["mathcs"]}
+{"a":"VELOCITY","t":2,"k":"word","c":["Speed with a direction","Fastball measure"],"tags":["science","sport"]}
+{"a":"VERTICAL","t":1,"k":"word","c":["Up-and-down","Like the Downs in a crossword"],"tags":["puzzles"]}
+{"a":"VILLAGES","t":1,"k":"word","c":["Small towns","Greenwich and East, in Manhattan"],"tags":[]}
+{"a":"VINEYARD","t":2,"k":"word","c":["Grape-growing estate","Martha's ___"],"tags":["food","travel"]}
+{"a":"VISITORS","t":1,"k":"word","c":["Guests","Away team"],"tags":["sport"]}
+{"a":"VITAMINS","t":1,"k":"word","c":["C and D, e.g.","Daily supplements"],"tags":["science"]}
+{"a":"VOCALIST","t":2,"k":"word","c":["Singer","Frontman or frontwoman, often"],"tags":["music"]}
+{"a":"VOLLEYED","t":3,"k":"word","c":["Hit before the ball bounced","Went back and forth, as questions"],"tags":["sport"]}
+{"a":"VOYAGERS","t":3,"k":"word","c":["Travelers by sea","Twin NASA probes launched in 1977"],"tags":["science","travel"]}
+{"a":"VENDETTA","t":3,"k":"word","c":["Long, bitter feud","'V for ___'"],"tags":["film"]}
+{"a":"VERANDAS","t":3,"k":"word","c":["Wraparound porches","Places for rocking chairs"],"tags":[]}
+{"a":"VIRGINIA","t":1,"k":"proper","c":["Richmond's state","Birthplace of eight U.S. presidents"],"tags":["world"]}
+{"a":"VOICEBOX","t":2,"k":"phrase","c":["Larynx","Adam's apple's neighbor"],"tags":["science","music"]}
+{"a":"VOTEDOUT","t":2,"k":"phrase","c":["Removed by ballot","Eliminated at tribal council on 'Survivor'"],"tags":[]}
+{"a":"VALENCIA","t":3,"k":"proper","c":["Spanish city known for paella","Orange variety"],"tags":["world","food"]}
+{"a":"VANGUARD","t":3,"k":"word","c":["Leading position","Greenwich Village jazz club, the Village ___"],"tags":["music"]}
+{"a":"VIOLISTS","t":3,"k":"word","c":["Orchestra members who read alto clef","Players tuned a fifth below the fiddles"],"tags":["music"]}
+{"a":"VALIDATE","t":2,"k":"word","c":["Stamp, as a parking ticket","Confirm"],"tags":[]}
+{"a":"VERBATIM","t":3,"k":"word","c":["Word for word","How a court reporter records"],"tags":[]}
+{"a":"VICTORIA","t":2,"k":"proper","c":["Queen for most of the 19th century","Capital of British Columbia"],"tags":["world"]}
+{"a":"VOLCANIC","t":2,"k":"word","c":["Like Mount St. Helens","Explosive, as a temper"],"tags":["science"]}
+{"a":"WARDROBE","t":1,"k":"word","c":["Clothes collection","Entrance to Narnia"],"tags":[]}
+{"a":"WARRANTY","t":2,"k":"word","c":["Product guarantee","It may be voided by tinkering"],"tags":[]}
+{"a":"WEEKENDS","t":1,"k":"word","c":["Saturdays and Sundays","When the biggest crosswords run"],"tags":["puzzles"]}
+{"a":"WHATEVER","t":1,"k":"word","c":["'I don't care'","Anything at all"],"tags":[]}
+{"a":"WHISKERS","t":1,"k":"word","c":["Cat's feelers","On kittens, one of Maria's favorite things"],"tags":["music"]}
+{"a":"WHISTLES","t":1,"k":"word","c":["Referees' blowers","Sounds from a teakettle"],"tags":["sport"]}
+{"a":"WILDLIFE","t":1,"k":"word","c":["Animals in nature","Refuge residents"],"tags":["science"]}
+{"a":"WINDMILL","t":1,"k":"word","c":["Dutch landmark with sails","Don Quixote's 'giant'"],"tags":["world"]}
+{"a":"WINGSPAN","t":2,"k":"word","c":["Tip-to-tip measure of a bird","Hit board game about attracting birds"],"tags":["puzzles","science"]}
+{"a":"WITHDRAW","t":2,"k":"word","c":["Take out, as cash","Pull back"],"tags":[]}
+{"a":"WORDPLAY","t":2,"k":"word","c":["Puns and such","2006 documentary about crossword solvers"],"tags":["puzzles","film"]}
+{"a":"WORKSHOP","t":1,"k":"word","c":["Santa's toy factory","Hands-on seminar"],"tags":[]}
+{"a":"WRESTLER","t":2,"k":"word","c":["Mat athlete","One who's often pinned"],"tags":["sport"]}
+{"a":"WEREWOLF","t":2,"k":"word","c":["Full-moon monster","Party game of hidden roles, also called Mafia"],"tags":["puzzles"]}
+{"a":"WHODUNIT","t":2,"k":"word","c":["Agatha Christie novel, e.g.","Mystery named for its central question"],"tags":["puzzles"]}
+{"a":"WISHBONE","t":2,"k":"word","c":["Turkey part pulled by two","Option-offense formation of the 1970s"],"tags":["food","sport"]}
+{"a":"WOODWIND","t":2,"k":"word","c":["Flute or oboe","Reed instrument, usually"],"tags":["music"]}
+{"a":"WORKBOOK","t":2,"k":"word","c":["Student's exercise volume","Excel file"],"tags":["mathcs"]}
+{"a":"WAITLIST","t":2,"k":"word","c":["Queue for a full class","College applicant's limbo"],"tags":[]}
+{"a":"WELLDONE","t":1,"k":"phrase","c":["'Bravo!'","Steak order with no pink"],"tags":["food"]}
+{"a":"WHATSNEW","t":2,"k":"phrase","c":["'Anything happening?'","Catch-up question"],"tags":[]}
+{"a":"WILDCARD","t":2,"k":"phrase","c":["Joker, in some games","Playoff team that didn't win its division"],"tags":["sport","puzzles"]}
+{"a":"WORDGAME","t":1,"k":"phrase","c":["Boggle or Wordle","Diversion for a logophile"],"tags":["puzzles"]}
+{"a":"WHOKNOWS","t":2,"k":"phrase","c":["'Beats me'","Shrugger's reply"],"tags":[]}
+{"a":"WATERLOO","t":2,"k":"proper","c":["Site of Napoleon's 1815 defeat","ABBA's Eurovision winner"],"tags":["world","music"]}
+{"a":"WISEGUYS","t":3,"k":"word","c":["Smart alecks","Mob types"],"tags":[]}
+{"a":"WAGERING","t":2,"k":"word","c":["Betting","Final Jeopardy! activity"],"tags":["puzzles"]}
+{"a":"WALTZING","t":2,"k":"word","c":["Dancing in three-quarter time","What Matilda does, in an Australian song"],"tags":["music"]}
+{"a":"WATCHDOG","t":2,"k":"word","c":["Guard animal","Consumer protection group"],"tags":[]}
+{"a":"WEIGHTED","t":3,"k":"word","c":["Like some blankets and some averages","Unfairly loaded, as dice"],"tags":["mathcs"]}
+{"a":"WESTERNS","t":2,"k":"word","c":["John Wayne films","Omelets with ham, peppers and onions"],"tags":["film","food"]}
+{"a":"WINDFALL","t":2,"k":"word","c":["Unexpected money","Fruit blown down from a tree"],"tags":[]}
+{"a":"WIRELESS","t":2,"k":"word","c":["Like Bluetooth earbuds","Old British word for radio"],"tags":["mathcs"]}
+{"a":"WOLFPACK","t":3,"k":"word","c":["Hunting group of canines","N.C. State's team"],"tags":["sport"]}
+{"a":"XFACTORS","t":3,"k":"phrase","c":["Hard-to-define winning qualities","Unknowns that could swing things"],"tags":[]}
+{"a":"XMASTREE","t":3,"k":"abbr","c":["Holiday evergreen, briefly","Dec. decoration with a star on top"],"tags":[]}
+{"a":"XEROXING","t":3,"k":"word","c":["Photocopying","Duplicating, in old office lingo"],"tags":[]}
+{"a":"YEARBOOK","t":1,"k":"word","c":["Senior's signed keepsake","Home of 'Most Likely to Succeed'"],"tags":[]}
+{"a":"YEARLONG","t":2,"k":"word","c":["Lasting twelve months","Like a sabbatical, often"],"tags":[]}
+{"a":"YEARNING","t":2,"k":"word","c":["Longing","Deep-seated desire"],"tags":[]}
+{"a":"YIELDING","t":2,"k":"word","c":["Giving way","Obeying a triangular road sign"],"tags":["travel"]}
+{"a":"YODELERS","t":3,"k":"word","c":["Alpine singers","Ones switching rapidly between chest voice and falsetto"],"tags":["music"]}
+{"a":"YOUNGEST","t":1,"k":"word","c":["Last-born","Like Maggie, among the Simpsons"],"tags":[]}
+{"a":"YOURSELF","t":1,"k":"word","c":["'Suit ___!'","The Y of D.I.Y."],"tags":[]}
+{"a":"YULETIDE","t":2,"k":"word","c":["Christmas season","Time for carols and wassail"],"tags":[]}
+{"a":"YARDWORK","t":2,"k":"word","c":["Raking and mowing","Labor that involves blades and blowers"],"tags":[]}
+{"a":"YACHTING","t":2,"k":"word","c":["Sailing in style","America's Cup activity"],"tags":["sport"]}
+{"a":"YOUREOUT","t":2,"k":"phrase","c":["Umpire's call after strike three","Words with a jerked thumb"],"tags":["sport"]}
+{"a":"YOUTHFUL","t":1,"k":"word","c":["Young at heart","Like Peter Pan"],"tags":[]}
+{"a":"YAKITORI","t":4,"k":"foreign","c":["Japanese grilled chicken skewers","Izakaya fare on a stick"],"tags":["food","world"]}
+{"a":"YOSEMITE","t":2,"k":"proper","c":["California park with El Capitan","Sam with a red mustache"],"tags":["travel"]}
+{"a":"YARDSALE","t":2,"k":"phrase","c":["Weekend driveway event","Skier's wipeout that scatters gear"],"tags":["sport"]}
+{"a":"YOGAMATS","t":2,"k":"phrase","c":["Rolled-up studio gear","Surfaces for downward dogs"],"tags":["sport"]}
+{"a":"ZEPPELIN","t":2,"k":"word","c":["Rigid airship","Page and Plant's band, familiarly"],"tags":["travel","music"]}
+{"a":"ZUCCHINI","t":1,"k":"word","c":["Green summer squash","Courgette, stateside"],"tags":["food"]}
+{"a":"ZOOMEDIN","t":2,"k":"phrase","c":["Got a closer look with a lens","Enlarged a detail"],"tags":[]}
+{"a":"ZEROEDIN","t":3,"k":"phrase","c":["Focused, with 'on'","Adjusted a rifle's sights"],"tags":[]}
+{"a":"ZIPLINES","t":2,"k":"word","c":["Cable rides through a forest canopy","Costa Rica thrill rides"],"tags":["travel"]}
+{"a":"ZANINESS","t":3,"k":"word","c":["Wacky quality","Marx Brothers hallmark"],"tags":["film"]}
+{"a":"ZIPCODES","t":1,"k":"phrase","c":["Five-digit mail numbers","07920 for Basking Ridge, N.J., and 15213 for Carnegie Mellon"],"tags":["home"]}
+{"a":"ZIMBABWE","t":2,"k":"proper","c":["Harare's country","Nation formerly called Rhodesia"],"tags":["world"]}
+{"a":"ZIGGURAT","t":4,"k":"word","c":["Stepped Mesopotamian temple tower","Terraced landmark of ancient Ur"],"tags":["world"]}
+{"a":"ZWIEBACK","t":4,"k":"word","c":["Crisp, dry toast given to teething babies","Rusk whose German name means 'twice baked'"],"tags":["food"]}
+{"a":"ZEALOTRY","t":4,"k":"word","c":["Fanatical devotion","Excess of fervor"],"tags":[]}
+{"a":"ZODIACAL","t":3,"k":"word","c":["Like Leo or Libra","Of the twelve signs"],"tags":[]}
+{"a":"ZOOMLENS","t":2,"k":"phrase","c":["Camera attachment for close-ups from afar","It changes focal length with a twist"],"tags":[]}
+{"a":"ZAMBONIS","t":3,"k":"proper","c":["Ice-resurfacing machines","They circle the rink between periods"],"tags":["sport"]}
+{"a":"ZILLIONS","t":2,"k":"word","c":["Huge, unspecified numbers","Oodles and oodles"],"tags":[]}

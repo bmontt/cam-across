@@ -1,0 +1,140 @@
+{"a": "TIRAMISU", "t": 1, "k": "word", "c": ["Italian dessert with mascarpone and espresso-soaked ladyfingers", "Dessert whose name means \"pick me up\""], "tags": ["food"], "theme": "bigworld"}
+{"a": "BAGUETTE", "t": 1, "k": "word", "c": ["Long French loaf", "Its artisanal craft joined a UNESCO heritage list in 2022"], "tags": ["food"], "theme": "bigworld"}
+{"a": "MOUSSAKA", "t": 2, "k": "word", "c": ["Greek casserole of eggplant and ground meat", "Layered Athenian dish topped with bechamel"], "tags": ["food"], "theme": "bigworld"}
+{"a": "TORTILLA", "t": 1, "k": "word", "c": ["Taco wrapper", "In Spain, it's a potato omelet"], "tags": ["food"], "theme": "bigworld"}
+{"a": "EMPANADA", "t": 2, "k": "word", "c": ["Stuffed Latin American turnover", "Pastry pocket whose name means \"wrapped in bread\""], "tags": ["food"], "theme": "bigworld"}
+{"a": "GAZPACHO", "t": 2, "k": "word", "c": ["Cold Spanish tomato soup", "Andalusian bowl that's never heated"], "tags": ["food"], "theme": "bigworld"}
+{"a": "SHAWARMA", "t": 2, "k": "word", "c": ["Meat shaved from a vertical spit and served in pita", "Levantine cousin of the gyro and doner kebab"], "tags": ["food"], "theme": "bigworld"}
+{"a": "BIBIMBAP", "t": 3, "k": "foreign", "c": ["Korean rice bowl topped with vegetables and an egg", "Dish whose name means \"mixed rice\" in Seoul"], "tags": ["food"], "theme": "bigworld"}
+{"a": "PARASITE", "t": 2, "k": "proper", "c": ["2019 Korean film that won Best Picture", "Bong Joon-ho thriller about the Kims and the Parks"], "tags": ["film"], "theme": "bigworld"}
+{"a": "RASHOMON", "t": 3, "k": "proper", "c": ["1950 Kurosawa classic with conflicting accounts of one crime", "Film whose title names an \"effect\" of contradictory testimony"], "tags": ["film"], "theme": "bigworld"}
+{"a": "GODZILLA", "t": 1, "k": "proper", "c": ["Monster that tramples Tokyo", "Gojira, to American audiences"], "tags": ["film"], "theme": "bigworld"}
+{"a": "KUROSAWA", "t": 2, "k": "proper", "c": ["\"Seven Samurai\" director Akira", "Director of \"Ran\" and \"Ikiru\""], "tags": ["film"], "theme": "bigworld"}
+{"a": "PALMEDOR", "t": 3, "k": "proper", "c": ["Top prize at the Cannes Film Festival", "Award won by \"Parasite\" and \"Pulp Fiction\" on the Riviera"], "tags": ["film"], "theme": "bigworld"}
+{"a": "CHOCOLAT", "t": 2, "k": "proper", "c": ["2000 film with Juliette Binoche as a confectioner", "Movie in which Johnny Depp plays the river traveler Roux"], "tags": ["film", "food"], "theme": "bigworld"}
+{"a": "MIYAZAKI", "t": 2, "k": "proper", "c": ["\"My Neighbor Totoro\" director Hayao", "Animator who won Oscars for \"Spirited Away\" and \"The Boy and the Heron\""], "tags": ["film"], "theme": "bigworld"}
+{"a": "WORLDCUP", "t": 1, "k": "proper", "c": ["Quadrennial soccer tournament", "Event first won by Uruguay, in 1930"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "OLYMPICS", "t": 1, "k": "proper", "c": ["Games with gold, silver and bronze medals", "Event revived in Athens in 1896"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "MARADONA", "t": 2, "k": "proper", "c": ["Argentine soccer legend Diego", "Scorer of the \"Hand of God\" goal in 1986"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "THEASHES", "t": 3, "k": "proper", "c": ["Cricket series between England and Australia", "Test rivalry whose trophy is a tiny urn"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "CAPOEIRA", "t": 3, "k": "foreign", "c": ["Brazilian martial art that resembles dance", "Discipline practiced in a roda to the sound of the berimbau"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "HATTRICK", "t": 2, "k": "phrase", "c": ["Three goals in one game", "Feat that Geoff Hurst achieved in the 1966 World Cup final"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "MARATHON", "t": 1, "k": "word", "c": ["26.2-mile race", "Race named for a Greek battlefield"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "PASSPORT", "t": 1, "k": "word", "c": ["Document stamped at a border", "It may be full of visas"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "TAJMAHAL", "t": 1, "k": "proper", "c": ["White marble mausoleum in Agra", "Shah Jahan's tribute to his favorite wife"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "RICKSHAW", "t": 2, "k": "word", "c": ["Two-wheeled passenger cart pulled by a person", "Its \"auto\" version is a three-wheeled taxi in Delhi"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "SOUVENIR", "t": 1, "k": "word", "c": ["Memento of a trip", "Snow globe or fridge magnet, perhaps"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "ALHAMBRA", "t": 3, "k": "proper", "c": ["Moorish palace complex in Granada", "Its name comes from the Arabic for \"the red one\""], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "PYRAMIDS", "t": 1, "k": "word", "c": ["Giza's ancient tombs", "Monuments at Giza, Teotihuacan and Meroe"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "CROISSANT", "t": 1, "k": "word", "c": ["Flaky crescent-shaped French pastry", "Breakfast item descended from the Viennese kipferl"], "tags": ["food"], "theme": "bigworld"}
+{"a": "GUACAMOLE", "t": 1, "k": "word", "c": ["Avocado dip", "Dip traditionally mashed in a molcajete"], "tags": ["food"], "theme": "bigworld"}
+{"a": "SPAGHETTI", "t": 1, "k": "word", "c": ["Long, thin pasta", "Literally, \"little strings\""], "tags": ["food"], "theme": "bigworld"}
+{"a": "CARBONARA", "t": 2, "k": "word", "c": ["Roman pasta dish with egg, cheese and cured pork", "Sauce made with guanciale and pecorino but, traditionally, no cream"], "tags": ["food"], "theme": "bigworld"}
+{"a": "BRATWURST", "t": 2, "k": "word", "c": ["German sausage that is often grilled", "Nuremberg is known for a finger-size variety of it"], "tags": ["food"], "theme": "bigworld"}
+{"a": "ENCHILADA", "t": 1, "k": "word", "c": ["Rolled, sauce-covered tortilla dish", "\"The whole ___\" (everything)"], "tags": ["food"], "theme": "bigworld"}
+{"a": "JAMBALAYA", "t": 2, "k": "word", "c": ["Louisiana rice dish with sausage and shrimp", "Creole cousin of paella"], "tags": ["food"], "theme": "bigworld"}
+{"a": "BOLLYWOOD", "t": 1, "k": "proper", "c": ["Hindi-language film industry", "Mumbai's movie business"], "tags": ["film"], "theme": "bigworld"}
+{"a": "NOLLYWOOD", "t": 3, "k": "proper", "c": ["Nigeria's film industry", "Lagos-based movie business"], "tags": ["film"], "theme": "bigworld"}
+{"a": "CITYOFGOD", "t": 3, "k": "proper", "c": ["2002 Brazilian crime film set in a Rio favela", "Fernando Meirelles drama known at home as \"Cidade de Deus\""], "tags": ["film"], "theme": "bigworld"}
+{"a": "SUBTITLES", "t": 1, "k": "word", "c": ["Translated words at the bottom of a foreign film", "The \"one-inch-tall barrier\" in Bong Joon-ho's Golden Globes speech"], "tags": ["film"], "theme": "bigworld"}
+{"a": "ALMODOVAR", "t": 3, "k": "proper", "c": ["Spanish director Pedro", "Director of \"Volver\" and \"All About My Mother\""], "tags": ["film"], "theme": "bigworld"}
+{"a": "WIMBLEDON", "t": 1, "k": "proper", "c": ["Tennis tournament played on grass in London", "Where strawberries and cream are a tradition and players wear white"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "WATERPOLO", "t": 2, "k": "phrase", "c": ["Pool sport with goals and a ball", "Olympic sport in which Hungary has won the most men's golds"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "TAEKWONDO", "t": 2, "k": "word", "c": ["Korean martial art known for its kicks", "Olympic medal sport since Sydney 2000"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "ALLBLACKS", "t": 2, "k": "proper", "c": ["New Zealand's national rugby team", "Team that performs the haka before matches"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "USAINBOLT", "t": 1, "k": "proper", "c": ["Jamaican sprinter with eight Olympic golds", "Holder of the 100-meter world record of 9.58 seconds"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "BADMINTON", "t": 1, "k": "word", "c": ["Racket sport played with a shuttlecock", "Sport named for an English country estate"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "ELCLASICO", "t": 3, "k": "proper", "c": ["Match between Real Madrid and Barcelona", "Spain's biggest soccer rivalry, familiarly"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "GOLDMEDAL", "t": 1, "k": "phrase", "c": ["Olympic champion's prize", "It's mostly silver, at the Games"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "COLOSSEUM", "t": 1, "k": "proper", "c": ["Ancient Roman amphitheater", "Arena completed under Titus in A.D. 80"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "ACROPOLIS", "t": 2, "k": "proper", "c": ["Hill in Athens crowned by the Parthenon", "Literally, \"high city\""], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "ANGKORWAT", "t": 2, "k": "proper", "c": ["Vast temple complex in Cambodia", "Enormous religious monument near Siem Reap"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "SANTORINI", "t": 2, "k": "proper", "c": ["Greek island known for whitewashed cliffside villages", "Cycladic island shaped by a Bronze Age volcanic eruption"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "GALAPAGOS", "t": 2, "k": "proper", "c": ["Ecuadorian islands famed for giant tortoises", "Where Darwin studied finches"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "ITINERARY", "t": 2, "k": "word", "c": ["Traveler's schedule", "Plan with legs?"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "NOTREDAME", "t": 1, "k": "proper", "c": ["Famous Gothic cathedral in Paris", "Landmark on the Ile de la Cite with a fictional hunchbacked bell ringer"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "SERENGETI", "t": 2, "k": "proper", "c": ["Tanzanian plain famed for safaris", "Site of the great wildebeest migration"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "SAUERKRAUT", "t": 1, "k": "word", "c": ["Fermented cabbage", "Reuben layer with a German name"], "tags": ["food"], "theme": "bigworld"}
+{"a": "MOZZARELLA", "t": 1, "k": "word", "c": ["Pizza cheese", "Campania product traditionally made from water buffalo milk"], "tags": ["food"], "theme": "bigworld"}
+{"a": "PROSCIUTTO", "t": 2, "k": "word", "c": ["Thinly sliced Italian ham", "Parma's cured specialty"], "tags": ["food"], "theme": "bigworld"}
+{"a": "STROGANOFF", "t": 2, "k": "word", "c": ["Beef dish in a sour cream sauce", "Entree named for a Russian noble family"], "tags": ["food"], "theme": "bigworld"}
+{"a": "PEKINGDUCK", "t": 2, "k": "phrase", "c": ["Crispy-skinned poultry dish from Beijing", "Chinese specialty carved tableside and wrapped in thin pancakes"], "tags": ["food"], "theme": "bigworld"}
+{"a": "CAPPUCCINO", "t": 1, "k": "word", "c": ["Espresso drink topped with foamed milk", "Drink named for the color of a friar's habit"], "tags": ["food"], "theme": "bigworld"}
+{"a": "CHOPSTICKS", "t": 1, "k": "word", "c": ["Utensils for eating sushi", "Hashi, in Japan"], "tags": ["food"], "theme": "bigworld"}
+{"a": "STREETFOOD", "t": 2, "k": "phrase", "c": ["Fare sold from carts and stalls", "What the vendors of Bangkok and Oaxaca are famous for"], "tags": ["food", "travel"], "theme": "bigworld"}
+{"a": "QUESADILLA", "t": 1, "k": "word", "c": ["Grilled tortilla filled with melted cheese", "Folded snack often made with Oaxaca's stringy specialty"], "tags": ["food"], "theme": "bigworld"}
+{"a": "CASABLANCA", "t": 1, "k": "proper", "c": ["1942 film classic set in Morocco", "Movie that ends with \"the beginning of a beautiful friendship\""], "tags": ["film"], "theme": "bigworld"}
+{"a": "JACKIECHAN", "t": 1, "k": "proper", "c": ["Hong Kong action star of \"Police Story\" and \"Rush Hour\"", "Martial artist famous for doing his own stunts and showing the bloopers"], "tags": ["film"], "theme": "bigworld"}
+{"a": "TOKYOSTORY", "t": 4, "k": "proper", "c": ["1953 Yasujiro Ozu masterpiece about aging parents visiting their children", "Ozu film that topped the 2012 Sight and Sound directors' poll"], "tags": ["film"], "theme": "bigworld"}
+{"a": "GOLDENBEAR", "t": 3, "k": "proper", "c": ["Top prize at the Berlin Film Festival", "Award shared by \"Spirited Away\" in 2002"], "tags": ["film"], "theme": "bigworld"}
+{"a": "DRIVEMYCAR", "t": 3, "k": "proper", "c": ["2021 Japanese film that won the Oscar for Best International Feature", "Ryusuke Hamaguchi drama adapted from a Haruki Murakami story"], "tags": ["film"], "theme": "bigworld"}
+{"a": "FORMULAONE", "t": 1, "k": "proper", "c": ["Top class of international auto racing", "Circuit whose stops include Monza, Suzuka and Silverstone"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "SIXNATIONS", "t": 3, "k": "proper", "c": ["Annual European rugby championship", "Tournament that Italy joined in 2000"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "FRENCHOPEN", "t": 1, "k": "proper", "c": ["Grand Slam tennis event held in Paris", "Major won 14 times by Rafael Nadal"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "REALMADRID", "t": 1, "k": "proper", "c": ["Spanish soccer club nicknamed Los Blancos", "Club that plays at the Santiago Bernabeu"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "SKIJUMPING", "t": 2, "k": "phrase", "c": ["Winter sport contested on a large hill", "Event of the Four Hills Tournament"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "RUGBYUNION", "t": 3, "k": "phrase", "c": ["15-a-side sport of the Springboks and Wallabies", "Code of football whose World Cup trophy honors William Webb Ellis"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "VERSAILLES", "t": 1, "k": "proper", "c": ["Palace of Louis XIV", "Site of the Hall of Mirrors"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "GRANDCANAL", "t": 2, "k": "proper", "c": ["Main waterway of Venice", "Venetian thoroughfare spanned by the Rialto Bridge"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "COPACABANA", "t": 2, "k": "proper", "c": ["Famous beach in Rio de Janeiro", "Rio neighborhood with a wave-patterned promenade"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "BLUELAGOON", "t": 3, "k": "proper", "c": ["Geothermal spa near Reykjavik", "Milky Icelandic bathing spot fed by a power plant"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "PHRASEBOOK", "t": 2, "k": "word", "c": ["Tourist's pocket guide to a foreign language", "Source of \"Where is the train station?\" for a traveler"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "CRUISESHIP", "t": 1, "k": "phrase", "c": ["Floating vacation resort", "Vessel that may call at Cozumel or Santorini"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "WANDERLUST", "t": 2, "k": "word", "c": ["Strong desire to travel", "German loanword for the travel bug"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "EURAILPASS", "t": 3, "k": "proper", "c": ["Ticket for unlimited train travel across Europe", "Backpacker's purchase covering dozens of countries"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "RATATOUILLE", "t": 1, "k": "word", "c": ["Provencal vegetable stew", "2007 Pixar film about a rat chef in Paris"], "tags": ["food", "film"], "theme": "bigworld"}
+{"a": "SMORGASBORD", "t": 2, "k": "word", "c": ["Swedish buffet", "Wide variety, figuratively"], "tags": ["food"], "theme": "bigworld"}
+{"a": "TAGLIATELLE", "t": 3, "k": "word", "c": ["Ribbon pasta traditionally served with Bolognese ragu", "Pasta whose name comes from the Italian for \"to cut\""], "tags": ["food"], "theme": "bigworld"}
+{"a": "CREMEBRULEE", "t": 2, "k": "phrase", "c": ["Custard dessert with a caramelized sugar top", "Dessert finished with a blowtorch"], "tags": ["food"], "theme": "bigworld"}
+{"a": "SPRINGROLLS", "t": 1, "k": "phrase", "c": ["Crispy Chinese appetizers with a vegetable filling", "Lunar New Year snacks said to resemble gold bars"], "tags": ["food"], "theme": "bigworld"}
+{"a": "LADOLCEVITA", "t": 3, "k": "proper", "c": ["1960 Fellini film with a famous Trevi Fountain scene", "Movie that gave us the word \"paparazzi\""], "tags": ["film"], "theme": "bigworld"}
+{"a": "OUTOFAFRICA", "t": 2, "k": "proper", "c": ["1985 Best Picture set in Kenya, with Meryl Streep", "Film based on a memoir by Isak Dinesen"], "tags": ["film"], "theme": "bigworld"}
+{"a": "SOPHIALOREN", "t": 2, "k": "proper", "c": ["Italian screen legend who won an Oscar for \"Two Women\"", "First performer to win an acting Oscar for a non-English-language role"], "tags": ["film"], "theme": "bigworld"}
+{"a": "LIONELMESSI", "t": 1, "k": "proper", "c": ["Argentine soccer superstar who won the 2022 World Cup", "Record eight-time Ballon d'Or winner"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "RAFAELNADAL", "t": 1, "k": "proper", "c": ["Spanish tennis great called the \"King of Clay\"", "Mallorcan with 22 Grand Slam singles titles"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "PENALTYKICK", "t": 2, "k": "phrase", "c": ["Soccer shot taken from 12 yards", "One-on-one with the keeper after a foul in the box"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "TABLETENNIS", "t": 1, "k": "phrase", "c": ["Ping-Pong, formally", "Olympic sport dominated by China since its 1988 debut"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "GIRODITALIA", "t": 3, "k": "proper", "c": ["Cycling grand tour whose leader wears a pink jersey", "Race for the maglia rosa"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "COPAAMERICA", "t": 3, "k": "proper", "c": ["Tournament contested by Brazil, Argentina and their CONMEBOL neighbors", "World's oldest continental soccer tournament, first held in 1916"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "BRITISHOPEN", "t": 2, "k": "proper", "c": ["Golf major whose winner gets the Claret Jug", "Oldest of golf's four majors, as Americans call it"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "PARALYMPICS", "t": 2, "k": "proper", "c": ["International games for athletes with disabilities", "Event that grew out of the 1948 Stoke Mandeville Games"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "AUSSIERULES", "t": 3, "k": "phrase", "c": ["Football code played on an oval field Down Under", "Sport whose season ends with a Grand Final at the MCG"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "EIFFELTOWER", "t": 1, "k": "proper", "c": ["Paris landmark built for the 1889 World's Fair", "\"Iron Lady\" of France"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "BULLETTRAIN", "t": 1, "k": "phrase", "c": ["Shinkansen, in English", "Fast way from Tokyo to Osaka"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "YOUTHHOSTEL", "t": 2, "k": "phrase", "c": ["Budget lodging with dormitory beds", "Lodging concept started by German teacher Richard Schirrmann"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "SIGHTSEEING", "t": 1, "k": "word", "c": ["Tourist's activity", "What a hop-on, hop-off bus is for"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "AMALFICOAST", "t": 2, "k": "proper", "c": ["Scenic Italian shoreline south of Naples", "Where Positano and Ravello are"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "CINQUETERRE", "t": 3, "k": "proper", "c": ["Five colorful villages on the Italian Riviera", "Ligurian quintet including Vernazza and Manarola"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "TOWERBRIDGE", "t": 2, "k": "proper", "c": ["Thames landmark with a roadway that lifts for ships", "1894 bascule span often mistaken for its neighbor upstream"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "GREATSPHINX", "t": 2, "k": "proper", "c": ["Giza statue with a lion's body and a human head", "Limestone colossus missing its nose"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "TRAVELAGENT", "t": 2, "k": "phrase", "c": ["Professional who books trips", "One making arrangements to get away?"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "FISHANDCHIPS", "t": 1, "k": "phrase", "c": ["British takeaway meal of fried cod and fries", "\"Chippy\" order, traditionally wrapped in paper"], "tags": ["food"], "theme": "bigworld"}
+{"a": "CHICKENTIKKA", "t": 2, "k": "phrase", "c": ["Marinated poultry pieces cooked in a tandoor", "With \"masala,\" a curry often called Britain's national dish"], "tags": ["food"], "theme": "bigworld"}
+{"a": "SEVENSAMURAI", "t": 2, "k": "proper", "c": ["1954 Kurosawa epic about warriors hired to defend a village", "Japanese classic remade as a 1960 Western with Yul Brynner"], "tags": ["film"], "theme": "bigworld"}
+{"a": "SPIRITEDAWAY", "t": 2, "k": "proper", "c": ["Miyazaki film about a girl named Chihiro in a bathhouse for gods", "First anime to win the Oscar for Best Animated Feature"], "tags": ["film"], "theme": "bigworld"}
+{"a": "ROMANHOLIDAY", "t": 2, "k": "proper", "c": ["1953 film starring Audrey Hepburn and Gregory Peck", "Film in which Princess Ann explores the Eternal City on a Vespa"], "tags": ["film", "travel"], "theme": "bigworld"}
+{"a": "STUDIOGHIBLI", "t": 3, "k": "proper", "c": ["Japanese animation house behind \"My Neighbor Totoro\"", "Company co-founded by Hayao Miyazaki and Isao Takahata in 1985"], "tags": ["film"], "theme": "bigworld"}
+{"a": "TOURDEFRANCE", "t": 1, "k": "proper", "c": ["Famous three-week cycling race", "Event that traditionally finishes on the Champs-Elysees"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "ROLANDGARROS", "t": 3, "k": "proper", "c": ["Paris stadium that hosts tennis's clay-court major", "Tennis venue named for a World War I aviator"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "BAYERNMUNICH", "t": 2, "k": "proper", "c": ["Germany's most successful soccer club", "Bundesliga giant that plays at the Allianz Arena"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "YELLOWJERSEY", "t": 2, "k": "phrase", "c": ["Garment worn by the Tour de France leader", "Maillot jaune, in English"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "BOARDINGPASS", "t": 1, "k": "phrase", "c": ["Document scanned at an airport gate", "It tells you your seat and zone"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "GLOBETROTTER", "t": 2, "k": "word", "c": ["Frequent world traveler", "One who really gets around?"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "BOUILLABAISSE", "t": 3, "k": "word", "c": ["Fish stew from Marseille", "Provencal dish served with rouille"], "tags": ["food"], "theme": "bigworld"}
+{"a": "CHILICONCARNE", "t": 2, "k": "phrase", "c": ["Spicy Tex-Mex stew of ground beef and peppers", "Dish whose Spanish name spells out its meat content"], "tags": ["food"], "theme": "bigworld"}
+{"a": "CREPESSUZETTE", "t": 3, "k": "phrase", "c": ["Thin French pancakes flambeed in orange liqueur", "Dessert set alight tableside with Grand Marnier"], "tags": ["food"], "theme": "bigworld"}
+{"a": "BELGIANWAFFLE", "t": 1, "k": "phrase", "c": ["Thick, deep-pocketed breakfast treat named for a European country", "Brussels or Liege specialty, to Americans"], "tags": ["food"], "theme": "bigworld"}
+{"a": "DOCTORZHIVAGO", "t": 2, "k": "proper", "c": ["1965 David Lean epic set during the Russian Revolution", "Film featuring \"Lara's Theme\""], "tags": ["film"], "theme": "bigworld"}
+{"a": "PANSLABYRINTH", "t": 3, "k": "proper", "c": ["2006 Guillermo del Toro fantasy set in Francoist Spain", "Film in which Ofelia meets a faun"], "tags": ["film"], "theme": "bigworld"}
+{"a": "NOVAKDJOKOVIC", "t": 1, "k": "proper", "c": ["Serbian tennis star who completed a career Golden Slam at the 2024 Paris Olympics", "Player who has spent the most weeks ranked world No. 1 in tennis"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "PREMIERLEAGUE", "t": 1, "k": "proper", "c": ["Top level of English soccer", "Competition that replaced the First Division in 1992"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "ORIENTEXPRESS", "t": 2, "k": "proper", "c": ["Luxury train that long ran from Paris to Istanbul", "Setting of a 1934 Agatha Christie murder mystery"], "tags": ["travel"], "theme": "bigworld"}
+{"a": "SISTINECHAPEL", "t": 1, "k": "proper", "c": ["Vatican room with a ceiling painted by Michelangelo", "Where cardinals meet in conclave"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "FORBIDDENCITY", "t": 2, "k": "proper", "c": ["Imperial palace complex in Beijing", "Home of 24 Ming and Qing emperors"], "tags": ["travel", "world"], "theme": "bigworld"}
+{"a": "WIENERSCHNITZEL", "t": 2, "k": "phrase", "c": ["Breaded veal cutlet that is a national dish of Austria", "Viennese specialty typically garnished with a lemon slice"], "tags": ["food"], "theme": "bigworld"}
+{"a": "HUEVOSRANCHEROS", "t": 2, "k": "foreign", "c": ["Mexican breakfast of fried eggs on tortillas with salsa", "Its name suggests a farmhand's hearty morning meal"], "tags": ["food"], "theme": "bigworld"}
+{"a": "LIFEISBEAUTIFUL", "t": 2, "k": "proper", "c": ["1997 Italian film for which Roberto Benigni won Best Actor", "\"La vita e bella,\" in English"], "tags": ["film"], "theme": "bigworld"}
+{"a": "MIDNIGHTINPARIS", "t": 2, "k": "proper", "c": ["2011 Woody Allen film with Owen Wilson as a time-traveling writer", "Movie in which Gil Pender meets Hemingway and the Fitzgeralds"], "tags": ["film", "travel"], "theme": "bigworld"}
+{"a": "CHAMPIONSLEAGUE", "t": 1, "k": "proper", "c": ["Europe's top club soccer competition", "Tournament whose anthem is adapted from Handel's \"Zadok the Priest\""], "tags": ["sport"], "theme": "bigworld"}
+{"a": "MONACOGRANDPRIX", "t": 2, "k": "proper", "c": ["Formula One race through the streets of Monte Carlo", "Race won a record six times by Ayrton Senna"], "tags": ["sport"], "theme": "bigworld"}
+{"a": "BEDANDBREAKFAST", "t": 1, "k": "phrase", "c": ["Small inn that includes a morning meal", "Guesthouse arrangement often shortened to two letters and an ampersand"], "tags": ["travel"], "theme": "bigworld"}

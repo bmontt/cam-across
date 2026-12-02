@@ -1,0 +1,138 @@
+{"a":"NEO","t":3,"k":"proper","c":["Hero of \"The Matrix\"","Prefix meaning \"new\""],"tags":["film"]}
+{"a":"NED","t":3,"k":"proper","c":["Flanders of \"The Simpsons\"","Stark played by Sean Bean on \"Game of Thrones\""],"tags":["film"]}
+{"a":"NAT","t":3,"k":"proper","c":["Singer ___ King Cole","Washington ballplayer, for short"],"tags":["music","sport"]}
+{"a":"NAS","t":3,"k":"proper","c":["\"Illmatic\" rapper","Rapper who feuded with Jay-Z in the early 2000s"],"tags":["music"]}
+{"a":"NBA","t":1,"k":"abbr","c":["Lakers' org.","Hoops org. with a 24-second clock"],"tags":["sport"]}
+{"a":"NFL","t":1,"k":"abbr","c":["Super Bowl org.","Steelers' org."],"tags":["sport","home"]}
+{"a":"NHL","t":1,"k":"abbr","c":["Stanley Cup org.","Penguins' org."],"tags":["sport","home"]}
+{"a":"NYC","t":1,"k":"abbr","c":["The Big Apple, for short","Home of the five boroughs: Abbr."],"tags":["travel"]}
+{"a":"NBC","t":1,"k":"proper","c":["\"Saturday Night Live\" network","Network with a peacock logo"],"tags":[]}
+{"a":"NPR","t":2,"k":"abbr","c":["\"All Things Considered\" network","Home of the Sunday Puzzle with Will Shortz"],"tags":["puzzles"]}
+{"a":"NSA","t":3,"k":"abbr","c":["Code-breaking govt. org.","Fort Meade org."],"tags":["mathcs"]}
+{"a":"NYU","t":2,"k":"abbr","c":["Sch. near Washington Square Park","Greenwich Village sch."],"tags":[]}
+{"a":"NOV","t":1,"k":"abbr","c":["Thanksgiving mo.","Election mo."],"tags":[]}
+{"a":"NNE","t":3,"k":"junk","c":["Opposite of SSW","Direction from Pittsburgh to Buffalo: Abbr."],"tags":["home"]}
+{"a":"OAF","t":2,"k":"word","c":["Clumsy lout","Klutz"],"tags":[]}
+{"a":"OAK","t":1,"k":"word","c":["Acorn tree","Wood for wine barrels"],"tags":[]}
+{"a":"OAR","t":1,"k":"word","c":["Rowboat need","Crew team's blade"],"tags":["sport"]}
+{"a":"OAT","t":1,"k":"word","c":["Kind of milk in a latte","Granola grain"],"tags":["food"]}
+{"a":"ODD","t":1,"k":"word","c":["Strange","Like 3, 5 and 7"],"tags":["mathcs"]}
+{"a":"ODE","t":2,"k":"word","c":["Poem of praise","Keats work about a nightingale, e.g."],"tags":[]}
+{"a":"OFF","t":1,"k":"word","c":["Not on","Slightly wrong"],"tags":[]}
+{"a":"OFT","t":3,"k":"word","c":["Frequently, in poetry","Many a time, to a bard"],"tags":[]}
+{"a":"OHM","t":3,"k":"word","c":["Unit of electrical resistance","Volt per ampere"],"tags":["science"]}
+{"a":"OIL","t":1,"k":"word","c":["Salad dressing ingredient","Texas tea"],"tags":["food"]}
+{"a":"OLD","t":1,"k":"word","c":["Not young","Antique"],"tags":[]}
+{"a":"ONE","t":1,"k":"word","c":["Number before two","Number in the title of a Three Dog Night hit"],"tags":["music","mathcs"]}
+{"a":"OPT","t":2,"k":"word","c":["Choose, with \"for\"","Decide (to)"],"tags":[]}
+{"a":"ORB","t":2,"k":"word","c":["Sphere","Monarch's globe held with a scepter"],"tags":[]}
+{"a":"ORE","t":2,"k":"word","c":["Mined rock","Bauxite, for aluminum"],"tags":["science"]}
+{"a":"OUR","t":1,"k":"word","c":["Belonging to us","\"___ Town\" (Thornton Wilder play)"],"tags":[]}
+{"a":"OUT","t":1,"k":"word","c":["Not at home","One of three in a half-inning"],"tags":["sport"]}
+{"a":"OWE","t":1,"k":"word","c":["Be in debt","Have a tab to settle"],"tags":[]}
+{"a":"OWL","t":1,"k":"word","c":["Hooting bird","Hedwig, in the Harry Potter books"],"tags":["film"]}
+{"a":"OWN","t":1,"k":"word","c":["Possess","Thoroughly defeat, in gamer slang"],"tags":[]}
+{"a":"OHS","t":2,"k":"word","c":["Cries of surprise","Partners of ahs"],"tags":[]}
+{"a":"OOH","t":2,"k":"word","c":["\"Fancy!\"","Fireworks watcher's cry"],"tags":[]}
+{"a":"OPS","t":3,"k":"word","c":["Covert missions, for short","Baseball stat combining on-base and slugging: Abbr."],"tags":["sport"]}
+{"a":"ORC","t":3,"k":"word","c":["Tolkien baddie","Foot soldier of Mordor"],"tags":["film"]}
+{"a":"OBI","t":3,"k":"word","c":["Kimono sash","Wide belt tied in back in Kyoto"],"tags":["world"]}
+{"a":"OVA","t":3,"k":"word","c":["Egg cells","Gametes in a fertility lab"],"tags":["science"]}
+{"a":"ONO","t":2,"k":"proper","c":["Yoko of music","Artist who staged bed-ins for peace"],"tags":["music"]}
+{"a":"OTT","t":4,"k":"proper","c":["Giants slugger Mel","First National Leaguer to hit 500 home runs"],"tags":["sport"]}
+{"a":"ORR","t":3,"k":"proper","c":["Bruins legend Bobby","Hockey great who wore No. 4 in Boston"],"tags":["sport"]}
+{"a":"OLE","t":2,"k":"foreign","c":["Bullring cheer","Shout at a flamenco show"],"tags":["world"]}
+{"a":"OUI","t":2,"k":"foreign","c":["Yes, in French","Non's opposite"],"tags":["world"]}
+{"a":"ORO","t":4,"k":"foreign","c":["Gold, in Spanish","Prize for a conquistador"],"tags":["world"]}
+{"a":"OMG","t":1,"k":"abbr","c":["\"I can't believe it!,\" in a text","Texter's gasp"],"tags":[]}
+{"a":"OED","t":4,"k":"abbr","c":["Brit. reference set","Dict. that traces words' histories"],"tags":["puzzles"]}
+{"a":"OCT","t":1,"k":"abbr","c":["Halloween mo.","World Series mo., usually"],"tags":["sport"]}
+{"a":"ORG","t":2,"k":"abbr","c":["Web address ending for a nonprofit","URL suffix for Wikipedia"],"tags":["mathcs"]}
+{"a":"OHO","t":4,"k":"junk","c":["\"What have we here?!\"","Cry of triumphant discovery"],"tags":[]}
+{"a":"ORT","t":5,"k":"junk","c":["Table scrap","Leftover morsel seen mostly in old crosswords"],"tags":["puzzles","food"]}
+{"a":"PAD","t":1,"k":"word","c":["Writing tablet","Launch site"],"tags":[]}
+{"a":"PAL","t":1,"k":"word","c":["Buddy","Pen ___ (letter-writing friend)"],"tags":[]}
+{"a":"PAN","t":1,"k":"word","c":["Frying vessel","Review harshly"],"tags":["food"]}
+{"a":"PAR","t":1,"k":"word","c":["Golf standard","Face value of a bond"],"tags":["sport"]}
+{"a":"PAT","t":1,"k":"word","c":["Light tap","Butter portion"],"tags":[]}
+{"a":"PAW","t":1,"k":"word","c":["Dog's foot","Handle clumsily"],"tags":[]}
+{"a":"PAY","t":1,"k":"word","c":["Salary","Foot the bill"],"tags":[]}
+{"a":"PEA","t":1,"k":"word","c":["Pod vegetable","Princess's sleep disturber in a fairy tale"],"tags":["food"]}
+{"a":"PEG","t":2,"k":"word","c":["Cribbage board marker","Tent stake"],"tags":["puzzles"]}
+{"a":"PEN","t":1,"k":"word","c":["Ink-filled writer","Enclosure for pigs"],"tags":[]}
+{"a":"PEP","t":1,"k":"word","c":["Energy","___ rally"],"tags":[]}
+{"a":"PER","t":1,"k":"word","c":["For each","According to"],"tags":[]}
+{"a":"PET","t":1,"k":"word","c":["Dog or cat","Teacher's favorite"],"tags":[]}
+{"a":"PEW","t":2,"k":"word","c":["Church bench","\"What a stink!\""],"tags":[]}
+{"a":"PIE","t":1,"k":"word","c":["Dessert with a crust","Chart with wedges"],"tags":["food","mathcs"]}
+{"a":"PIG","t":1,"k":"word","c":["Oinker","Chinese zodiac animal after the dog"],"tags":[]}
+{"a":"PIN","t":1,"k":"word","c":["Bowling target","Wrestling win"],"tags":["sport"]}
+{"a":"PIT","t":1,"k":"word","c":["Peach stone","Orchestra's place"],"tags":["music"]}
+{"a":"PLY","t":3,"k":"word","c":["Layer of tissue or wood","Work at, as a trade"],"tags":[]}
+{"a":"POD","t":1,"k":"word","c":["Pea holder","Group of whales"],"tags":["science"]}
+{"a":"POP","t":1,"k":"word","c":["Soda, in the Midwest","Dad"],"tags":["food"]}
+{"a":"POT","t":1,"k":"word","c":["Stew vessel","Poker pile"],"tags":["puzzles"]}
+{"a":"PRO","t":1,"k":"word","c":["Expert","In favor of"],"tags":[]}
+{"a":"PRY","t":2,"k":"word","c":["Be nosy","Force open with a crowbar"],"tags":[]}
+{"a":"PUB","t":1,"k":"word","c":["British bar","Trivia night venue"],"tags":["puzzles"]}
+{"a":"PUG","t":2,"k":"word","c":["Wrinkly-faced dog","Small breed with a curled tail"],"tags":[]}
+{"a":"PUN","t":1,"k":"word","c":["Play on words","Wit's lowest form, some say"],"tags":["puzzles"]}
+{"a":"PUP","t":1,"k":"word","c":["Young dog","Baby seal"],"tags":[]}
+{"a":"PUT","t":1,"k":"word","c":["Place","Option to sell, on Wall Street"],"tags":[]}
+{"a":"PHI","t":3,"k":"word","c":["Greek letter used for the golden ratio","___ Beta Kappa"],"tags":["mathcs"]}
+{"a":"PSI","t":3,"k":"word","c":["Tire pressure meas.","Trident-shaped Greek letter"],"tags":["science"]}
+{"a":"PIP","t":3,"k":"word","c":["Spot on a die or domino","Small fruit seed"],"tags":["puzzles"]}
+{"a":"POI","t":3,"k":"word","c":["Luau taro dish","Purple Hawaiian paste"],"tags":["food"]}
+{"a":"PHO","t":3,"k":"word","c":["Vietnamese noodle soup","Broth dish often garnished with Thai basil"],"tags":["food"]}
+{"a":"PIC","t":2,"k":"word","c":["Snapshot, informally","Attachment to a text, maybe"],"tags":[]}
+{"a":"PIX","t":3,"k":"word","c":["Photos, slangily","Snaps"],"tags":[]}
+{"a":"PEC","t":3,"k":"word","c":["Chest muscle, for short","Bench press target, briefly"],"tags":[]}
+{"a":"PBS","t":1,"k":"proper","c":["\"Sesame Street\" network","\"Nova\" airer"],"tags":["science"]}
+{"a":"PNC","t":4,"k":"proper","c":["Pirates' ___ Park","Pittsburgh-based bank"],"tags":["home","sport"]}
+{"a":"PAM","t":3,"k":"proper","c":["Jim's love on \"The Office\"","Cooking spray brand"],"tags":["food"]}
+{"a":"POE","t":2,"k":"proper","c":["\"The Raven\" writer","Author for whom Baltimore's NFL team is indirectly named"],"tags":["sport"]}
+{"a":"PEI","t":4,"k":"proper","c":["Louvre pyramid architect I. M. ___","Architect of the Rock and Roll Hall of Fame"],"tags":["world"]}
+{"a":"PEZ","t":3,"k":"proper","c":["Candy in a flip-top dispenser","Austrian-born candy brand"],"tags":["food"]}
+{"a":"PDF","t":2,"k":"abbr","c":["Adobe file format","Document type that keeps its formatting: Abbr."],"tags":["mathcs"]}
+{"a":"PHD","t":2,"k":"abbr","c":["Professor's deg.","Dissertation writer's goal: Abbr."],"tags":[]}
+{"a":"PGA","t":2,"k":"abbr","c":["Golf org.","Org. for Scottie Scheffler"],"tags":["sport"]}
+{"a":"PTA","t":2,"k":"abbr","c":["School bake sale org.","Grp. of moms, dads and teachers"],"tags":[]}
+{"a":"PJS","t":2,"k":"abbr","c":["Sleepwear, informally","Slumber party attire, briefly"],"tags":[]}
+{"a":"PCS","t":2,"k":"abbr","c":["Dell products, for short","Mac alternatives"],"tags":["mathcs"]}
+{"a":"PST","t":2,"k":"abbr","c":["Winter hrs. in L.A.","Seattle clock setting: Abbr."],"tags":[]}
+{"a":"PBJ","t":2,"k":"abbr","c":["Lunchbox sandwich, for short","Sandwich often cut into triangles, briefly"],"tags":["food"]}
+{"a":"PAC","t":3,"k":"abbr","c":["Campaign fund-raising grp.","___-Man (arcade game)"],"tags":["puzzles"]}
+{"a":"PAS","t":4,"k":"foreign","c":["Not, in French","Step, in ballet"],"tags":["world"]}
+{"a":"PRE","t":3,"k":"junk","c":["Lead-in to game or view","Before, in combinations"],"tags":[]}
+{"a":"QED","t":3,"k":"abbr","c":["Proof-ending letters","Mathematician's sign-off"],"tags":["mathcs"]}
+{"a":"QBS","t":2,"k":"abbr","c":["Passers, for short","Signal callers, briefly"],"tags":["sport"]}
+{"a":"QTS","t":3,"k":"abbr","c":["Milk units: Abbr.","Halves of half gallons: Abbr."],"tags":["food"]}
+{"a":"QUE","t":2,"k":"foreign","c":["What, in Spanish","\"___ será, será\""],"tags":["world"]}
+{"a":"QVC","t":3,"k":"proper","c":["Home shopping channel","Cable network that sells around the clock"],"tags":[]}
+{"a":"QUA","t":5,"k":"junk","c":["In the capacity of","Sine ___ non"],"tags":[]}
+{"a":"RAG","t":1,"k":"word","c":["Dust cloth","Scott Joplin piece"],"tags":["music"]}
+{"a":"RAM","t":1,"k":"word","c":["Male sheep","Aries symbol"],"tags":[]}
+{"a":"RAN","t":1,"k":"word","c":["Jogged","Managed, as a business"],"tags":[]}
+{"a":"RAP","t":1,"k":"word","c":["Kendrick Lamar's genre","Knock sharply"],"tags":["music"]}
+{"a":"RAT","t":1,"k":"word","c":["Sewer rodent","Squeal (on)"],"tags":[]}
+{"a":"RAW","t":1,"k":"word","c":["Uncooked","Chafed, as skin"],"tags":["food"]}
+{"a":"RAY","t":1,"k":"word","c":["Sunbeam","Flat fish related to sharks"],"tags":["science"]}
+{"a":"RED","t":1,"k":"word","c":["Stop sign color","Wine choice with steak"],"tags":["food"]}
+{"a":"REF","t":1,"k":"word","c":["Whistle blower, for short","Zebra, in sports slang"],"tags":["sport"]}
+{"a":"REP","t":2,"k":"word","c":["Sales agent, for short","One lift in a workout set"],"tags":[]}
+{"a":"RIB","t":1,"k":"word","c":["Barbecue bone","Tease playfully"],"tags":["food"]}
+{"a":"RID","t":2,"k":"word","c":["Free (of)","Disencumber"],"tags":[]}
+{"a":"RIG","t":2,"k":"word","c":["Big truck","Fix dishonestly, as an election"],"tags":[]}
+{"a":"RIM","t":1,"k":"word","c":["Basketball hoop","Edge of a canyon"],"tags":["sport"]}
+{"a":"RIP","t":1,"k":"word","c":["Tear","Copy from a CD, as music"],"tags":["mathcs"]}
+{"a":"ROB","t":1,"k":"word","c":["Steal from","Knock over, so to speak"],"tags":[]}
+{"a":"ROD","t":1,"k":"word","c":["Fishing pole","Retinal cell for dim light"],"tags":["science"]}
+{"a":"ROE","t":2,"k":"word","c":["Fish eggs","Small deer of Europe"],"tags":["food"]}
+{"a":"ROT","t":1,"k":"word","c":["Decay","Nonsense, to a Brit"],"tags":[]}
+{"a":"ROW","t":1,"k":"word","c":["Use oars","Line in a spreadsheet"],"tags":["mathcs"]}
+{"a":"RUB","t":1,"k":"word","c":["Massage","Spice mix for barbecue"],"tags":["food"]}
+{"a":"RUG","t":1,"k":"word","c":["Small carpet","Toupee, slangily"],"tags":[]}
+{"a":"RUM","t":1,"k":"word","c":["Pirate's drink","Liquor in a mojito"],"tags":["food"]}
+{"a":"RUN","t":1,"k":"word","c":["Jog","Flaw in a stocking"],"tags":["sport"]}
+{"a":"RUT","t":2,"k":"word","c":["Groove in a dirt road","Dull routine"],"tags":[]}
+{"a":"RYE","t":2,"k":"word","c":["Deli bread","Whiskey grain"],"tags":["food"]}

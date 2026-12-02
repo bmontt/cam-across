@@ -1,0 +1,90 @@
+{"a": "CALCULUS", "t": 2, "k": "word", "c": ["Study of derivatives and integrals", "Subject Newton and Leibniz each claimed to invent"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "GEOMETRY", "t": 1, "k": "word", "c": ["Study of shapes and angles", "Euclid's subject"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "TOPOLOGY", "t": 3, "k": "word", "c": ["Field in which a doughnut and a coffee cup are equivalent", "Study of properties preserved under stretching"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "COMPILER", "t": 3, "k": "word", "c": ["Program that translates source code into machine code", "Grace Hopper's A-0 was an early one"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "INTEGERS", "t": 2, "k": "word", "c": ["Whole numbers and their negatives", "Members of the set Z"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "INFINITY", "t": 1, "k": "word", "c": ["Concept shown by a sideways 8", "Aleph-null, for one"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "VARIABLE", "t": 1, "k": "word", "c": ["x or y, in algebra", "It is declared before use in many languages"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "FUNCTION", "t": 1, "k": "word", "c": ["f(x), e.g.", "It may call itself"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "GAUSSIAN", "t": 4, "k": "word", "c": ["Shaped like a bell curve", "Like a normal distribution"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "JOHNNASH", "t": 3, "k": "proper", "c": ["\"A Beautiful Mind\" subject", "Carnegie Tech graduate who shared the 1994 economics Nobel"], "tags": ["mathcs", "home"], "theme": "mathcs"}
+{"a": "DIJKSTRA", "t": 4, "k": "proper", "c": ["Dutch computer scientist with a shortest-path algorithm", "\"Go To Statement Considered Harmful\" author"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "INTEGRAL", "t": 2, "k": "word", "c": ["Area under a curve, in calculus", "Calculation written with an elongated S"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "PARABOLA", "t": 2, "k": "word", "c": ["Graph of y = x²", "Path of a thrown ball, ideally"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "BINOMIAL", "t": 3, "k": "word", "c": ["Two-term expression, like x + y", "Kind of coefficient read \"n choose k\""], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "EXPONENT", "t": 2, "k": "word", "c": ["The 3 in x³", "Power"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "CHECKSUM", "t": 4, "k": "word", "c": ["Value computed to detect errors in data", "Figure compared after a download to verify the file"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "HASHTABLE", "t": 3, "k": "phrase", "c": ["Data structure with fast average lookups by key", "Structure in which collisions may be resolved by chaining"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "QUICKSORT", "t": 3, "k": "word", "c": ["Fast divide-and-conquer ordering method", "Tony Hoare's pivot-based algorithm"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "MERGESORT", "t": 3, "k": "phrase", "c": ["Ordering method that splits, orders and recombines", "Stable n log n algorithm credited to von Neumann"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "ALGORITHM", "t": 1, "k": "word", "c": ["Step-by-step procedure for a computer", "Word derived from the name of al-Khwarizmi"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "RECURSION", "t": 2, "k": "word", "c": ["A function calling itself", "Technique that needs a base case"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "FIBONACCI", "t": 2, "k": "proper", "c": ["Mathematician of the sequence 1, 1, 2, 3, 5, 8 ...", "Leonardo of Pisa, familiarly"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "KURTGODEL", "t": 3, "k": "proper", "c": ["Logician of the incompleteness theorems", "Einstein's walking companion in Princeton"], "tags": ["mathcs", "home"], "theme": "mathcs"}
+{"a": "PAULERDOS", "t": 4, "k": "proper", "c": ["Prolific Hungarian mathematician with a namesake \"number\"", "Itinerant collaborator on roughly 1,500 papers"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "RAMANUJAN", "t": 3, "k": "proper", "c": ["Indian genius of \"The Man Who Knew Infinity\"", "Hardy's collaborator, linked to the taxicab number 1729"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "PVERSUSNP", "t": 4, "k": "phrase", "c": ["Famous open question of complexity theory", "Millennium Prize problem about solving and checking"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "LOGICGATE", "t": 3, "k": "phrase", "c": ["AND or XOR circuit element", "NAND, for one"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "SYLLOGISM", "t": 3, "k": "word", "c": ["Argument such as \"All men are mortal; Socrates is a man ...\"", "Deduction from a major and a minor premise"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "TAUTOLOGY", "t": 3, "k": "word", "c": ["Statement that is true by its form alone", "\"It is what it is,\" e.g."], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "LOGARITHM", "t": 2, "k": "word", "c": ["Inverse of an exponential", "John Napier's invention"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "ASYMPTOTE", "t": 3, "k": "word", "c": ["Line a curve approaches but never reaches", "The x-axis, for y = 1/x"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "SETTHEORY", "t": 3, "k": "phrase", "c": ["Branch of math dealing with unions and intersections", "Georg Cantor's creation"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "MOORESLAW", "t": 3, "k": "phrase", "c": ["Observation that chip transistor counts double about every two years", "Intel co-founder's 1965 prediction, as later revised"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "SEMICOLON", "t": 2, "k": "word", "c": ["Statement ender in C and Java", "Its absence draws many a compiler error"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "INDUCTION", "t": 3, "k": "word", "c": ["Proof technique with a base case and a step", "Mathematical argument likened to falling dominoes"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "FACTORIAL", "t": 2, "k": "word", "c": ["Operation shown with an exclamation point", "120, for 5"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "QUADRATIC", "t": 2, "k": "word", "c": ["Like the equation ax² + bx + c = 0", "Of the second degree"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "ALANTURING", "t": 2, "k": "proper", "c": ["British code breaker of Bletchley Park", "Namesake of computing's highest award"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "BINARYTREE", "t": 3, "k": "phrase", "c": ["Structure in which each node has at most two children", "It has a root and leaves but is drawn growing downward"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "PYTHAGORAS", "t": 1, "k": "proper", "c": ["Greek of right-triangle theorem fame", "Sage of Samos credited with a² + b² = c²"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "ARCHIMEDES", "t": 2, "k": "proper", "c": ["Greek who reputedly shouted \"Eureka!\"", "Syracusan who bounded pi between 223/71 and 22/7"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "TERENCETAO", "t": 4, "k": "proper", "c": ["Fields Medalist at UCLA", "Ben Green's partner in a theorem on primes in arithmetic progression"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "VONNEUMANN", "t": 3, "k": "proper", "c": ["John ___, namesake of a stored-program computer architecture", "Hungarian-born polymath who co-founded game theory"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "TURINGTEST", "t": 2, "k": "phrase", "c": ["Imitation game for machines", "Exam a chatbot hopes to pass"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "NPCOMPLETE", "t": 4, "k": "phrase", "c": ["Like the Boolean satisfiability problem", "As hard as anything whose answers can be checked quickly"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "LINKEDLIST", "t": 3, "k": "phrase", "c": ["Chain of nodes joined by pointers", "Structure with a head and perhaps a tail"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "BUBBLESORT", "t": 3, "k": "phrase", "c": ["Simple algorithm that swaps adjacent items", "Quadratic-time method with an effervescent name"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "OPENSOURCE", "t": 2, "k": "phrase", "c": ["Like Linux and Firefox", "Free to fork"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "PSEUDOCODE", "t": 3, "k": "word", "c": ["Informal outline of a program", "Algorithm sketch that will not compile"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "TRUTHTABLE", "t": 3, "k": "phrase", "c": ["Grid of T's and F's", "Chart for evaluating a logical formula"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "CONJECTURE", "t": 2, "k": "word", "c": ["Unproven mathematical claim", "Goldbach's remains open"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "HYPOTENUSE", "t": 2, "k": "word", "c": ["Longest side of a right triangle", "c, in a² + b² = c²"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "POLYNOMIAL", "t": 2, "k": "word", "c": ["Expression like x² + 3x + 2", "Kind of time that defines the class P"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "DERIVATIVE", "t": 2, "k": "word", "c": ["Slope of a tangent line, in calculus", "dy/dx"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "EIGENVALUE", "t": 4, "k": "word", "c": ["The scalar λ in Av = λv", "Characteristic root of a matrix"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "TWINPRIMES", "t": 3, "k": "phrase", "c": ["11 and 13, e.g.", "Subject of an open question about pairs that differ by 2"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "IRRATIONAL", "t": 2, "k": "word", "c": ["Like pi or the square root of 2", "Not expressible as a fraction"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "GAMETHEORY", "t": 2, "k": "phrase", "c": ["Study of strategic decision-making", "Field of the prisoner's dilemma"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "RUBIKSCUBE", "t": 1, "k": "proper", "c": ["3x3x3 twisty puzzle", "Toy that can always be solved in 20 moves or fewer"], "tags": ["mathcs", "puzzles"], "theme": "mathcs"}
+{"a": "PRIMENUMBER", "t": 1, "k": "phrase", "c": ["2, 3, 5 or 7", "It has exactly two positive divisors"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "ISAACNEWTON", "t": 1, "k": "proper", "c": ["Physicist of falling-apple legend", "\"Principia\" author"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "ADALOVELACE", "t": 2, "k": "proper", "c": ["Byron's daughter, often called the first programmer", "Countess who annotated plans for the Analytical Engine"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "GRACEHOPPER", "t": 3, "k": "proper", "c": ["Navy rear admiral and COBOL pioneer", "Yale Ph.D. who wrote the first compiler"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "DONALDKNUTH", "t": 3, "k": "proper", "c": ["\"The Art of Computer Programming\" author", "Creator of TeX"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "EMMYNOETHER", "t": 4, "k": "proper", "c": ["German algebraist whose theorem links symmetries to conservation laws", "Göttingen mathematician Einstein praised as a genius"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "ANDREWWILES", "t": 3, "k": "proper", "c": ["Prover of Fermat's Last Theorem", "Englishman who settled a 358-year-old problem in the 1990s"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "GEORGEBOOLE", "t": 3, "k": "proper", "c": ["English logician behind true/false algebra", "\"The Laws of Thought\" author"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "MODUSPONENS", "t": 4, "k": "foreign", "c": ["Rule: if P implies Q, and P, then Q", "Latin-named inference that affirms the antecedent"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "GOLDENRATIO", "t": 2, "k": "phrase", "c": ["About 1.618", "Phi"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "MOBIUSSTRIP", "t": 2, "k": "phrase", "c": ["One-sided surface made with a half-twist", "Loop an ant could cover entirely without crossing an edge"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "KLEINBOTTLE", "t": 4, "k": "phrase", "c": ["Closed surface with no distinct inside or outside", "Nonorientable shape that needs four dimensions to avoid crossing itself"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "VENNDIAGRAM", "t": 1, "k": "phrase", "c": ["Chart of overlapping circles", "Picture of sets and their intersections"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "GRAPHTHEORY", "t": 3, "k": "phrase", "c": ["Study of vertices and edges", "Field born from the bridges of Königsberg"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "PROBABILITY", "t": 1, "k": "word", "c": ["Likelihood", "It is always between 0 and 1"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "HEXADECIMAL", "t": 3, "k": "word", "c": ["Base 16", "System in which F means 15"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "PERMUTATION", "t": 3, "k": "word", "c": ["Ordered arrangement", "One of 120 for five distinct objects"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "BINARYSEARCH", "t": 3, "k": "phrase", "c": ["Halving method for finding an item in a sorted list", "Logarithmic-time lookup"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "NUMBERTHEORY", "t": 3, "k": "phrase", "c": ["Study of the integers", "Gauss's \"queen of mathematics\""], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "CRYPTOGRAPHY", "t": 2, "k": "word", "c": ["Science of secret codes", "Field of RSA and Diffie-Hellman"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "INFINITELOOP", "t": 2, "k": "phrase", "c": ["Code that never exits", "Result of \"while (true)\" with no break"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "LEONHARDEULER", "t": 3, "k": "proper", "c": ["Swiss mathematician for whom the number e is named", "Solver of the Königsberg bridge problem"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "CLAUDESHANNON", "t": 4, "k": "proper", "c": ["Father of information theory", "Bell Labs juggler and unicyclist who popularized the \"bit\""], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "LINUSTORVALDS", "t": 3, "k": "proper", "c": ["Finnish creator of a famous open-source kernel", "Developer of Git"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "TIMBERNERSLEE", "t": 3, "k": "proper", "c": ["Inventor of the World Wide Web", "CERN scientist who wrote the first web browser"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "TURINGMACHINE", "t": 3, "k": "phrase", "c": ["Abstract computer with an infinitely long tape", "Theoretical device at the heart of the halting problem"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "STACKOVERFLOW", "t": 3, "k": "phrase", "c": ["Error caused by too-deep recursion", "Q&A site for programmers"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "PERFECTNUMBER", "t": 3, "k": "phrase", "c": ["6 or 28", "It equals the sum of its proper divisors"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "PASCALSTRIANGLE", "t": 3, "k": "phrase", "c": ["Array of binomial coefficients", "Pyramid of integers whose rows sum to powers of 2"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "MACHINELEARNING", "t": 2, "k": "phrase", "c": ["Field in which models are trained on data", "Discipline of gradient descent and backpropagation"], "tags": ["mathcs"], "theme": "mathcs"}
+{"a": "GREEDYALGORITHM", "t": 4, "k": "phrase", "c": ["Method that always takes the locally best choice", "Approach behind Kruskal's and Huffman's procedures"], "tags": ["mathcs"], "theme": "mathcs"}

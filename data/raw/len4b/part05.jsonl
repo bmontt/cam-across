@@ -1,0 +1,105 @@
+{"a":"MACE","t":3,"k":"word","c":["Medieval spiked club","Spice made from nutmeg's outer covering"],"tags":["food"]}
+{"a":"MADE","t":1,"k":"word","c":["Created","Compelled"],"tags":[]}
+{"a":"MAID","t":1,"k":"word","c":["Hotel room cleaner","Marian, to Robin Hood"],"tags":[]}
+{"a":"MAIL","t":1,"k":"word","c":["Letters and packages","Knight's chain armor"],"tags":[]}
+{"a":"MAIN","t":1,"k":"word","c":["Primary","Water pipe under the street"],"tags":[]}
+{"a":"MAKE","t":1,"k":"word","c":["Create","Car brand"],"tags":[]}
+{"a":"MALL","t":1,"k":"word","c":["Shopping center","National ___ in Washington"],"tags":[]}
+{"a":"MALT","t":2,"k":"word","c":["Milkshake flavoring","Barley prepared for brewing"],"tags":["food"]}
+{"a":"MAMA","t":1,"k":"word","c":["Papa's partner","One of the Three Bears"],"tags":[]}
+{"a":"MANE","t":1,"k":"word","c":["Lion's hair","Thick head of hair"],"tags":[]}
+{"a":"MANY","t":1,"k":"word","c":["Lots of","Word before \"happy returns\""],"tags":[]}
+{"a":"MAPS","t":1,"k":"word","c":["Atlas pages","Functions, in math"],"tags":["mathcs","travel"]}
+{"a":"MARE","t":2,"k":"word","c":["Female horse","Dark lunar plain"],"tags":["science"]}
+{"a":"MARK","t":1,"k":"word","c":["Target","Gospel after Matthew"],"tags":[]}
+{"a":"MARS","t":1,"k":"proper","c":["Red Planet","Candy company that makes M&M's"],"tags":["science","food"]}
+{"a":"MART","t":3,"k":"word","c":["Store, in names","Trading center"],"tags":[]}
+{"a":"MASH","t":1,"k":"word","c":["Crush, as potatoes","Sitcom set during the Korean War"],"tags":["film","food"]}
+{"a":"MASK","t":1,"k":"word","c":["Halloween face covering","Bits used to filter other bits"],"tags":["mathcs"]}
+{"a":"MASS","t":1,"k":"word","c":["Church service","Force divided by acceleration"],"tags":["science"]}
+{"a":"MAST","t":2,"k":"word","c":["Sail holder","Flag's place, at half or full"],"tags":[]}
+{"a":"MATE","t":1,"k":"word","c":["Chess game ender","Buddy, in Australia"],"tags":["puzzles"]}
+{"a":"MATH","t":1,"k":"word","c":["Subject with algebra and geometry","Field with Fields Medals"],"tags":["mathcs"]}
+{"a":"MATS","t":1,"k":"word","c":["Yoga class supplies","Wrestling surfaces"],"tags":["sport"]}
+{"a":"MAUL","t":3,"k":"word","c":["Handle roughly","Heavy hammer for splitting wood"],"tags":[]}
+{"a":"MAZE","t":1,"k":"word","c":["Puzzle with dead ends","Corn field attraction in autumn"],"tags":["puzzles"]}
+{"a":"MEAD","t":3,"k":"word","c":["Honey wine","Anthropologist Margaret"],"tags":["food"]}
+{"a":"MEAL","t":1,"k":"word","c":["Breakfast or lunch","Ground grain"],"tags":["food"]}
+{"a":"MEAN","t":1,"k":"word","c":["Unkind","Arithmetic average"],"tags":["mathcs"]}
+{"a":"MEAT","t":1,"k":"word","c":["Butcher's stock","Substance of an argument"],"tags":["food"]}
+{"a":"MEEK","t":2,"k":"word","c":["Mild-mannered","Earth inheritors in the Bible, with \"the\""],"tags":[]}
+{"a":"MEET","t":1,"k":"word","c":["Encounter","Track competition"],"tags":["sport"]}
+{"a":"MELD","t":3,"k":"word","c":["Blend","Lay down, as cards in rummy"],"tags":["puzzles"]}
+{"a":"MELT","t":1,"k":"word","c":["Turn to liquid","Diner sandwich with gooey cheese"],"tags":["food"]}
+{"a":"MEMO","t":1,"k":"word","c":["Office note","Line at the bottom of a check"],"tags":[]}
+{"a":"MEND","t":2,"k":"word","c":["Repair","Darn, e.g."],"tags":[]}
+{"a":"MENU","t":1,"k":"word","c":["Restaurant list","Drop-down list on a screen"],"tags":["food","mathcs"]}
+{"a":"MEOW","t":1,"k":"word","c":["Cat's cry","Request for kibble"],"tags":[]}
+{"a":"MERE","t":2,"k":"word","c":["Nothing more than","Trifling"],"tags":[]}
+{"a":"MESA","t":2,"k":"word","c":["Flat-topped hill","Arizona city near Phoenix"],"tags":["world"]}
+{"a":"MESH","t":2,"k":"word","c":["Net material","Fit together, as gears"],"tags":[]}
+{"a":"MESS","t":1,"k":"word","c":["Untidy state","Military dining hall"],"tags":[]}
+{"a":"METS","t":2,"k":"proper","c":["New York baseball team","Team of the 1969 \"Miracle\" World Series"],"tags":["sport"]}
+{"a":"MICE","t":1,"k":"word","c":["Cat's prey","Computer peripherals"],"tags":["mathcs"]}
+{"a":"MILD","t":1,"k":"word","c":["Not spicy","Temperate"],"tags":["food"]}
+{"a":"MILE","t":1,"k":"word","c":["5,280 feet","About four laps of a standard track"],"tags":["sport"]}
+{"a":"MILK","t":1,"k":"word","c":["Cereal liquid","Exploit for all it's worth"],"tags":["food"]}
+{"a":"MILL","t":2,"k":"word","c":["Flour-grinding building","Steel ___ (old Pittsburgh workplace)"],"tags":["home"]}
+{"a":"MIME","t":2,"k":"word","c":["Silent performer","Email attachment standard"],"tags":["mathcs"]}
+{"a":"MIND","t":1,"k":"word","c":["Brain","Object to"],"tags":[]}
+{"a":"MINE","t":1,"k":"word","c":["\"That belongs to me\"","Coal source"],"tags":[]}
+{"a":"MINI","t":1,"k":"word","c":["Short skirt","Small 5x5 daily crossword, with \"the\""],"tags":["puzzles"]}
+{"a":"MINK","t":2,"k":"word","c":["Luxurious fur","Weasel relative"],"tags":[]}
+{"a":"MINT","t":1,"k":"word","c":["Julep herb","Coin factory"],"tags":["food"]}
+{"a":"MIRE","t":3,"k":"word","c":["Bog","Entangle"],"tags":[]}
+{"a":"MISS","t":1,"k":"word","c":["Fail to hit","Long for"],"tags":[]}
+{"a":"MIST","t":1,"k":"word","c":["Light fog","Spray lightly"],"tags":[]}
+{"a":"MITE","t":2,"k":"word","c":["Tiny arachnid","Small amount"],"tags":["science"]}
+{"a":"MITT","t":2,"k":"word","c":["Catcher's glove","Romney of Utah"],"tags":["sport"]}
+{"a":"MOAN","t":1,"k":"word","c":["Groan","Complain"],"tags":[]}
+{"a":"MOAT","t":2,"k":"word","c":["Castle's water barrier","Competitive advantage, in investor lingo"],"tags":[]}
+{"a":"MOBS","t":2,"k":"word","c":["Unruly crowds","Enemies, in Minecraft"],"tags":["puzzles"]}
+{"a":"MOCK","t":2,"k":"word","c":["Make fun of","Imitation"],"tags":[]}
+{"a":"MODE","t":2,"k":"word","c":["Pie a la ___","Most frequent value in a data set"],"tags":["mathcs","food"]}
+{"a":"MOLD","t":2,"k":"word","c":["Jell-O shaper","Blue cheese's veins"],"tags":["food"]}
+{"a":"MOLE","t":2,"k":"word","c":["Burrowing mammal","Chemist's unit of about 6.022 x 10^23"],"tags":["science"]}
+{"a":"MOLT","t":3,"k":"word","c":["Shed feathers","Lose one's skin, as a snake"],"tags":["science"]}
+{"a":"MOMS","t":1,"k":"word","c":["Dads' partners","May honorees"],"tags":[]}
+{"a":"MONK","t":2,"k":"word","c":["Monastery resident","Jazz pianist Thelonious"],"tags":["music"]}
+{"a":"MONO","t":2,"k":"word","c":["Not stereo","Prefix meaning \"one\""],"tags":["music"]}
+{"a":"MOOD","t":1,"k":"word","c":["Emotional state","Indicative or subjunctive"],"tags":[]}
+{"a":"MOON","t":1,"k":"word","c":["Earth's satellite","Titan, to Saturn"],"tags":["science"]}
+{"a":"MOOR","t":3,"k":"word","c":["Tie up, as a boat","Heathland in \"Wuthering Heights\""],"tags":[]}
+{"a":"MOOS","t":1,"k":"word","c":["Barn sounds","Lows"],"tags":[]}
+{"a":"MOOT","t":3,"k":"word","c":["Purely academic","Kind of court for law students"],"tags":[]}
+{"a":"MOPE","t":2,"k":"word","c":["Sulk","Act like Eeyore"],"tags":[]}
+{"a":"MOPS","t":1,"k":"word","c":["Cleans the floor","Thick heads of hair"],"tags":[]}
+{"a":"MORE","t":1,"k":"word","c":["Additional","Oliver Twist's request"],"tags":[]}
+{"a":"MOSS","t":1,"k":"word","c":["Soft green growth on rocks","What a rolling stone doesn't gather"],"tags":["science"]}
+{"a":"MOST","t":1,"k":"word","c":["The majority of","Word before \"valuable player\""],"tags":[]}
+{"a":"MOTH","t":1,"k":"word","c":["Insect drawn to a flame","Sweater eater"],"tags":["science"]}
+{"a":"MOVE","t":1,"k":"word","c":["Chess turn","Relocate"],"tags":["puzzles"]}
+{"a":"MOWS","t":2,"k":"word","c":["Cuts the grass","Flattens, with \"down\""],"tags":[]}
+{"a":"MUCH","t":1,"k":"word","c":["A lot","\"___ Ado About Nothing\""],"tags":[]}
+{"a":"MUCK","t":3,"k":"word","c":["Gooey mud","Clean (out), as a stable"],"tags":[]}
+{"a":"MUGS","t":1,"k":"word","c":["Coffee cups","Makes faces for the camera"],"tags":[]}
+{"a":"MULE","t":2,"k":"word","c":["Horse-donkey hybrid","Backless slipper"],"tags":[]}
+{"a":"MULL","t":3,"k":"word","c":["Ponder, with \"over\"","Heat with spices, as cider"],"tags":["food"]}
+{"a":"MUMS","t":2,"k":"word","c":["Fall flowers","British mothers"],"tags":[]}
+{"a":"MUSE","t":2,"k":"word","c":["Source of inspiration","Calliope or Clio"],"tags":[]}
+{"a":"MUSH","t":2,"k":"word","c":["Sled dog command","Soft, soggy stuff"],"tags":[]}
+{"a":"MUSK","t":2,"k":"word","c":["Perfume scent","Tesla's Elon"],"tags":[]}
+{"a":"MUST","t":1,"k":"word","c":["Have to","Essential thing"],"tags":[]}
+{"a":"MUTE","t":1,"k":"word","c":["Silent","Trumpet accessory"],"tags":["music"]}
+{"a":"MUTT","t":2,"k":"word","c":["Mixed-breed dog","Jeff's comic strip partner"],"tags":[]}
+{"a":"MYTH","t":1,"k":"word","c":["Legend","Popular misconception"],"tags":[]}
+{"a":"MAUI","t":2,"k":"proper","c":["Hawaiian island","Demigod in \"Moana\""],"tags":["film","travel"]}
+{"a":"MALI","t":3,"k":"proper","c":["Timbuktu's country","Landlocked African nation whose capital is Bamako"],"tags":["world"]}
+{"a":"MEGA","t":2,"k":"word","c":["Huge, informally","Prefix meaning \"million\""],"tags":["mathcs"]}
+{"a":"MEME","t":1,"k":"word","c":["Viral internet image","Term coined by Richard Dawkins"],"tags":[]}
+{"a":"MICA","t":3,"k":"word","c":["Flaky mineral","Glittery component of granite"],"tags":["science"]}
+{"a":"MOJO","t":2,"k":"word","c":["Magic charm","Winning groove"],"tags":[]}
+{"a":"MAYO","t":2,"k":"word","c":["Sandwich spread, for short","Clinic name in Minnesota"],"tags":["food"]}
+{"a":"MACS","t":2,"k":"word","c":["Apple computers","Big burgers, informally"],"tags":["mathcs"]}
+{"a":"MAGI","t":3,"k":"word","c":["Three wise men","Gift bearers in an O. Henry title"],"tags":[]}
+{"a":"MEWS","t":3,"k":"word","c":["Kitten cries","London lane lined with former stables"],"tags":[]}

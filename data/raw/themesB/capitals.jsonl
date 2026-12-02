@@ -1,0 +1,35 @@
+{"a": "BUDAPEST", "t": 1, "k": "proper", "c": ["Capital of Hungary", "City formed in 1873 by merging towns on either side of the Danube"], "tags": ["world"], "theme": "capitals"}
+{"a": "HELSINKI", "t": 2, "k": "proper", "c": ["Capital of Finland", "Host of the 1952 Summer Olympics"], "tags": ["world"], "theme": "capitals"}
+{"a": "BRUSSELS", "t": 1, "k": "proper", "c": ["Capital of Belgium", "Home of the Manneken Pis statue"], "tags": ["world"], "theme": "capitals"}
+{"a": "CANBERRA", "t": 2, "k": "proper", "c": ["Capital of Australia", "Planned city chosen as a compromise between Sydney and Melbourne"], "tags": ["world"], "theme": "capitals"}
+{"a": "DAMASCUS", "t": 2, "k": "proper", "c": ["Capital of Syria", "City that gave its name to a patterned steel"], "tags": ["world"], "theme": "capitals"}
+{"a": "BELGRADE", "t": 2, "k": "proper", "c": ["Capital of Serbia", "City where the Sava meets the Danube"], "tags": ["world"], "theme": "capitals"}
+{"a": "BRASILIA", "t": 2, "k": "proper", "c": ["Capital of Brazil", "City planned by Lucio Costa, with buildings by Oscar Niemeyer"], "tags": ["world"], "theme": "capitals"}
+{"a": "NEWDELHI", "t": 1, "k": "proper", "c": ["Capital of India", "City designed by Edwin Lutyens and inaugurated in 1931"], "tags": ["world"], "theme": "capitals"}
+{"a": "AMSTERDAM", "t": 1, "k": "proper", "c": ["Capital of the Netherlands", "City of the Rijksmuseum and more than 100 kilometers of canals"], "tags": ["world"], "theme": "capitals"}
+{"a": "STOCKHOLM", "t": 1, "k": "proper", "c": ["Capital of Sweden", "City spread across 14 islands where most Nobel Prizes are presented"], "tags": ["world"], "theme": "capitals"}
+{"a": "REYKJAVIK", "t": 2, "k": "proper", "c": ["Capital of Iceland", "Site of the 1972 Fischer-Spassky chess match"], "tags": ["world"], "theme": "capitals"}
+{"a": "BUCHAREST", "t": 2, "k": "proper", "c": ["Capital of Romania", "Home of the enormous Palace of the Parliament"], "tags": ["world"], "theme": "capitals"}
+{"a": "LJUBLJANA", "t": 3, "k": "proper", "c": ["Capital of Slovenia", "City whose symbol is a dragon"], "tags": ["world"], "theme": "capitals"}
+{"a": "ISLAMABAD", "t": 2, "k": "proper", "c": ["Capital of Pakistan", "Planned city that replaced Karachi as a seat of government in the 1960s"], "tags": ["world"], "theme": "capitals"}
+{"a": "KATHMANDU", "t": 2, "k": "proper", "c": ["Capital of Nepal", "City in a namesake valley in the Himalayan foothills"], "tags": ["world"], "theme": "capitals"}
+{"a": "SINGAPORE", "t": 1, "k": "proper", "c": ["Island city-state at the tip of the Malay Peninsula", "Its name means \"Lion City\""], "tags": ["world"], "theme": "capitals"}
+{"a": "COPENHAGEN", "t": 1, "k": "proper", "c": ["Capital of Denmark", "Home of Tivoli Gardens and a Little Mermaid statue"], "tags": ["world"], "theme": "capitals"}
+{"a": "WELLINGTON", "t": 2, "k": "proper", "c": ["Capital of New Zealand", "World's southernmost capital of a sovereign state"], "tags": ["world"], "theme": "capitals"}
+{"a": "MONTEVIDEO", "t": 2, "k": "proper", "c": ["Capital of Uruguay", "Host city of the first World Cup final, in 1930"], "tags": ["world"], "theme": "capitals"}
+{"a": "ADDISABABA", "t": 2, "k": "proper", "c": ["Capital of Ethiopia", "Headquarters of the African Union"], "tags": ["world"], "theme": "capitals"}
+{"a": "BRATISLAVA", "t": 3, "k": "proper", "c": ["Capital of Slovakia", "Only national capital that borders two other countries"], "tags": ["world"], "theme": "capitals"}
+{"a": "MEXICOCITY", "t": 1, "k": "proper", "c": ["North America's most populous metropolis", "Capital built on the site of Tenochtitlan"], "tags": ["world"], "theme": "capitals"}
+{"a": "WASHINGTON", "t": 1, "k": "proper", "c": ["Capital of the United States", "City laid out by Pierre L'Enfant"], "tags": ["world"], "theme": "capitals"}
+{"a": "GEORGETOWN", "t": 3, "k": "proper", "c": ["Capital of Guyana", "South American capital at the mouth of the Demerara River"], "tags": ["world"], "theme": "capitals"}
+{"a": "BUENOSAIRES", "t": 1, "k": "proper", "c": ["Capital of Argentina", "Its residents are called portenos"], "tags": ["world"], "theme": "capitals"}
+{"a": "KUALALUMPUR", "t": 2, "k": "proper", "c": ["Capital of Malaysia", "Its name means \"muddy confluence\""], "tags": ["world"], "theme": "capitals"}
+{"a": "TEGUCIGALPA", "t": 3, "k": "proper", "c": ["Capital of Honduras", "Central American capital whose name is often said to mean \"silver hills\""], "tags": ["world"], "theme": "capitals"}
+{"a": "PORTOFSPAIN", "t": 3, "k": "proper", "c": ["Capital of Trinidad and Tobago", "Caribbean capital known for its Carnival and steelpan bands"], "tags": ["world"], "theme": "capitals"}
+{"a": "ULAANBAATAR", "t": 3, "k": "proper", "c": ["Capital of Mongolia", "Its name means \"Red Hero\""], "tags": ["world"], "theme": "capitals"}
+{"a": "VATICANCITY", "t": 1, "k": "proper", "c": ["Enclave within Rome where the pope lives", "World's smallest sovereign state"], "tags": ["world"], "theme": "capitals"}
+{"a": "OUAGADOUGOU", "t": 4, "k": "proper", "c": ["Capital of Burkina Faso", "African capital that hosts the biennial FESPACO film festival"], "tags": ["world"], "theme": "capitals"}
+{"a": "SANTODOMINGO", "t": 2, "k": "proper", "c": ["Capital of the nation that shares Hispaniola with Haiti", "Oldest continuously inhabited European-founded settlement in the Americas"], "tags": ["world"], "theme": "capitals"}
+{"a": "PORTAUPRINCE", "t": 2, "k": "proper", "c": ["Capital of Haiti", "Caribbean capital on the Gulf of Gonave"], "tags": ["world"], "theme": "capitals"}
+{"a": "ANTANANARIVO", "t": 4, "k": "proper", "c": ["Capital of Madagascar", "Its name means \"city of the thousand\""], "tags": ["world"], "theme": "capitals"}
+{"a": "GUATEMALACITY", "t": 3, "k": "proper", "c": ["Capital of the nation between Mexico and Honduras", "Most populous urban area in Central America"], "tags": ["world"], "theme": "capitals"}

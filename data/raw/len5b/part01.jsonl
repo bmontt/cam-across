@@ -1,0 +1,97 @@
+{"a":"EAGER","t":1,"k":"word","c":["Keen and enthusiastic","Like a certain proverbial beaver"],"tags":[]}
+{"a":"EAGLE","t":1,"k":"word","c":["Bird on the Great Seal of the United States","Two under par on a hole"],"tags":["sport"]}
+{"a":"EARLY","t":1,"k":"word","c":["Ahead of schedule","Like the bird that gets the worm"],"tags":[]}
+{"a":"EARNS","t":1,"k":"word","c":["Makes, as a salary","Merits"],"tags":[]}
+{"a":"EARTH","t":1,"k":"word","c":["Third planet from the sun","Ground, to a British electrician"],"tags":["science"]}
+{"a":"EASED","t":1,"k":"word","c":["Made less difficult","Slid gently, as into a parking spot"],"tags":[]}
+{"a":"EASEL","t":1,"k":"word","c":["Stand for a painter's canvas","Three-legged support in a studio"],"tags":[]}
+{"a":"EASES","t":1,"k":"word","c":["Lessens, as tension","Lets up"],"tags":[]}
+{"a":"EATEN","t":1,"k":"word","c":["Consumed, as a meal","Polished off"],"tags":["food"]}
+{"a":"EATER","t":2,"k":"word","c":["Picky ___","Person holding a fork, perhaps"],"tags":["food"]}
+{"a":"EAVES","t":2,"k":"word","c":["Roof overhangs","Where icicles often form on a house"],"tags":[]}
+{"a":"EBBED","t":2,"k":"word","c":["Receded, as the tide","Went out, in a way"],"tags":[]}
+{"a":"EBONY","t":2,"k":"word","c":["Dark, dense wood traditionally used for black piano keys","Jet-black hue"],"tags":["music"]}
+{"a":"EBOOK","t":2,"k":"word","c":["Kindle download","Novel with no spine?"],"tags":[]}
+{"a":"ECLAT","t":4,"k":"word","c":["Brilliant showiness","Dazzling flair in a performance"],"tags":[]}
+{"a":"EDGED","t":2,"k":"word","c":["Narrowly defeated, with \"out\"","Trimmed along the border of a lawn"],"tags":[]}
+{"a":"EDGES","t":1,"k":"word","c":["A square has four of them","They join vertices in a graph"],"tags":["mathcs"]}
+{"a":"EDICT","t":3,"k":"word","c":["Official decree","Ruler's proclamation with the force of law"],"tags":[]}
+{"a":"EDITS","t":1,"k":"word","c":["Revises, as a manuscript","Tracked changes, for example"],"tags":[]}
+{"a":"EERIE","t":1,"k":"word","c":["Spooky","Like a creaking door in a deserted house"],"tags":[]}
+{"a":"EGRET","t":2,"k":"word","c":["White wading bird","Heron relative with showy breeding plumes"],"tags":["science"]}
+{"a":"EIGHT","t":1,"k":"word","c":["Number of legs on a spider","Cube of two"],"tags":["mathcs"]}
+{"a":"EJECT","t":2,"k":"word","c":["Throw out, as from a game","Button that once freed a videotape"],"tags":[]}
+{"a":"ELATE","t":2,"k":"word","c":["Fill with joy","Send over the moon"],"tags":[]}
+{"a":"ELBOW","t":1,"k":"word","c":["Joint in the middle of the arm","Kind of macaroni"],"tags":["food"]}
+{"a":"ELDER","t":2,"k":"word","c":["Respected older person","Senior member of a tribe or church"],"tags":[]}
+{"a":"ELECT","t":1,"k":"word","c":["Choose by voting","Word that follows \"president-\" before an inauguration"],"tags":[]}
+{"a":"ELEGY","t":3,"k":"word","c":["Mournful poem","Verse written in remembrance"],"tags":[]}
+{"a":"ELITE","t":1,"k":"word","c":["Cream of the crop","Top-tier"],"tags":[]}
+{"a":"ELOPE","t":1,"k":"word","c":["Run off to wed","Skip the big reception, say"],"tags":[]}
+{"a":"ELUDE","t":2,"k":"word","c":["Escape from, as a pursuer","Slip the mind of"],"tags":[]}
+{"a":"ELVES","t":1,"k":"word","c":["Santa's helpers","Legolas and his kin in Tolkien's tales"],"tags":[]}
+{"a":"EMAIL","t":1,"k":"word","c":["Message in an inbox","It may arrive with attachments"],"tags":["mathcs"]}
+{"a":"EMBED","t":2,"k":"word","c":["Insert, as a video in a web page","Journalist traveling with a military unit"],"tags":[]}
+{"a":"EMBER","t":2,"k":"word","c":["Glowing bit left in a fireplace","Campfire remnant that can still start a blaze"],"tags":[]}
+{"a":"EMCEE","t":2,"k":"word","c":["Host of a show","One handling the introductions"],"tags":[]}
+{"a":"EMERY","t":3,"k":"word","c":["___ board (nail file)","Abrasive mineral used for polishing"],"tags":[]}
+{"a":"EMITS","t":2,"k":"word","c":["Gives off, as light","Sends out"],"tags":[]}
+{"a":"EMOJI","t":1,"k":"word","c":["Smiley face in a text, for one","Character that might be a thumbs-up"],"tags":[]}
+{"a":"EMOTE","t":2,"k":"word","c":["Overact","Animated gesture made by a video game avatar"],"tags":[]}
+{"a":"EMPTY","t":1,"k":"word","c":["Containing nothing","Like the set with no elements"],"tags":["mathcs"]}
+{"a":"ENACT","t":2,"k":"word","c":["Pass into law","Perform, as a scene"],"tags":[]}
+{"a":"ENDED","t":1,"k":"word","c":["Finished","Drew the curtain on"],"tags":[]}
+{"a":"ENDOW","t":3,"k":"word","c":["Provide with a permanent fund","Furnish with a talent, say"],"tags":[]}
+{"a":"ENDUP","t":2,"k":"phrase","c":["Finally arrive (at)","Find oneself eventually"],"tags":[]}
+{"a":"ENEMY","t":1,"k":"word","c":["Foe","Opposing side in wartime"],"tags":[]}
+{"a":"ENJOY","t":1,"k":"word","c":["Take pleasure in","Waiter's word when setting down a plate"],"tags":[]}
+{"a":"ENNUI","t":3,"k":"word","c":["Boredom","Listless feeling with a name borrowed from French"],"tags":[]}
+{"a":"ENSUE","t":2,"k":"word","c":["Follow as a result","Come next"],"tags":[]}
+{"a":"ENTER","t":1,"k":"word","c":["Come in","Key that starts a new line"],"tags":["mathcs"]}
+{"a":"ENTRY","t":1,"k":"word","c":["Item in a diary or dictionary","Any answer in a crossword grid"],"tags":["puzzles"]}
+{"a":"ENVOY","t":3,"k":"word","c":["Diplomatic messenger","Government representative on a special mission"],"tags":["world"]}
+{"a":"EPICS","t":2,"k":"word","c":["Long heroic poems","\"The Odyssey\" and \"Beowulf\""],"tags":[]}
+{"a":"EPOCH","t":3,"k":"word","c":["Notable period in history","Division of geologic time shorter than a period"],"tags":["science"]}
+{"a":"EQUAL","t":1,"k":"word","c":["Identical in amount","Peer"],"tags":["mathcs"]}
+{"a":"EQUIP","t":2,"k":"word","c":["Supply with gear","Outfit for an expedition"],"tags":[]}
+{"a":"ERASE","t":1,"k":"word","c":["Rub out","Clear, as a whiteboard"],"tags":[]}
+{"a":"ERECT","t":2,"k":"word","c":["Build, as a monument","Standing straight up"],"tags":[]}
+{"a":"ERODE","t":2,"k":"word","c":["Wear away gradually","Do what rivers do to canyon walls"],"tags":["science"]}
+{"a":"ERRED","t":2,"k":"word","c":["Made a mistake","Slipped up"],"tags":[]}
+{"a":"ERROR","t":1,"k":"word","c":["Mistake","Fielder's misplay on a scorecard"],"tags":["sport"]}
+{"a":"ERUPT","t":2,"k":"word","c":["Blow, as a volcano","Burst suddenly into laughter or applause"],"tags":["science"]}
+{"a":"ESSAY","t":1,"k":"word","c":["Short piece of nonfiction writing","Attempt, formally"],"tags":[]}
+{"a":"ETHER","t":3,"k":"word","c":["Early surgical anesthetic","Organic compound with an oxygen atom between two carbon groups"],"tags":["science"]}
+{"a":"ETHIC","t":2,"k":"word","c":["Work ___","Set of moral principles"],"tags":[]}
+{"a":"ETUDE","t":3,"k":"word","c":["Piano practice piece","Chopin composition meant to build technique"],"tags":["music"]}
+{"a":"EVADE","t":2,"k":"word","c":["Dodge","Sidestep, as a question"],"tags":[]}
+{"a":"EVENS","t":2,"k":"word","c":["Two, four, six and eight","Makes level, with \"out\""],"tags":["mathcs"]}
+{"a":"EVENT","t":1,"k":"word","c":["Happening","Subset of a sample space, in probability"],"tags":["mathcs"]}
+{"a":"EVERY","t":1,"k":"word","c":["Each and ___","\"___ Breath You Take\" (hit by the Police)"],"tags":["music"]}
+{"a":"EVICT","t":2,"k":"word","c":["Force out, as a tenant","Remove from a cache, in computing"],"tags":["mathcs"]}
+{"a":"EVILS","t":2,"k":"word","c":["Lesser of two ___","Contents loosed from Pandora's box"],"tags":[]}
+{"a":"EVOKE","t":3,"k":"word","c":["Bring to mind","Elicit"],"tags":[]}
+{"a":"EXACT","t":1,"k":"word","c":["Precise","Demand and get, as revenge"],"tags":[]}
+{"a":"EXALT","t":3,"k":"word","c":["Praise highly","Raise in rank or esteem"],"tags":[]}
+{"a":"EXAMS","t":1,"k":"word","c":["Finals, for example","Blue book occasions"],"tags":[]}
+{"a":"EXCEL","t":1,"k":"word","c":["Do extremely well","Microsoft spreadsheet program"],"tags":["mathcs"]}
+{"a":"EXERT","t":2,"k":"word","c":["Put forth, as effort","Bring to bear, as influence"],"tags":[]}
+{"a":"EXILE","t":2,"k":"word","c":["Banishment from one's country","Napoleon's condition on Elba"],"tags":["world"]}
+{"a":"EXIST","t":1,"k":"word","c":["Be real","What unicorns don't do"],"tags":[]}
+{"a":"EXITS","t":1,"k":"word","c":["Ways out","Leaves the stage"],"tags":[]}
+{"a":"EXPAT","t":3,"k":"word","c":["Person living abroad, informally","American in Paris, perhaps"],"tags":["travel"]}
+{"a":"EXPEL","t":2,"k":"word","c":["Kick out of school","Force out, as air from the lungs"],"tags":[]}
+{"a":"EXTOL","t":3,"k":"word","c":["Praise enthusiastically","Sing the virtues of"],"tags":[]}
+{"a":"EXTRA","t":1,"k":"word","c":["More than needed","Nonspeaking actor in a crowd scene"],"tags":["film"]}
+{"a":"EXULT","t":3,"k":"word","c":["Rejoice greatly","Celebrate a triumph openly"],"tags":[]}
+{"a":"EATUP","t":2,"k":"phrase","c":["\"Dig in!\"","Consume eagerly, as praise"],"tags":["food"]}
+{"a":"EGYPT","t":1,"k":"proper","c":["Country of the pyramids at Giza","Land crossed by the Suez Canal"],"tags":["world"]}
+{"a":"ELTON","t":1,"k":"proper","c":["Singer ___ John","First name of the \"Rocket Man\" singer"],"tags":["music"]}
+{"a":"EULER","t":3,"k":"proper","c":["Swiss mathematician Leonhard","Mathematician whose name is attached to the constant e"],"tags":["mathcs"]}
+{"a":"EBERT","t":2,"k":"proper","c":["Film critic Roger","Siskel's longtime partner on TV"],"tags":["film"]}
+{"a":"ELIOT","t":2,"k":"proper","c":["T. S. who wrote \"The Waste Land\"","George who wrote \"Middlemarch\""],"tags":[]}
+{"a":"ERNIE","t":1,"k":"proper","c":["Bert's roommate on \"Sesame Street\"","Muppet who sings to his Rubber Duckie"],"tags":[]}
+{"a":"EVITA","t":2,"k":"proper","c":["Musical about Argentina's Eva Peron","Lloyd Webber show featuring \"Don't Cry for Me Argentina\""],"tags":["music","film"]}
+{"a":"EDGAR","t":2,"k":"proper","c":["Poet ___ Allan Poe","Annual award for mystery writers"],"tags":[]}
+{"a":"ELLIS","t":2,"k":"proper","c":["___ Island, historic immigration station in New York Harbor","Island ruled in 1998 to lie mostly in New Jersey"],"tags":["home","world"]}
+{"a":"ECOLE","t":4,"k":"foreign","c":["School, in French","Where a Parisian child learns to read"],"tags":["world"]}

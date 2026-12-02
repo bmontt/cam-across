@@ -1,0 +1,135 @@
+{"a":"FAD","t":1,"k":"word","c":["Passing craze","Pet rock, once"],"tags":[]}
+{"a":"FAN","t":1,"k":"word","c":["Cooling device","Devoted follower"],"tags":[]}
+{"a":"FAR","t":1,"k":"word","c":["Distant","By a wide margin, with \"by\""],"tags":[]}
+{"a":"FAT","t":1,"k":"word","c":["Butter or lard","\"___ chance!\""],"tags":["food"]}
+{"a":"FAX","t":2,"k":"word","c":["Document sent over a phone line","Office machine that screeches"],"tags":[]}
+{"a":"FED","t":1,"k":"word","c":["Gave food to","Central bank of the U.S., with \"the\""],"tags":[]}
+{"a":"FEE","t":1,"k":"word","c":["Charge","Word before \"fi fo fum\""],"tags":[]}
+{"a":"FEW","t":1,"k":"word","c":["Not many","\"A ___ Good Men\""],"tags":["film"]}
+{"a":"FEZ","t":3,"k":"word","c":["Tasseled hat","Moroccan city with a famous medina"],"tags":["world"]}
+{"a":"FIB","t":2,"k":"word","c":["Small lie","Stretch the truth a bit"],"tags":[]}
+{"a":"FIG","t":2,"k":"word","c":["Fruit in a Newton cookie","Tree whose leaves make a classic cover-up"],"tags":["food"]}
+{"a":"FIN","t":1,"k":"word","c":["Shark feature","Five-dollar bill, slangily"],"tags":[]}
+{"a":"FIR","t":2,"k":"word","c":["Evergreen tree","Douglas or balsam"],"tags":[]}
+{"a":"FIT","t":1,"k":"word","c":["In good shape","Tantrum"],"tags":[]}
+{"a":"FIX","t":1,"k":"word","c":["Repair","Tricky spot"],"tags":[]}
+{"a":"FLY","t":1,"k":"word","c":["Travel by plane","Zipper on jeans"],"tags":["travel"]}
+{"a":"FOE","t":2,"k":"word","c":["Enemy","One on the other side"],"tags":[]}
+{"a":"FOG","t":1,"k":"word","c":["Thick mist","San Francisco blanket"],"tags":["travel"]}
+{"a":"FOR","t":1,"k":"word","c":["In favor of","Loop keyword in many programming languages"],"tags":["mathcs"]}
+{"a":"FOX","t":1,"k":"word","c":["Sly animal","Network of \"The Simpsons\""],"tags":[]}
+{"a":"FRY","t":1,"k":"word","c":["Cook in oil","Young fish"],"tags":["food"]}
+{"a":"FUN","t":1,"k":"word","c":["Good times","What time flies while you're having"],"tags":[]}
+{"a":"FUR","t":1,"k":"word","c":["Animal coat","Mink or sable"],"tags":[]}
+{"a":"FAB","t":2,"k":"word","c":["Terrific, informally","Like the Beatles' four, in a nickname"],"tags":["music"]}
+{"a":"FEN","t":4,"k":"word","c":["Marshy area","Low wetland of eastern England"],"tags":["world"]}
+{"a":"FOB","t":3,"k":"word","c":["Key chain attachment","Pocket watch ornament"],"tags":[]}
+{"a":"FRO","t":3,"k":"word","c":["To and ___","Big rounded hairdo, for short"],"tags":[]}
+{"a":"FOP","t":4,"k":"word","c":["Dandy","Vain dresser of Restoration comedy"],"tags":[]}
+{"a":"FEY","t":4,"k":"word","c":["Whimsically otherworldly","Tina who created \"30 Rock\""],"tags":["film"]}
+{"a":"FBI","t":1,"k":"abbr","c":["G-man's org.","Org. with a Most Wanted list"],"tags":[]}
+{"a":"FDA","t":2,"k":"abbr","c":["Drug-approving org.","Agency behind nutrition labels: Abbr."],"tags":["food"]}
+{"a":"FAQ","t":2,"k":"abbr","c":["Website help section, for short","List for newbies, briefly"],"tags":["mathcs"]}
+{"a":"FYI","t":1,"k":"abbr","c":["\"Just so you know,\" briefly","Memo heading"],"tags":[]}
+{"a":"FEB","t":1,"k":"abbr","c":["Shortest mo.","Black History Mo."],"tags":[]}
+{"a":"FRI","t":1,"k":"abbr","c":["Day before Sat.","Last day of the workweek: Abbr."],"tags":[]}
+{"a":"FDR","t":2,"k":"proper","c":["New Deal pres.","Only pres. elected four times"],"tags":["world"]}
+{"a":"GAB","t":2,"k":"word","c":["Chat idly","Chew the fat"],"tags":[]}
+{"a":"GAG","t":2,"k":"word","c":["Joke","Sight ___ (visual joke)"],"tags":[]}
+{"a":"GAL","t":2,"k":"word","c":["Guy's counterpart","Gadot of \"Wonder Woman\""],"tags":["film"]}
+{"a":"GAP","t":1,"k":"word","c":["Space between things","Clothing chain founded in San Francisco"],"tags":[]}
+{"a":"GAS","t":1,"k":"word","c":["Fuel at the pump","Neon or argon"],"tags":["science"]}
+{"a":"GEL","t":2,"k":"word","c":["Hair product","Come together, as a team"],"tags":[]}
+{"a":"GEM","t":1,"k":"word","c":["Precious stone","Flawless pitching performance, in slang"],"tags":["sport"]}
+{"a":"GET","t":1,"k":"word","c":["Obtain","Understand"],"tags":[]}
+{"a":"GIG","t":2,"k":"word","c":["Band's booking","Unit of data, informally"],"tags":["music","mathcs"]}
+{"a":"GIN","t":2,"k":"word","c":["Martini liquor","Rummy variant"],"tags":["food","puzzles"]}
+{"a":"GNU","t":3,"k":"word","c":["Wildebeest","Free software project founded by Richard Stallman"],"tags":["mathcs"]}
+{"a":"GOD","t":1,"k":"word","c":["Zeus or Apollo","Member of a pantheon"],"tags":[]}
+{"a":"GOT","t":1,"k":"word","c":["Obtained","\"___ milk?\""],"tags":[]}
+{"a":"GUM","t":1,"k":"word","c":["Chewy stick","Tissue around a tooth"],"tags":[]}
+{"a":"GUT","t":1,"k":"word","c":["Belly","Instinctive, as a reaction"],"tags":[]}
+{"a":"GUY","t":1,"k":"word","c":["Fellow","Rope that steadies a tent"],"tags":[]}
+{"a":"GYM","t":1,"k":"word","c":["Place to work out","Class with dodgeball"],"tags":["sport"]}
+{"a":"GEE","t":2,"k":"word","c":["\"Golly!\"","Command to turn right, to a plow horse"],"tags":[]}
+{"a":"GOO","t":2,"k":"word","c":["Sticky stuff","Baby's syllable"],"tags":[]}
+{"a":"GOB","t":3,"k":"word","c":["Big lump","Sailor, in old slang"],"tags":[]}
+{"a":"GPS","t":1,"k":"abbr","c":["Driver's navigation aid, for short","System using satellites to say \"turn left\""],"tags":["travel"]}
+{"a":"GPA","t":2,"k":"abbr","c":["Transcript no.","4.0 is a perfect one: Abbr."],"tags":[]}
+{"a":"GOP","t":2,"k":"abbr","c":["Republican party, for short","Elephant's party, briefly"],"tags":[]}
+{"a":"GMT","t":3,"k":"abbr","c":["London clock setting: Abbr.","Time standard named for a London borough: Abbr."],"tags":["world"]}
+{"a":"GIF","t":2,"k":"abbr","c":["Looping animated image file","Reaction image format with a disputed pronunciation"],"tags":["mathcs"]}
+{"a":"GRE","t":3,"k":"abbr","c":["Exam for a future Ph.D. student","Test for grad school applicants: Abbr."],"tags":[]}
+{"a":"GUS","t":3,"k":"proper","c":["Mouse in Disney's \"Cinderella\"","Astronaut Grissom"],"tags":["film","science"]}
+{"a":"GOA","t":4,"k":"proper","c":["Indian state known for its beaches","Former Portuguese colony on the Arabian Sea"],"tags":["world","travel"]}
+{"a":"GTO","t":4,"k":"proper","c":["Classic Pontiac muscle car","\"Little ___\" (1964 hit by Ronny & the Daytonas)"],"tags":["music"]}
+{"a":"GAR","t":4,"k":"junk","c":["Needle-nosed fish","Long-snouted swimmer of southern rivers"],"tags":[]}
+{"a":"HAD","t":1,"k":"word","c":["Possessed","Tricked, informally"],"tags":[]}
+{"a":"HAM","t":1,"k":"word","c":["Easter entree, often","Actor who overdoes it"],"tags":["food"]}
+{"a":"HAS","t":1,"k":"word","c":["Owns","___-been (washed-up star)"],"tags":[]}
+{"a":"HAT","t":1,"k":"word","c":["Head covering","___ trick (three goals in a game)"],"tags":["sport"]}
+{"a":"HAY","t":1,"k":"word","c":["Horse feed","What to make while the sun shines"],"tags":[]}
+{"a":"HEM","t":2,"k":"word","c":["Bottom edge of a skirt","Partner of haw"],"tags":[]}
+{"a":"HEN","t":1,"k":"word","c":["Egg layer","Female lobster"],"tags":[]}
+{"a":"HER","t":1,"k":"word","c":["That woman's","2013 Spike Jonze film about a man in love with software"],"tags":["film"]}
+{"a":"HEW","t":3,"k":"word","c":["Chop with an axe","Stick closely (to)"],"tags":[]}
+{"a":"HEX","t":2,"k":"word","c":["Witch's curse","Base-16, for short"],"tags":["mathcs"]}
+{"a":"HEY","t":1,"k":"word","c":["\"___ Jude\" (Beatles hit)","Attention-getting shout"],"tags":["music"]}
+{"a":"HID","t":1,"k":"word","c":["Kept out of sight","Played a kids' game with a seeker"],"tags":[]}
+{"a":"HIM","t":1,"k":"word","c":["That guy","Her counterpart"],"tags":[]}
+{"a":"HIP","t":1,"k":"word","c":["Joint below the waist","Trendy"],"tags":[]}
+{"a":"HIS","t":1,"k":"word","c":["That man's","Label on one of a pair of towels"],"tags":[]}
+{"a":"HIT","t":1,"k":"word","c":["Smash success","Single, double or triple"],"tags":["sport"]}
+{"a":"HOG","t":1,"k":"word","c":["Pig","Take more than one's share of"],"tags":[]}
+{"a":"HOP","t":1,"k":"word","c":["Jump on one foot","Beer-flavoring flower"],"tags":["food"]}
+{"a":"HOT","t":1,"k":"word","c":["Scorching","Stolen, in slang"],"tags":[]}
+{"a":"HOW","t":1,"k":"word","c":["In what way","\"___ come?\""],"tags":[]}
+{"a":"HUB","t":2,"k":"word","c":["Center of a wheel","Atlanta, for Delta"],"tags":["travel"]}
+{"a":"HUE","t":2,"k":"word","c":["Color shade","Property mapped around an artist's wheel"],"tags":[]}
+{"a":"HUG","t":1,"k":"word","c":["Warm embrace","Stay close to, as a curb"],"tags":[]}
+{"a":"HUH","t":1,"k":"word","c":["\"What?\"","Sound of confusion"],"tags":[]}
+{"a":"HUM","t":1,"k":"word","c":["Sing with closed lips","Run smoothly, as an engine"],"tags":["music"]}
+{"a":"HUT","t":1,"k":"word","c":["Simple shelter","Quarterback's shout"],"tags":["sport"]}
+{"a":"HOE","t":2,"k":"word","c":["Garden tool","It breaks ground in a small way"],"tags":[]}
+{"a":"HAH","t":2,"k":"word","c":["\"Gotcha!\"","Scornful laugh"],"tags":[]}
+{"a":"HMM","t":2,"k":"word","c":["\"Let me think ...\"","Solver's murmur over a tough clue"],"tags":["puzzles"]}
+{"a":"HON","t":3,"k":"word","c":["Sweetie","Diner waitress's term of address"],"tags":[]}
+{"a":"HAW","t":3,"k":"word","c":["Hem's partner","Command to turn left, to a mule team"],"tags":[]}
+{"a":"HBO","t":1,"k":"proper","c":["\"Game of Thrones\" network","Cable channel that launched in 1972"],"tags":["film"]}
+{"a":"HAL","t":3,"k":"proper","c":["Computer in \"2001: A Space Odyssey\"","Prince who becomes Henry V"],"tags":["film"]}
+{"a":"HAN","t":2,"k":"proper","c":["Solo in \"Star Wars\"","Chinese dynasty that lasted four centuries"],"tags":["film","world"]}
+{"a":"HRS","t":2,"k":"abbr","c":["60-min. periods","Store sign abbr."],"tags":[]}
+{"a":"HST","t":3,"k":"proper","c":["Pres. after FDR","Initials of the \"Buck stops here\" president"],"tags":["world"]}
+{"a":"HIE","t":4,"k":"junk","c":["Hurry, in old poetry","Hasten, to Shakespeare"],"tags":[]}
+{"a":"ICE","t":1,"k":"word","c":["Frozen water","Clinch, as a win"],"tags":["sport"]}
+{"a":"ICY","t":1,"k":"word","c":["Slippery in winter","Coldly unfriendly"],"tags":[]}
+{"a":"ILL","t":1,"k":"word","c":["Under the weather","\"___ at ease\""],"tags":[]}
+{"a":"IMP","t":2,"k":"word","c":["Little rascal","Mischievous sprite"],"tags":[]}
+{"a":"INK","t":1,"k":"word","c":["Pen fluid","Squid's defense"],"tags":[]}
+{"a":"INN","t":1,"k":"word","c":["Cozy lodging","Stop for a stagecoach traveler"],"tags":["travel"]}
+{"a":"ION","t":2,"k":"word","c":["Charged particle","Na+ or Cl-"],"tags":["science"]}
+{"a":"IRE","t":2,"k":"word","c":["Anger","It may be raised by an insult"],"tags":[]}
+{"a":"IRK","t":2,"k":"word","c":["Annoy","Get under the skin of"],"tags":[]}
+{"a":"ITS","t":1,"k":"word","c":["Belonging to that thing","Possessive often wrongly given an apostrophe"],"tags":[]}
+{"a":"IVY","t":1,"k":"word","c":["Climbing vine","League that includes Brown and Penn"],"tags":[]}
+{"a":"ILK","t":3,"k":"word","c":["Sort","Kind, somewhat disparagingly"],"tags":[]}
+{"a":"ICK","t":2,"k":"word","c":["\"Gross!\"","Feeling of sudden repulsion, in dating slang, with \"the\""],"tags":[]}
+{"a":"ISM","t":3,"k":"word","c":["Doctrine","Belief system, informally"],"tags":[]}
+{"a":"IFS","t":3,"k":"word","c":["No ___, ands or buts","Hypotheticals"],"tags":[]}
+{"a":"INS","t":3,"k":"word","c":["___ and outs","Connections, informally"],"tags":[]}
+{"a":"IDO","t":2,"k":"phrase","c":["Wedding vow","Words said before a kiss, often"],"tags":[]}
+{"a":"IOU","t":2,"k":"abbr","c":["Debtor's note","Chit"],"tags":[]}
+{"a":"IRS","t":1,"k":"abbr","c":["Tax-collecting org.","Recipient of a 1040: Abbr."],"tags":[]}
+{"a":"IBM","t":2,"k":"proper","c":["Tech giant that built Watson","Maker of the chess-playing Deep Blue"],"tags":["mathcs","puzzles"]}
+{"a":"IDS","t":2,"k":"abbr","c":["Driver's licenses, e.g., for short","Bouncer's requests, briefly"],"tags":[]}
+{"a":"IRA","t":2,"k":"abbr","c":["Retirement acct.","Lyricist Gershwin"],"tags":["music"]}
+{"a":"INC","t":2,"k":"abbr","c":["Co. name ender","Business magazine with an annual 5000 list"],"tags":[]}
+{"a":"IPA","t":3,"k":"abbr","c":["Hoppy brew, for short","Bitter choice at a craft brewery, briefly"],"tags":["food"]}
+{"a":"IPO","t":3,"k":"abbr","c":["Wall St. debut","Going-public event, for short"],"tags":[]}
+{"a":"IAN","t":2,"k":"proper","c":["Actor McKellen","Fleming who created James Bond"],"tags":["film"]}
+{"a":"IKE","t":2,"k":"proper","c":["1950s presidential nickname","Turner who performed with Tina"],"tags":["music"]}
+{"a":"IDA","t":3,"k":"proper","c":["Journalist ___ B. Wells","Mount on Crete where Zeus was said to be raised"],"tags":["world"]}
+{"a":"IOS","t":3,"k":"proper","c":["iPhone's operating system","Android rival"],"tags":["mathcs"]}
+{"a":"ILE","t":3,"k":"foreign","c":["Island, in French","___ de la Cité (Paris site)"],"tags":["world"]}
+{"a":"ICI","t":4,"k":"foreign","c":["Here, in French","Where you are, in Paris"],"tags":["world"]}
+{"a":"ISH","t":3,"k":"junk","c":["Sort of, as a suffix","\"More or less,\" informally"],"tags":[]}

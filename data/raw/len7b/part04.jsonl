@@ -1,0 +1,82 @@
+{"a":"SANDALS","t":1,"k":"word","c":["Beach footwear","Caribbean resort chain"],"tags":["travel"]}
+{"a":"SARDINE","t":2,"k":"word","c":["Small canned fish","Rush-hour subway rider, metaphorically"],"tags":["food"]}
+{"a":"SAUSAGE","t":1,"k":"word","c":["Breakfast link","Bratwurst or kielbasa"],"tags":["food"]}
+{"a":"SCALLOP","t":2,"k":"word","c":["Shellfish with a fan-shaped shell","Wavy edge on a hem"],"tags":["food"]}
+{"a":"SCARLET","t":2,"k":"word","c":["Bright red","Miss ___ (Clue suspect)"],"tags":["puzzles"]}
+{"a":"SCATTER","t":2,"k":"word","c":["Disperse","Kind of plot made of dots"],"tags":["mathcs"]}
+{"a":"SCIENCE","t":1,"k":"word","c":["Chemistry or physics","Subject of a fair full of baking-soda volcanoes"],"tags":["science"]}
+{"a":"SCOOTER","t":1,"k":"word","c":["Kid's two-wheeled ride","Vespa, for one"],"tags":["travel"]}
+{"a":"SCRATCH","t":1,"k":"word","c":["Relieve an itch","Pocket the cue ball"],"tags":["sport"]}
+{"a":"SEAGULL","t":1,"k":"word","c":["Beach bird","Chekhov play, with \"The\""],"tags":[]}
+{"a":"SEASIDE","t":2,"k":"word","c":["Coast","___ Heights (New Jersey boardwalk town)"],"tags":["home","travel"]}
+{"a":"SEASONS","t":1,"k":"word","c":["Fall and winter","Adds salt and pepper to"],"tags":["food"]}
+{"a":"SEAWEED","t":1,"k":"word","c":["Nori or kelp","Sushi roll wrapper"],"tags":["food"]}
+{"a":"SECONDS","t":1,"k":"word","c":["Sixty in a minute","More helpings"],"tags":["food"]}
+{"a":"SECTION","t":1,"k":"word","c":["Part of a newspaper","Conic ___ (parabola or ellipse)"],"tags":["mathcs"]}
+{"a":"SEGMENT","t":2,"k":"word","c":["Orange piece","Part of a line between two points"],"tags":["mathcs"]}
+{"a":"SELTZER","t":2,"k":"word","c":["Fizzy water","Club soda relative"],"tags":["food"]}
+{"a":"SEMINAR","t":2,"k":"word","c":["Small discussion-based class","Graduate course format"],"tags":[]}
+{"a":"SENATOR","t":1,"k":"word","c":["One of 100 in Washington","Ottawa hockey player"],"tags":["sport"]}
+{"a":"SERIOUS","t":1,"k":"word","c":["Not joking","Grave"],"tags":[]}
+{"a":"SERPENT","t":2,"k":"word","c":["Snake","Tempter in Eden"],"tags":[]}
+{"a":"SEVENTH","t":2,"k":"word","c":["Like the inning with a stretch","Scale degree called the leading tone"],"tags":["music","sport"]}
+{"a":"SHAMPOO","t":1,"k":"word","c":["Hair wash","1975 Warren Beatty comedy"],"tags":["film"]}
+{"a":"SHELTER","t":1,"k":"word","c":["Place for rescued pets","Protection from a storm"],"tags":[]}
+{"a":"SHERBET","t":2,"k":"word","c":["Fruity frozen dessert","Rainbow scoop"],"tags":["food"]}
+{"a":"SHERIFF","t":1,"k":"word","c":["County law officer","Woody's job in \"Toy Story\""],"tags":["film"]}
+{"a":"SHUTTLE","t":2,"k":"word","c":["Airport bus","NASA craft retired in 2011"],"tags":["travel","science"]}
+{"a":"SIBLING","t":1,"k":"word","c":["Brother or sister","Kind of rivalry"],"tags":[]}
+{"a":"SIGNALS","t":1,"k":"word","c":["Blinkers","Third-base coach's gestures"],"tags":["sport"]}
+{"a":"SILENCE","t":1,"k":"word","c":["Complete quiet","Golden thing, in a saying"],"tags":[]}
+{"a":"SIMILAR","t":1,"k":"word","c":["Alike","Having the same shape but not necessarily the same size"],"tags":["mathcs"]}
+{"a":"SINCERE","t":2,"k":"word","c":["Heartfelt","Like the pumpkin patch Linus seeks"],"tags":[]}
+{"a":"SKILLET","t":2,"k":"word","c":["Frying pan","Cast-iron cookware"],"tags":["food"]}
+{"a":"SLEEPER","t":2,"k":"word","c":["Surprise hit","Train car with berths"],"tags":["travel","film"]}
+{"a":"SLIPPER","t":1,"k":"word","c":["Cozy house shoe","Cinderella's glass item"],"tags":[]}
+{"a":"SNEAKER","t":1,"k":"word","c":["Athletic shoe","Air Jordan, for one"],"tags":["sport"]}
+{"a":"SNORKEL","t":2,"k":"word","c":["Breathing tube for a swimmer","Explore a reef without a tank"],"tags":["travel"]}
+{"a":"SNOWMAN","t":1,"k":"word","c":["Frosty, for one","Figure with a carrot nose"],"tags":[]}
+{"a":"SOLOIST","t":2,"k":"word","c":["Featured singer","Concerto star"],"tags":["music"]}
+{"a":"SOPRANO","t":2,"k":"word","c":["Highest voice part","Tony of TV's New Jersey"],"tags":["music","home"]}
+{"a":"SPANIEL","t":2,"k":"word","c":["Cocker ___","Floppy-eared dog"],"tags":[]}
+{"a":"SPARROW","t":2,"k":"word","c":["Small brown songbird","Captain Jack of film"],"tags":["film"]}
+{"a":"SPINACH","t":1,"k":"word","c":["Popeye's power food","Leafy green in saag paneer"],"tags":["food"]}
+{"a":"SQUARES","t":1,"k":"word","c":["Checkerboard spaces","1, 4, 9 and 16"],"tags":["mathcs","puzzles"]}
+{"a":"SQUEEZE","t":2,"k":"word","c":["Hug tightly","Bunt play with a runner on third"],"tags":["sport"]}
+{"a":"STADIUM","t":1,"k":"word","c":["Big sports venue","Where the wave is done"],"tags":["sport"]}
+{"a":"STAMINA","t":2,"k":"word","c":["Endurance","Marathoner's need"],"tags":["sport"]}
+{"a":"STEELER","t":2,"k":"word","c":["Pittsburgh football player","Athlete cheered with Terrible Towels"],"tags":["home","sport"]}
+{"a":"STORIES","t":1,"k":"word","c":["Tales","Floors"],"tags":[]}
+{"a":"STRANGE","t":1,"k":"word","c":["Odd","Flavor of quark"],"tags":["science"]}
+{"a":"STREAMS","t":1,"k":"word","c":["Brooks","Watches online"],"tags":[]}
+{"a":"STRETCH","t":1,"k":"word","c":["Limber up","Home ___ (final part of a race)"],"tags":["sport"]}
+{"a":"STUDIOS","t":2,"k":"word","c":["One-room apartments","Places where albums are recorded"],"tags":["music"]}
+{"a":"SUBJECT","t":1,"k":"word","c":["Topic","Half of a sentence, with the predicate"],"tags":[]}
+{"a":"SUBSETS","t":3,"k":"word","c":["Parts of larger collections, in math","A group of n elements has 2^n of them"],"tags":["mathcs"]}
+{"a":"SUNDAES","t":2,"k":"word","c":["Ice cream treats with toppings","Desserts with cherries on top"],"tags":["food"]}
+{"a":"SUNRISE","t":1,"k":"word","c":["Dawn","Tequila ___ (cocktail)"],"tags":[]}
+{"a":"SURFACE","t":1,"k":"word","c":["Outer layer","Come up for air"],"tags":[]}
+{"a":"SURPLUS","t":2,"k":"word","c":["Excess","Opposite of a deficit"],"tags":[]}
+{"a":"SWEATER","t":1,"k":"word","c":["Cardigan or pullover","Mister Rogers' signature garment"],"tags":["home"]}
+{"a":"SYMBOLS","t":2,"k":"word","c":["Plus and minus signs","Au and Ag, on the periodic table"],"tags":["science","mathcs"]}
+{"a":"SUDOKUS","t":2,"k":"word","c":["Number puzzles with 9x9 grids","Logic puzzles with a Japanese name"],"tags":["puzzles"]}
+{"a":"SOLVERS","t":2,"k":"word","c":["Crossword tournament competitors","People with the answers"],"tags":["puzzles"]}
+{"a":"SORTING","t":2,"k":"word","c":["Putting in order","What bubble and heap algorithms do"],"tags":["mathcs"]}
+{"a":"SONATAS","t":3,"k":"word","c":["Works for solo piano, often","Beethoven's \"Moonlight\" and \"Pathétique\""],"tags":["music"]}
+{"a":"SEATTLE","t":1,"k":"proper","c":["Home of the Space Needle","Emerald City of the Northwest"],"tags":["world","travel"]}
+{"a":"SENEGAL","t":3,"k":"proper","c":["Dakar's country","Westernmost nation of mainland Africa"],"tags":["world"]}
+{"a":"SIBERIA","t":2,"k":"proper","c":["Vast region of Russia","Remote posting, figuratively"],"tags":["world"]}
+{"a":"SAMURAI","t":2,"k":"word","c":["Japanese warrior","Kurosawa's \"Seven\""],"tags":["film","world"]}
+{"a":"SIESTAS","t":2,"k":"word","c":["Afternoon naps","Midday breaks in Madrid"],"tags":["world"]}
+{"a":"SEQUELS","t":2,"k":"word","c":["Movie follow-ups","Films with numerals in their titles, often"],"tags":["film"]}
+{"a":"SEQUINS","t":2,"k":"word","c":["Sparkly bits on a gown","Shiny costume disks"],"tags":[]}
+{"a":"SKYLINE","t":2,"k":"word","c":["City outline against the horizon","Postcard view of Manhattan"],"tags":["travel"]}
+{"a":"SPHERES","t":2,"k":"word","c":["Globes","Shapes with volume four-thirds pi r cubed"],"tags":["mathcs"]}
+{"a":"SETSAIL","t":2,"k":"phrase","c":["Begin a voyage","Shove off"],"tags":["travel"]}
+{"a":"SEESAWS","t":2,"k":"word","c":["Playground boards","Goes back and forth"],"tags":[]}
+{"a":"STANDIN","t":2,"k":"phrase","c":["Substitute on a film set","Body double, for one"],"tags":["film"]}
+{"a":"SHUTEYE","t":3,"k":"word","c":["Sleep, informally","Forty winks"],"tags":[]}
+{"a":"SCHERZO","t":4,"k":"word","c":["Lively movement in a symphony","Musical piece whose name means \"joke\" in Italian"],"tags":["music"]}
+{"a":"SALTINE","t":2,"k":"word","c":["Soup cracker","Square from a sleeve"],"tags":["food"]}
+{"a":"SPARTAN","t":3,"k":"word","c":["Austere","Michigan State athlete"],"tags":["sport"]}
+{"a":"STLOUIS","t":2,"k":"proper","c":["Gateway Arch city","Cardinals' home"],"tags":["world","sport"]}

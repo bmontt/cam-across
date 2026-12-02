@@ -1,0 +1,7089 @@
+{
+ "acpt": [
+  {
+   "a": "BLACKSQUARE",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Dark block in a crossword grid",
+    "Grid element limited to about one-sixth of a New York Times crossword"
+   ]
+  },
+  {
+   "a": "CHEATERSQUARE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Black block that doesn't change a crossword grid's entry total",
+    "Crossword constructor's fill-easing addition, also called a helper"
+   ]
+  },
+  {
+   "a": "CONSTRUCTOR",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Person who makes crossword puzzles",
+    "Holder of the byline on a crossword"
+   ]
+  },
+  {
+   "a": "CROSSWORDESE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Entries like ERNE and ETUI, seen more in grids than in life",
+    "Constructor's term for overused short fill"
+   ]
+  },
+  {
+   "a": "DANFEYER",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Speed solver who won six straight ACPT titles from 2010 to 2015",
+    "Music director by profession who has won the ACPT more often than anyone else"
+   ]
+  },
+  {
+   "a": "DOWNSONLY",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Way to solve a crossword while ignoring half the clues",
+    "Self-imposed handicap for speed solvers who never look at the Acrosses"
+   ]
+  },
+  {
+   "a": "ELLENRIPSTEIN",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "2001 ACPT champion",
+    "Baton-twirling crossword champion featured in the documentary 'Wordplay'"
+   ]
+  },
+  {
+   "a": "ERASURES",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Rubbed-out letters on a tournament solver's grid",
+    "Evidence of second thoughts at a crossword competition"
+   ]
+  },
+  {
+   "a": "ERIKAGARD",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "2018 ACPT champion",
+    "Crossword constructor and 'Jeopardy!' champion who became USA Today's puzzle editor"
+   ]
+  },
+  {
+   "a": "HEADPHONES",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Noise-blocking gear worn by ACPT finalists",
+    "They keep crossword finalists from hearing the live commentary"
+   ]
+  },
+  {
+   "a": "LEADERBOARD",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Standings display at a crossword tournament",
+    "Where ACPT competitors check their rank after each puzzle"
+   ]
+  },
+  {
+   "a": "MARRIOTT",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Hotel chain whose Stamford location hosts the ACPT",
+    "Name on the Connecticut ballroom where hundreds of crossword solvers compete each spring"
+   ]
+  },
+  {
+   "a": "PAOLOPASCO",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Constructor who won his first ACPT title in 2024",
+    "Crossword champion and Harvard graduate also known for a 'Jeopardy!' run"
+   ]
+  },
+  {
+   "a": "PUZZLEFIVE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Notoriously hardest round of the ACPT",
+    "Saturday-afternoon crusher that separates the field at the ACPT"
+   ]
+  },
+  {
+   "a": "QUESTIONMARK",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Punctuation that signals wordplay in a crossword clue",
+    "Clue-ending warning to a crossword solver that something punny is afoot"
+   ]
+  },
+  {
+   "a": "REVEALER",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Crossword entry that explains the puzzle's theme",
+    "Late-in-the-grid payoff of a themed crossword"
+   ]
+  },
+  {
+   "a": "SEEDENTRY",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Marquee answer that a themeless crossword is built around",
+    "First thing a constructor places in a wide-open grid"
+   ]
+  },
+  {
+   "a": "SPEEDSOLVER",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Competitor who finishes crosswords in a few minutes",
+    "One for whom a Monday crossword is a two-minute affair"
+   ]
+  },
+  {
+   "a": "STAMFORD",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Connecticut city that hosts the American Crossword Puzzle Tournament",
+    "ACPT's home since 1978, apart from a stretch in Brooklyn"
+   ]
+  },
+  {
+   "a": "SYMMETRY",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "180-degree rotational property of a standard crossword grid",
+    "What makes a crossword's black squares look the same upside down"
+   ]
+  },
+  {
+   "a": "THEMEENTRY",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "One of the long related answers in a crossword",
+    "Answer that a crossword's revealer helps explain"
+   ]
+  },
+  {
+   "a": "THEMELESS",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Like a Friday or Saturday crossword, typically",
+    "Kind of crossword with a 72-entry maximum at The New York Times"
+   ]
+  },
+  {
+   "a": "TIMEBONUS",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Extra ACPT points for finishing a puzzle early",
+    "25 points per full minute to spare, in ACPT scoring"
+   ]
+  },
+  {
+   "a": "TOURNAMENT",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Competition, like the annual one for crossword solvers in Stamford",
+    "The 'T' of ACPT"
+   ]
+  },
+  {
+   "a": "TRIPLESTACK",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Three long entries piled atop one another in a themeless crossword",
+    "Showy feature of a wide-open crossword grid, such as three 15s in adjacent rows"
+   ]
+  },
+  {
+   "a": "TYLERHINMAN",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Champion who won five straight ACPT titles from 2005 to 2009",
+    "Solver who became the youngest ACPT champion at age 20"
+   ]
+  },
+  {
+   "a": "UNCHECKEDLETTER",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Crossword grid cell that belongs to only one answer",
+    "Feature of cryptic crosswords that's forbidden in American-style grids"
+   ]
+  },
+  {
+   "a": "WHITEBOARD",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Giant erasable surface on which ACPT finalists solve",
+    "Onstage grid holder for the ACPT championship round"
+   ]
+  },
+  {
+   "a": "WORDCOUNT",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Number of entries in a crossword grid",
+    "78, at most, for a standard 15x15 themed crossword"
+   ]
+  },
+  {
+   "a": "WORDLIST",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Scored database that a crossword constructor fills grids from",
+    "Constructor's curated file, consulted by grid-filling software"
+   ]
+  }
+ ],
+ "bigworld": [
+  {
+   "a": "ACROPOLIS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Hill in Athens crowned by the Parthenon",
+    "Literally, \"high city\""
+   ]
+  },
+  {
+   "a": "ALHAMBRA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Moorish palace complex in Granada",
+    "Its name comes from the Arabic for \"the red one\""
+   ]
+  },
+  {
+   "a": "ALLBLACKS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "New Zealand's national rugby team",
+    "Team that performs the haka before matches"
+   ]
+  },
+  {
+   "a": "ALMODOVAR",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Spanish director Pedro",
+    "Director of \"Volver\" and \"All About My Mother\""
+   ]
+  },
+  {
+   "a": "AMALFICOAST",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Scenic Italian shoreline south of Naples",
+    "Where Positano and Ravello are"
+   ]
+  },
+  {
+   "a": "ANGKORWAT",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Vast temple complex in Cambodia",
+    "Enormous religious monument near Siem Reap"
+   ]
+  },
+  {
+   "a": "AUSSIERULES",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Football code played on an oval field Down Under",
+    "Sport whose season ends with a Grand Final at the MCG"
+   ]
+  },
+  {
+   "a": "BADMINTON",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Racket sport played with a shuttlecock",
+    "Sport named for an English country estate"
+   ]
+  },
+  {
+   "a": "BAGUETTE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Long French loaf",
+    "Its artisanal craft joined a UNESCO heritage list in 2022"
+   ]
+  },
+  {
+   "a": "BAYERNMUNICH",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Germany's most successful soccer club",
+    "Bundesliga giant that plays at the Allianz Arena"
+   ]
+  },
+  {
+   "a": "BEDANDBREAKFAST",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Small inn that includes a morning meal",
+    "Guesthouse arrangement often shortened to two letters and an ampersand"
+   ]
+  },
+  {
+   "a": "BELGIANWAFFLE",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Thick, deep-pocketed breakfast treat named for a European country",
+    "Brussels or Liege specialty, to Americans"
+   ]
+  },
+  {
+   "a": "BIBIMBAP",
+   "t": 3,
+   "k": "foreign",
+   "c": [
+    "Korean rice bowl topped with vegetables and an egg",
+    "Dish whose name means \"mixed rice\" in Seoul"
+   ]
+  },
+  {
+   "a": "BLUELAGOON",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Geothermal spa near Reykjavik",
+    "Milky Icelandic bathing spot fed by a power plant"
+   ]
+  },
+  {
+   "a": "BOARDINGPASS",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Document scanned at an airport gate",
+    "It tells you your seat and zone"
+   ]
+  },
+  {
+   "a": "BOLLYWOOD",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Hindi-language film industry",
+    "Mumbai's movie business"
+   ]
+  },
+  {
+   "a": "BOUILLABAISSE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Fish stew from Marseille",
+    "Provencal dish served with rouille"
+   ]
+  },
+  {
+   "a": "BRATWURST",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "German sausage that is often grilled",
+    "Nuremberg is known for a finger-size variety of it"
+   ]
+  },
+  {
+   "a": "BRITISHOPEN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Golf major whose winner gets the Claret Jug",
+    "Oldest of golf's four majors, as Americans call it"
+   ]
+  },
+  {
+   "a": "BULLETTRAIN",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Shinkansen, in English",
+    "Fast way from Tokyo to Osaka"
+   ]
+  },
+  {
+   "a": "CAPOEIRA",
+   "t": 3,
+   "k": "foreign",
+   "c": [
+    "Brazilian martial art that resembles dance",
+    "Discipline practiced in a roda to the sound of the berimbau"
+   ]
+  },
+  {
+   "a": "CAPPUCCINO",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Espresso drink topped with foamed milk",
+    "Drink named for the color of a friar's habit"
+   ]
+  },
+  {
+   "a": "CARBONARA",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Roman pasta dish with egg, cheese and cured pork",
+    "Sauce made with guanciale and pecorino but, traditionally, no cream"
+   ]
+  },
+  {
+   "a": "CASABLANCA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "1942 film classic set in Morocco",
+    "Movie that ends with \"the beginning of a beautiful friendship\""
+   ]
+  },
+  {
+   "a": "CHAMPIONSLEAGUE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Europe's top club soccer competition",
+    "Tournament whose anthem is adapted from Handel's \"Zadok the Priest\""
+   ]
+  },
+  {
+   "a": "CHICKENTIKKA",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Marinated poultry pieces cooked in a tandoor",
+    "With \"masala,\" a curry often called Britain's national dish"
+   ]
+  },
+  {
+   "a": "CHILICONCARNE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Spicy Tex-Mex stew of ground beef and peppers",
+    "Dish whose Spanish name spells out its meat content"
+   ]
+  },
+  {
+   "a": "CHOCOLAT",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "2000 film with Juliette Binoche as a confectioner",
+    "Movie in which Johnny Depp plays the river traveler Roux"
+   ]
+  },
+  {
+   "a": "CHOPSTICKS",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Utensils for eating sushi",
+    "Hashi, in Japan"
+   ]
+  },
+  {
+   "a": "CINQUETERRE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Five colorful villages on the Italian Riviera",
+    "Ligurian quintet including Vernazza and Manarola"
+   ]
+  },
+  {
+   "a": "CITYOFGOD",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "2002 Brazilian crime film set in a Rio favela",
+    "Fernando Meirelles drama known at home as \"Cidade de Deus\""
+   ]
+  },
+  {
+   "a": "COLOSSEUM",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Ancient Roman amphitheater",
+    "Arena completed under Titus in A.D. 80"
+   ]
+  },
+  {
+   "a": "COPAAMERICA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Tournament contested by Brazil, Argentina and their CONMEBOL neighbors",
+    "World's oldest continental soccer tournament, first held in 1916"
+   ]
+  },
+  {
+   "a": "COPACABANA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Famous beach in Rio de Janeiro",
+    "Rio neighborhood with a wave-patterned promenade"
+   ]
+  },
+  {
+   "a": "CREMEBRULEE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Custard dessert with a caramelized sugar top",
+    "Dessert finished with a blowtorch"
+   ]
+  },
+  {
+   "a": "CREPESSUZETTE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Thin French pancakes flambeed in orange liqueur",
+    "Dessert set alight tableside with Grand Marnier"
+   ]
+  },
+  {
+   "a": "CROISSANT",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Flaky crescent-shaped French pastry",
+    "Breakfast item descended from the Viennese kipferl"
+   ]
+  },
+  {
+   "a": "CRUISESHIP",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Floating vacation resort",
+    "Vessel that may call at Cozumel or Santorini"
+   ]
+  },
+  {
+   "a": "DOCTORZHIVAGO",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1965 David Lean epic set during the Russian Revolution",
+    "Film featuring \"Lara's Theme\""
+   ]
+  },
+  {
+   "a": "DRIVEMYCAR",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "2021 Japanese film that won the Oscar for Best International Feature",
+    "Ryusuke Hamaguchi drama adapted from a Haruki Murakami story"
+   ]
+  },
+  {
+   "a": "EIFFELTOWER",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Paris landmark built for the 1889 World's Fair",
+    "\"Iron Lady\" of France"
+   ]
+  },
+  {
+   "a": "ELCLASICO",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Match between Real Madrid and Barcelona",
+    "Spain's biggest soccer rivalry, familiarly"
+   ]
+  },
+  {
+   "a": "EMPANADA",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Stuffed Latin American turnover",
+    "Pastry pocket whose name means \"wrapped in bread\""
+   ]
+  },
+  {
+   "a": "ENCHILADA",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Rolled, sauce-covered tortilla dish",
+    "\"The whole ___\" (everything)"
+   ]
+  },
+  {
+   "a": "EURAILPASS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Ticket for unlimited train travel across Europe",
+    "Backpacker's purchase covering dozens of countries"
+   ]
+  },
+  {
+   "a": "FISHANDCHIPS",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "British takeaway meal of fried cod and fries",
+    "\"Chippy\" order, traditionally wrapped in paper"
+   ]
+  },
+  {
+   "a": "FORBIDDENCITY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Imperial palace complex in Beijing",
+    "Home of 24 Ming and Qing emperors"
+   ]
+  },
+  {
+   "a": "FORMULAONE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Top class of international auto racing",
+    "Circuit whose stops include Monza, Suzuka and Silverstone"
+   ]
+  },
+  {
+   "a": "FRENCHOPEN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Grand Slam tennis event held in Paris",
+    "Major won 14 times by Rafael Nadal"
+   ]
+  },
+  {
+   "a": "GALAPAGOS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Ecuadorian islands famed for giant tortoises",
+    "Where Darwin studied finches"
+   ]
+  },
+  {
+   "a": "GAZPACHO",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Cold Spanish tomato soup",
+    "Andalusian bowl that's never heated"
+   ]
+  },
+  {
+   "a": "GIRODITALIA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Cycling grand tour whose leader wears a pink jersey",
+    "Race for the maglia rosa"
+   ]
+  },
+  {
+   "a": "GLOBETROTTER",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Frequent world traveler",
+    "One who really gets around?"
+   ]
+  },
+  {
+   "a": "GODZILLA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Monster that tramples Tokyo",
+    "Gojira, to American audiences"
+   ]
+  },
+  {
+   "a": "GOLDENBEAR",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Top prize at the Berlin Film Festival",
+    "Award shared by \"Spirited Away\" in 2002"
+   ]
+  },
+  {
+   "a": "GOLDMEDAL",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Olympic champion's prize",
+    "It's mostly silver, at the Games"
+   ]
+  },
+  {
+   "a": "GRANDCANAL",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Main waterway of Venice",
+    "Venetian thoroughfare spanned by the Rialto Bridge"
+   ]
+  },
+  {
+   "a": "GREATSPHINX",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Giza statue with a lion's body and a human head",
+    "Limestone colossus missing its nose"
+   ]
+  },
+  {
+   "a": "GUACAMOLE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Avocado dip",
+    "Dip traditionally mashed in a molcajete"
+   ]
+  },
+  {
+   "a": "HATTRICK",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Three goals in one game",
+    "Feat that Geoff Hurst achieved in the 1966 World Cup final"
+   ]
+  },
+  {
+   "a": "HUEVOSRANCHEROS",
+   "t": 2,
+   "k": "foreign",
+   "c": [
+    "Mexican breakfast of fried eggs on tortillas with salsa",
+    "Its name suggests a farmhand's hearty morning meal"
+   ]
+  },
+  {
+   "a": "ITINERARY",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Traveler's schedule",
+    "Plan with legs?"
+   ]
+  },
+  {
+   "a": "JACKIECHAN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Hong Kong action star of \"Police Story\" and \"Rush Hour\"",
+    "Martial artist famous for doing his own stunts and showing the bloopers"
+   ]
+  },
+  {
+   "a": "JAMBALAYA",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Louisiana rice dish with sausage and shrimp",
+    "Creole cousin of paella"
+   ]
+  },
+  {
+   "a": "KUROSAWA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "\"Seven Samurai\" director Akira",
+    "Director of \"Ran\" and \"Ikiru\""
+   ]
+  },
+  {
+   "a": "LADOLCEVITA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "1960 Fellini film with a famous Trevi Fountain scene",
+    "Movie that gave us the word \"paparazzi\""
+   ]
+  },
+  {
+   "a": "LIFEISBEAUTIFUL",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1997 Italian film for which Roberto Benigni won Best Actor",
+    "\"La vita e bella,\" in English"
+   ]
+  },
+  {
+   "a": "LIONELMESSI",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Argentine soccer superstar who won the 2022 World Cup",
+    "Record eight-time Ballon d'Or winner"
+   ]
+  },
+  {
+   "a": "MARADONA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Argentine soccer legend Diego",
+    "Scorer of the \"Hand of God\" goal in 1986"
+   ]
+  },
+  {
+   "a": "MARATHON",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "26.2-mile race",
+    "Race named for a Greek battlefield"
+   ]
+  },
+  {
+   "a": "MIDNIGHTINPARIS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "2011 Woody Allen film with Owen Wilson as a time-traveling writer",
+    "Movie in which Gil Pender meets Hemingway and the Fitzgeralds"
+   ]
+  },
+  {
+   "a": "MIYAZAKI",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "\"My Neighbor Totoro\" director Hayao",
+    "Animator who won Oscars for \"Spirited Away\" and \"The Boy and the Heron\""
+   ]
+  },
+  {
+   "a": "MONACOGRANDPRIX",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Formula One race through the streets of Monte Carlo",
+    "Race won a record six times by Ayrton Senna"
+   ]
+  },
+  {
+   "a": "MOUSSAKA",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Greek casserole of eggplant and ground meat",
+    "Layered Athenian dish topped with bechamel"
+   ]
+  },
+  {
+   "a": "MOZZARELLA",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Pizza cheese",
+    "Campania product traditionally made from water buffalo milk"
+   ]
+  },
+  {
+   "a": "NOLLYWOOD",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Nigeria's film industry",
+    "Lagos-based movie business"
+   ]
+  },
+  {
+   "a": "NOTREDAME",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Famous Gothic cathedral in Paris",
+    "Landmark on the Ile de la Cite with a fictional hunchbacked bell ringer"
+   ]
+  },
+  {
+   "a": "NOVAKDJOKOVIC",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Serbian tennis star who completed a career Golden Slam at the 2024 Paris Olympics",
+    "Player who has spent the most weeks ranked world No. 1 in tennis"
+   ]
+  },
+  {
+   "a": "OLYMPICS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Games with gold, silver and bronze medals",
+    "Event revived in Athens in 1896"
+   ]
+  },
+  {
+   "a": "ORIENTEXPRESS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Luxury train that long ran from Paris to Istanbul",
+    "Setting of a 1934 Agatha Christie murder mystery"
+   ]
+  },
+  {
+   "a": "OUTOFAFRICA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1985 Best Picture set in Kenya, with Meryl Streep",
+    "Film based on a memoir by Isak Dinesen"
+   ]
+  },
+  {
+   "a": "PALMEDOR",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Top prize at the Cannes Film Festival",
+    "Award won by \"Parasite\" and \"Pulp Fiction\" on the Riviera"
+   ]
+  },
+  {
+   "a": "PANSLABYRINTH",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "2006 Guillermo del Toro fantasy set in Francoist Spain",
+    "Film in which Ofelia meets a faun"
+   ]
+  },
+  {
+   "a": "PARALYMPICS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "International games for athletes with disabilities",
+    "Event that grew out of the 1948 Stoke Mandeville Games"
+   ]
+  },
+  {
+   "a": "PARASITE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "2019 Korean film that won Best Picture",
+    "Bong Joon-ho thriller about the Kims and the Parks"
+   ]
+  },
+  {
+   "a": "PASSPORT",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Document stamped at a border",
+    "It may be full of visas"
+   ]
+  },
+  {
+   "a": "PEKINGDUCK",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Crispy-skinned poultry dish from Beijing",
+    "Chinese specialty carved tableside and wrapped in thin pancakes"
+   ]
+  },
+  {
+   "a": "PENALTYKICK",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Soccer shot taken from 12 yards",
+    "One-on-one with the keeper after a foul in the box"
+   ]
+  },
+  {
+   "a": "PHRASEBOOK",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Tourist's pocket guide to a foreign language",
+    "Source of \"Where is the train station?\" for a traveler"
+   ]
+  },
+  {
+   "a": "PREMIERLEAGUE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Top level of English soccer",
+    "Competition that replaced the First Division in 1992"
+   ]
+  },
+  {
+   "a": "PROSCIUTTO",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Thinly sliced Italian ham",
+    "Parma's cured specialty"
+   ]
+  },
+  {
+   "a": "PYRAMIDS",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Giza's ancient tombs",
+    "Monuments at Giza, Teotihuacan and Meroe"
+   ]
+  },
+  {
+   "a": "QUESADILLA",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Grilled tortilla filled with melted cheese",
+    "Folded snack often made with Oaxaca's stringy specialty"
+   ]
+  },
+  {
+   "a": "RAFAELNADAL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Spanish tennis great called the \"King of Clay\"",
+    "Mallorcan with 22 Grand Slam singles titles"
+   ]
+  },
+  {
+   "a": "RASHOMON",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "1950 Kurosawa classic with conflicting accounts of one crime",
+    "Film whose title names an \"effect\" of contradictory testimony"
+   ]
+  },
+  {
+   "a": "RATATOUILLE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Provencal vegetable stew",
+    "2007 Pixar film about a rat chef in Paris"
+   ]
+  },
+  {
+   "a": "REALMADRID",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Spanish soccer club nicknamed Los Blancos",
+    "Club that plays at the Santiago Bernabeu"
+   ]
+  },
+  {
+   "a": "RICKSHAW",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Two-wheeled passenger cart pulled by a person",
+    "Its \"auto\" version is a three-wheeled taxi in Delhi"
+   ]
+  },
+  {
+   "a": "ROLANDGARROS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Paris stadium that hosts tennis's clay-court major",
+    "Tennis venue named for a World War I aviator"
+   ]
+  },
+  {
+   "a": "ROMANHOLIDAY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1953 film starring Audrey Hepburn and Gregory Peck",
+    "Film in which Princess Ann explores the Eternal City on a Vespa"
+   ]
+  },
+  {
+   "a": "RUGBYUNION",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "15-a-side sport of the Springboks and Wallabies",
+    "Code of football whose World Cup trophy honors William Webb Ellis"
+   ]
+  },
+  {
+   "a": "SANTORINI",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Greek island known for whitewashed cliffside villages",
+    "Cycladic island shaped by a Bronze Age volcanic eruption"
+   ]
+  },
+  {
+   "a": "SAUERKRAUT",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Fermented cabbage",
+    "Reuben layer with a German name"
+   ]
+  },
+  {
+   "a": "SERENGETI",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Tanzanian plain famed for safaris",
+    "Site of the great wildebeest migration"
+   ]
+  },
+  {
+   "a": "SEVENSAMURAI",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1954 Kurosawa epic about warriors hired to defend a village",
+    "Japanese classic remade as a 1960 Western with Yul Brynner"
+   ]
+  },
+  {
+   "a": "SHAWARMA",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Meat shaved from a vertical spit and served in pita",
+    "Levantine cousin of the gyro and doner kebab"
+   ]
+  },
+  {
+   "a": "SIGHTSEEING",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Tourist's activity",
+    "What a hop-on, hop-off bus is for"
+   ]
+  },
+  {
+   "a": "SISTINECHAPEL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Vatican room with a ceiling painted by Michelangelo",
+    "Where cardinals meet in conclave"
+   ]
+  },
+  {
+   "a": "SIXNATIONS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Annual European rugby championship",
+    "Tournament that Italy joined in 2000"
+   ]
+  },
+  {
+   "a": "SKIJUMPING",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Winter sport contested on a large hill",
+    "Event of the Four Hills Tournament"
+   ]
+  },
+  {
+   "a": "SMORGASBORD",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Swedish buffet",
+    "Wide variety, figuratively"
+   ]
+  },
+  {
+   "a": "SOPHIALOREN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Italian screen legend who won an Oscar for \"Two Women\"",
+    "First performer to win an acting Oscar for a non-English-language role"
+   ]
+  },
+  {
+   "a": "SOUVENIR",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Memento of a trip",
+    "Snow globe or fridge magnet, perhaps"
+   ]
+  },
+  {
+   "a": "SPAGHETTI",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Long, thin pasta",
+    "Literally, \"little strings\""
+   ]
+  },
+  {
+   "a": "SPIRITEDAWAY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Miyazaki film about a girl named Chihiro in a bathhouse for gods",
+    "First anime to win the Oscar for Best Animated Feature"
+   ]
+  },
+  {
+   "a": "SPRINGROLLS",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Crispy Chinese appetizers with a vegetable filling",
+    "Lunar New Year snacks said to resemble gold bars"
+   ]
+  },
+  {
+   "a": "STREETFOOD",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Fare sold from carts and stalls",
+    "What the vendors of Bangkok and Oaxaca are famous for"
+   ]
+  },
+  {
+   "a": "STROGANOFF",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Beef dish in a sour cream sauce",
+    "Entree named for a Russian noble family"
+   ]
+  },
+  {
+   "a": "STUDIOGHIBLI",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Japanese animation house behind \"My Neighbor Totoro\"",
+    "Company co-founded by Hayao Miyazaki and Isao Takahata in 1985"
+   ]
+  },
+  {
+   "a": "SUBTITLES",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Translated words at the bottom of a foreign film",
+    "The \"one-inch-tall barrier\" in Bong Joon-ho's Golden Globes speech"
+   ]
+  },
+  {
+   "a": "TABLETENNIS",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Ping-Pong, formally",
+    "Olympic sport dominated by China since its 1988 debut"
+   ]
+  },
+  {
+   "a": "TAEKWONDO",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Korean martial art known for its kicks",
+    "Olympic medal sport since Sydney 2000"
+   ]
+  },
+  {
+   "a": "TAGLIATELLE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Ribbon pasta traditionally served with Bolognese ragu",
+    "Pasta whose name comes from the Italian for \"to cut\""
+   ]
+  },
+  {
+   "a": "TAJMAHAL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "White marble mausoleum in Agra",
+    "Shah Jahan's tribute to his favorite wife"
+   ]
+  },
+  {
+   "a": "THEASHES",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Cricket series between England and Australia",
+    "Test rivalry whose trophy is a tiny urn"
+   ]
+  },
+  {
+   "a": "TIRAMISU",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Italian dessert with mascarpone and espresso-soaked ladyfingers",
+    "Dessert whose name means \"pick me up\""
+   ]
+  },
+  {
+   "a": "TOKYOSTORY",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "1953 Yasujiro Ozu masterpiece about aging parents visiting their children",
+    "Ozu film that topped the 2012 Sight and Sound directors' poll"
+   ]
+  },
+  {
+   "a": "TORTILLA",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Taco wrapper",
+    "In Spain, it's a potato omelet"
+   ]
+  },
+  {
+   "a": "TOURDEFRANCE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Famous three-week cycling race",
+    "Event that traditionally finishes on the Champs-Elysees"
+   ]
+  },
+  {
+   "a": "TOWERBRIDGE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Thames landmark with a roadway that lifts for ships",
+    "1894 bascule span often mistaken for its neighbor upstream"
+   ]
+  },
+  {
+   "a": "TRAVELAGENT",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Professional who books trips",
+    "One making arrangements to get away?"
+   ]
+  },
+  {
+   "a": "USAINBOLT",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Jamaican sprinter with eight Olympic golds",
+    "Holder of the 100-meter world record of 9.58 seconds"
+   ]
+  },
+  {
+   "a": "VERSAILLES",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Palace of Louis XIV",
+    "Site of the Hall of Mirrors"
+   ]
+  },
+  {
+   "a": "WANDERLUST",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Strong desire to travel",
+    "German loanword for the travel bug"
+   ]
+  },
+  {
+   "a": "WATERPOLO",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Pool sport with goals and a ball",
+    "Olympic sport in which Hungary has won the most men's golds"
+   ]
+  },
+  {
+   "a": "WIENERSCHNITZEL",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Breaded veal cutlet that is a national dish of Austria",
+    "Viennese specialty typically garnished with a lemon slice"
+   ]
+  },
+  {
+   "a": "WIMBLEDON",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Tennis tournament played on grass in London",
+    "Where strawberries and cream are a tradition and players wear white"
+   ]
+  },
+  {
+   "a": "WORLDCUP",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Quadrennial soccer tournament",
+    "Event first won by Uruguay, in 1930"
+   ]
+  },
+  {
+   "a": "YELLOWJERSEY",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Garment worn by the Tour de France leader",
+    "Maillot jaune, in English"
+   ]
+  },
+  {
+   "a": "YOUTHHOSTEL",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Budget lodging with dormitory beds",
+    "Lodging concept started by German teacher Richard Schirrmann"
+   ]
+  }
+ ],
+ "capitals": [
+  {
+   "a": "ADDISABABA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Ethiopia",
+    "Headquarters of the African Union"
+   ]
+  },
+  {
+   "a": "AMSTERDAM",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Capital of the Netherlands",
+    "City of the Rijksmuseum and more than 100 kilometers of canals"
+   ]
+  },
+  {
+   "a": "ANTANANARIVO",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Capital of Madagascar",
+    "Its name means \"city of the thousand\""
+   ]
+  },
+  {
+   "a": "BELGRADE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Serbia",
+    "City where the Sava meets the Danube"
+   ]
+  },
+  {
+   "a": "BRASILIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Brazil",
+    "City planned by Lucio Costa, with buildings by Oscar Niemeyer"
+   ]
+  },
+  {
+   "a": "BRATISLAVA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Capital of Slovakia",
+    "Only national capital that borders two other countries"
+   ]
+  },
+  {
+   "a": "BRUSSELS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Capital of Belgium",
+    "Home of the Manneken Pis statue"
+   ]
+  },
+  {
+   "a": "BUCHAREST",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Romania",
+    "Home of the enormous Palace of the Parliament"
+   ]
+  },
+  {
+   "a": "BUDAPEST",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Capital of Hungary",
+    "City formed in 1873 by merging towns on either side of the Danube"
+   ]
+  },
+  {
+   "a": "BUENOSAIRES",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Capital of Argentina",
+    "Its residents are called portenos"
+   ]
+  },
+  {
+   "a": "CANBERRA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Australia",
+    "Planned city chosen as a compromise between Sydney and Melbourne"
+   ]
+  },
+  {
+   "a": "COPENHAGEN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Capital of Denmark",
+    "Home of Tivoli Gardens and a Little Mermaid statue"
+   ]
+  },
+  {
+   "a": "DAMASCUS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Syria",
+    "City that gave its name to a patterned steel"
+   ]
+  },
+  {
+   "a": "GEORGETOWN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Capital of Guyana",
+    "South American capital at the mouth of the Demerara River"
+   ]
+  },
+  {
+   "a": "GUATEMALACITY",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Capital of the nation between Mexico and Honduras",
+    "Most populous urban area in Central America"
+   ]
+  },
+  {
+   "a": "HELSINKI",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Finland",
+    "Host of the 1952 Summer Olympics"
+   ]
+  },
+  {
+   "a": "ISLAMABAD",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Pakistan",
+    "Planned city that replaced Karachi as a seat of government in the 1960s"
+   ]
+  },
+  {
+   "a": "KATHMANDU",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Nepal",
+    "City in a namesake valley in the Himalayan foothills"
+   ]
+  },
+  {
+   "a": "KUALALUMPUR",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Malaysia",
+    "Its name means \"muddy confluence\""
+   ]
+  },
+  {
+   "a": "LJUBLJANA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Capital of Slovenia",
+    "City whose symbol is a dragon"
+   ]
+  },
+  {
+   "a": "MEXICOCITY",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "North America's most populous metropolis",
+    "Capital built on the site of Tenochtitlan"
+   ]
+  },
+  {
+   "a": "MONTEVIDEO",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Uruguay",
+    "Host city of the first World Cup final, in 1930"
+   ]
+  },
+  {
+   "a": "NEWDELHI",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Capital of India",
+    "City designed by Edwin Lutyens and inaugurated in 1931"
+   ]
+  },
+  {
+   "a": "OUAGADOUGOU",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Capital of Burkina Faso",
+    "African capital that hosts the biennial FESPACO film festival"
+   ]
+  },
+  {
+   "a": "PORTAUPRINCE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Haiti",
+    "Caribbean capital on the Gulf of Gonave"
+   ]
+  },
+  {
+   "a": "PORTOFSPAIN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Capital of Trinidad and Tobago",
+    "Caribbean capital known for its Carnival and steelpan bands"
+   ]
+  },
+  {
+   "a": "REYKJAVIK",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of Iceland",
+    "Site of the 1972 Fischer-Spassky chess match"
+   ]
+  },
+  {
+   "a": "SANTODOMINGO",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of the nation that shares Hispaniola with Haiti",
+    "Oldest continuously inhabited European-founded settlement in the Americas"
+   ]
+  },
+  {
+   "a": "SINGAPORE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Island city-state at the tip of the Malay Peninsula",
+    "Its name means \"Lion City\""
+   ]
+  },
+  {
+   "a": "STOCKHOLM",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Capital of Sweden",
+    "City spread across 14 islands where most Nobel Prizes are presented"
+   ]
+  },
+  {
+   "a": "TEGUCIGALPA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Capital of Honduras",
+    "Central American capital whose name is often said to mean \"silver hills\""
+   ]
+  },
+  {
+   "a": "ULAANBAATAR",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Capital of Mongolia",
+    "Its name means \"Red Hero\""
+   ]
+  },
+  {
+   "a": "VATICANCITY",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Enclave within Rome where the pope lives",
+    "World's smallest sovereign state"
+   ]
+  },
+  {
+   "a": "WASHINGTON",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Capital of the United States",
+    "City laid out by Pierre L'Enfant"
+   ]
+  },
+  {
+   "a": "WELLINGTON",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Capital of New Zealand",
+    "World's southernmost capital of a sovereign state"
+   ]
+  }
+ ],
+ "home": [
+  {
+   "a": "ALLEGHENY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "River that meets the Monongahela at Pittsburgh",
+    "Pennsylvania county whose seat is Pittsburgh"
+   ]
+  },
+  {
+   "a": "ANDYWARHOL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Pop artist born in Pittsburgh",
+    "1949 Carnegie Tech graduate with a namesake museum on Pittsburgh's North Shore"
+   ]
+  },
+  {
+   "a": "ASBURYPARK",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Jersey Shore city in the title of Bruce Springsteen's debut album",
+    "New Jersey home of the Stone Pony and Convention Hall"
+   ]
+  },
+  {
+   "a": "ATLANTICCITY",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "New Jersey casino resort town",
+    "Jersey Shore city whose streets inspired the Monopoly board"
+   ]
+  },
+  {
+   "a": "BAGPIPES",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Skirling Scottish instrument heard at Carnegie Mellon ceremonies",
+    "Carnegie Mellon offers a music degree in playing them"
+   ]
+  },
+  {
+   "a": "BASKINGRIDGE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Community in Bernards Township, New Jersey",
+    "Somerset County, N.J., village where Gen. Charles Lee was captured by the British in 1776"
+   ]
+  },
+  {
+   "a": "BEDMINSTER",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Somerset County, N.J., township where Interstates 78 and 287 meet",
+    "New Jersey township that hosted golf's 2017 U.S. Women's Open"
+   ]
+  },
+  {
+   "a": "BELLLABS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "New Jersey research center where the transistor was invented",
+    "Murray Hill, N.J., institution whose scientists have won multiple Nobel Prizes"
+   ]
+  },
+  {
+   "a": "BERNARDS",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "___ Township, New Jersey municipality that includes Basking Ridge",
+    "Somerset County, N.J., township named for a colonial governor, Sir Francis"
+   ]
+  },
+  {
+   "a": "BERNARDSVILLE",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Somerset County, N.J., borough next to Basking Ridge",
+    "New Jersey borough whose high school graduated Meryl Streep"
+   ]
+  },
+  {
+   "a": "BILLYPORTER",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "'Pose' star born in Pittsburgh",
+    "Carnegie Mellon graduate who won a Tony for 'Kinky Boots'"
+   ]
+  },
+  {
+   "a": "BOARDWALK",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Atlantic City's seaside promenade",
+    "Jersey Shore feature that's the priciest property in Monopoly"
+   ]
+  },
+  {
+   "a": "BORNTORUN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1975 Bruce Springsteen album",
+    "Record with 'Thunder Road' and 'Jungleland' that made a New Jersey rocker a star"
+   ]
+  },
+  {
+   "a": "BRIDGEWATER",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Somerset County, N.J., township with a large Commons mall",
+    "New Jersey township where minor-league baseball's Somerset Patriots play"
+   ]
+  },
+  {
+   "a": "BUGGYRACES",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Carnegie Mellon Spring Carnival contests featuring pushed, driver-steered vehicles",
+    "Sweepstakes events at Carnegie Mellon, familiarly"
+   ]
+  },
+  {
+   "a": "CARNEGIE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Andrew who made a fortune in Pittsburgh steel",
+    "Library-funding industrialist who founded a Pittsburgh technical school in 1900"
+   ]
+  },
+  {
+   "a": "CARNEGIETECH",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pittsburgh school that merged with the Mellon Institute in 1967, informally",
+    "Andy Warhol's Pittsburgh alma mater, as it was known in his day"
+   ]
+  },
+  {
+   "a": "CHIPPEDHAM",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Thin-shaved Pittsburgh lunch meat popularized by Isaly's",
+    "Deli staple that Pittsburghers pile on a bun, often with barbecue sauce"
+   ]
+  },
+  {
+   "a": "DUOLINGO",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Language-learning app headquartered in Pittsburgh",
+    "Company with a green owl mascot, cofounded by Carnegie Mellon professor Luis von Ahn"
+   ]
+  },
+  {
+   "a": "DUQUESNE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pittsburgh university whose teams are the Dukes",
+    "Fort ___, French stronghold at the forks of the Ohio before Pittsburgh existed"
+   ]
+  },
+  {
+   "a": "DUQUESNEINCLINE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pittsburgh funicular that climbs Mount Washington",
+    "Cable-drawn Pittsburgh ride, running since 1877, with a view of the Point"
+   ]
+  },
+  {
+   "a": "EMOTICON",
+   "t": 2,
+   "k": "word",
+   "c": [
+    ":-) for one, first proposed at Carnegie Mellon in 1982",
+    "Scott Fahlman's sideways contribution to online culture, posted on a Carnegie Mellon message board"
+   ]
+  },
+  {
+   "a": "ESTREETBAND",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Bruce Springsteen's backing group",
+    "New Jersey rockers named for a road in Belmar"
+   ]
+  },
+  {
+   "a": "FLASHDANCE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1983 movie about a Pittsburgh welder who dreams of ballet school",
+    "Film set in Pittsburgh with the hit 'Maniac' on its soundtrack"
+   ]
+  },
+  {
+   "a": "FORBESFIELD",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pittsburgh Pirates' ballpark from 1909 to 1970",
+    "Site in Pittsburgh's Oakland neighborhood of Bill Mazeroski's 1960 World Series-winning homer"
+   ]
+  },
+  {
+   "a": "FREDROGERS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Host of a children's TV 'Neighborhood' produced in Pittsburgh",
+    "Cardigan-wearing Latrobe, Pa., native who worked at Pittsburgh's WQED"
+   ]
+  },
+  {
+   "a": "GARDENSTATE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "New Jersey's nickname",
+    "2004 Zach Braff film named for his New Jersey home turf"
+   ]
+  },
+  {
+   "a": "GENEKELLY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "'Singin' in the Rain' star born in Pittsburgh",
+    "Dancer and University of Pittsburgh graduate who directed 'Hello, Dolly!'"
+   ]
+  },
+  {
+   "a": "GREATSWAMP",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "___ National Wildlife Refuge, wetland preserve near Basking Ridge, N.J.",
+    "New Jersey wetland saved from becoming a jetport around 1960"
+   ]
+  },
+  {
+   "a": "HAMERSCHLAG",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Carnegie Mellon engineering hall named for the school's first president",
+    "Arthur who became the first director of the Carnegie Technical Schools in 1903"
+   ]
+  },
+  {
+   "a": "HEINZFIELD",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Former name of the Pittsburgh Steelers' stadium",
+    "Pittsburgh venue of 2001-2022 whose scoreboard featured giant ketchup bottles"
+   ]
+  },
+  {
+   "a": "HOLLYHUNTER",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Carnegie Mellon alumna who won an Oscar for 'The Piano'",
+    "Voice of Elastigirl, who trained in drama in Pittsburgh"
+   ]
+  },
+  {
+   "a": "HONUSWAGNER",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pittsburgh Pirates Hall of Fame shortstop nicknamed 'The Flying Dutchman'",
+    "Pittsburgh legend pictured on the famously rare T206 baseball card"
+   ]
+  },
+  {
+   "a": "IRONCITY",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pittsburgh beer brand since 1861",
+    "Old nickname for Pittsburgh that's also the name of a local lager"
+   ]
+  },
+  {
+   "a": "JERSEYCITY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "The Garden State's second most populous municipality",
+    "Home of Liberty State Park, across the Hudson from Lower Manhattan"
+   ]
+  },
+  {
+   "a": "JERSEYSHORE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Summer destination stretching from Sandy Hook to Cape May",
+    "MTV reality show set in Seaside Heights"
+   ]
+  },
+  {
+   "a": "JOHNNASH",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "'A Beautiful Mind' mathematician who studied at Carnegie Tech and Princeton",
+    "Nobel-winning game theorist with degrees from Pittsburgh and New Jersey schools"
+   ]
+  },
+  {
+   "a": "JONASSALK",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Developer of the polio vaccine at the University of Pittsburgh",
+    "Researcher whose Pittsburgh lab announced a medical breakthrough in 1955"
+   ]
+  },
+  {
+   "a": "JUDITHLIGHT",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "'Who's the Boss?' actress born in Trenton, New Jersey",
+    "Carnegie Mellon drama graduate who played Shelly on 'Transparent'"
+   ]
+  },
+  {
+   "a": "JUGHANDLE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Ramp for making a left turn from the right lane, New Jersey-style",
+    "Curved road feature so common in the Garden State that it's nicknamed a 'Jersey left'"
+   ]
+  },
+  {
+   "a": "KENNYWOOD",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Amusement park near Pittsburgh, open since 1898",
+    "West Mifflin, Pa., home of the Thunderbolt and Jack Rabbit coasters"
+   ]
+  },
+  {
+   "a": "KILTIEBAND",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Carnegie Mellon's marching ensemble, named for its Scottish attire",
+    "Tartan-clad musicians at Carnegie Mellon football games"
+   ]
+  },
+  {
+   "a": "LORDSTIRLING",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "___ Park, Somerset County, N.J., preserve named for a Continental Army general",
+    "Title claimed by William Alexander, Revolutionary War general who lived in Basking Ridge, N.J."
+   ]
+  },
+  {
+   "a": "MEADOWLANDS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "New Jersey sports complex where the Giants and Jets play, with 'the'",
+    "Wetlands of northeastern New Jersey, with 'the'"
+   ]
+  },
+  {
+   "a": "MENLOPARK",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "New Jersey site of Thomas Edison's famed laboratory",
+    "Its 'Wizard' gave his name to the New Jersey township it is now part of"
+   ]
+  },
+  {
+   "a": "MERYLSTREEP",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Oscar winner born in Summit, New Jersey",
+    "'Sophie's Choice' star who graduated from Bernards High School in Somerset County, N.J."
+   ]
+  },
+  {
+   "a": "MIKETOMLIN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Coach who led the Pittsburgh Steelers to victory in Super Bowl XLIII",
+    "Steelers head coach hired in 2007 to succeed Bill Cowher"
+   ]
+  },
+  {
+   "a": "MISTERROGERS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Children's TV host whose 'Neighborhood' was filmed in Pittsburgh, familiarly",
+    "Tom Hanks's role in 'A Beautiful Day in the Neighborhood,' which was shot in Pittsburgh"
+   ]
+  },
+  {
+   "a": "MONONGAHELA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "River that joins the Allegheny in Pittsburgh",
+    "Pittsburgh waterway known locally as 'the Mon'"
+   ]
+  },
+  {
+   "a": "MORRISTOWN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "New Jersey town where Washington's army wintered",
+    "Site of the first U.S. national historical park, northeast of Basking Ridge, N.J."
+   ]
+  },
+  {
+   "a": "NEWJERSEY",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "The Garden State",
+    "Third state to ratify the U.S. Constitution"
+   ]
+  },
+  {
+   "a": "OHIORIVER",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Waterway that begins in Pittsburgh",
+    "It forms where the Allegheny and Monongahela meet"
+   ]
+  },
+  {
+   "a": "PENGUINS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Pittsburgh's NHL team",
+    "Pittsburgh skaters for whom Mario Lemieux and Sidney Crosby have both starred"
+   ]
+  },
+  {
+   "a": "PIEROGIS",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Stuffed dumplings beloved in Pittsburgh",
+    "Costumed racers between innings at Pittsburgh's PNC Park"
+   ]
+  },
+  {
+   "a": "PINEBARRENS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Vast forest of southern New Jersey",
+    "Sandy-soiled Garden State wilderness chronicled by John McPhee"
+   ]
+  },
+  {
+   "a": "PITTSBURGH",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Pennsylvania's Steel City",
+    "Home of Carnegie Mellon and more than 400 bridges"
+   ]
+  },
+  {
+   "a": "PORKROLL",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Breakfast meat on a New Jersey egg-and-cheese sandwich",
+    "What South Jersey calls the processed meat that North Jersey calls Taylor ham"
+   ]
+  },
+  {
+   "a": "PRINCETON",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Ivy League university in New Jersey",
+    "New Jersey site of a January 1777 victory for Washington"
+   ]
+  },
+  {
+   "a": "ROBERTOCLEMENTE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Pittsburgh Pirates right fielder who wore No. 21",
+    "Hall of Famer with exactly 3,000 hits and a namesake bridge in Pittsburgh"
+   ]
+  },
+  {
+   "a": "SCHENLEY",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "___ Park, large Pittsburgh green space beside Carnegie Mellon",
+    "Mary who donated the land for a Pittsburgh park in 1889"
+   ]
+  },
+  {
+   "a": "SCOTTISHTERRIER",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Breed of Carnegie Mellon's mascot",
+    "Dog that represents Carnegie Mellon, in a nod to Andrew Carnegie's homeland"
+   ]
+  },
+  {
+   "a": "SHADYSIDE",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Pittsburgh neighborhood near Carnegie Mellon known for its Walnut Street shops",
+    "Pittsburgh neighborhood whose name suggests a spot out of the sun"
+   ]
+  },
+  {
+   "a": "SOMERSET",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "New Jersey county that includes Basking Ridge",
+    "Central New Jersey county, established in 1688, named for an English shire"
+   ]
+  },
+  {
+   "a": "SOMERVILLE",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "New Jersey county seat southwest of Basking Ridge",
+    "New Jersey borough that hosts a Memorial Day bicycle race billed as the oldest in the U.S."
+   ]
+  },
+  {
+   "a": "SPRINGSTEEN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "'The Boss' of New Jersey rock",
+    "Freehold, N.J.-raised singer of 'Atlantic City'"
+   ]
+  },
+  {
+   "a": "STANLEYCUP",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Trophy the Pittsburgh Penguins have won five times",
+    "Prize the New Jersey Devils hoisted in 1995, 2000 and 2003"
+   ]
+  },
+  {
+   "a": "STEELCITY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Pittsburgh's industrial nickname",
+    "Nickname for the town where Andrew Carnegie made his fortune"
+   ]
+  },
+  {
+   "a": "STEELCURTAIN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Nickname of Pittsburgh's dominant 1970s defensive line",
+    "Kennywood roller coaster named for a storied Pittsburgh defense"
+   ]
+  },
+  {
+   "a": "STEELERS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Pittsburgh's NFL team",
+    "Six-time Super Bowl champs founded in Pittsburgh by Art Rooney in 1933"
+   ]
+  },
+  {
+   "a": "STONEPONY",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Asbury Park club where Bruce Springsteen has often played",
+    "Jersey Shore music venue, open since 1974, with an equine name"
+   ]
+  },
+  {
+   "a": "SUPERBOWL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Game the Pittsburgh Steelers have won six times",
+    "Event held outdoors at New Jersey's MetLife Stadium in February 2014"
+   ]
+  },
+  {
+   "a": "TAYLORHAM",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "North Jersey name for pork roll",
+    "New Jersey breakfast meat whose very name starts arguments with South Jerseyans"
+   ]
+  },
+  {
+   "a": "TEDDANSON",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "'Cheers' star who studied drama at Carnegie Mellon",
+    "Carnegie Mellon alumnus who played Michael on 'The Good Place'"
+   ]
+  },
+  {
+   "a": "TERRIBLETOWEL",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Gold cloth waved by Pittsburgh Steelers fans",
+    "Myron Cope's 1975 creation, twirled at Pittsburgh football games"
+   ]
+  },
+  {
+   "a": "THESOPRANOS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "HBO drama about a New Jersey mob family",
+    "Series whose opening credits leave the Lincoln Tunnel for the New Jersey Turnpike"
+   ]
+  },
+  {
+   "a": "THREERIVERS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "___ Stadium, former Pittsburgh home of the Steelers and Pirates",
+    "Pittsburgh's Allegheny, Monongahela and Ohio, collectively"
+   ]
+  },
+  {
+   "a": "TURNPIKE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "New Jersey ___ (toll road running the length of the Garden State)",
+    "Its exit numbers are a point of identity for many New Jerseyans"
+   ]
+  },
+  {
+   "a": "WATCHUNG",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "___ Mountains, low ridges of northern New Jersey",
+    "Somerset County, N.J., borough whose name comes from Lenape for 'high hills'"
+   ]
+  },
+  {
+   "a": "WHITEOAK",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Kind of tree that stood for about 600 years in a Basking Ridge, N.J., churchyard",
+    "Basking Ridge, N.J., landmark felled in 2017 was a giant one"
+   ]
+  },
+  {
+   "a": "WIZKHALIFA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pittsburgh rapper behind 'Black and Yellow'",
+    "Taylor Allderdice High alum whose 2010 hit salutes Pittsburgh's team colors"
+   ]
+  }
+ ],
+ "hunt": [
+  {
+   "a": "AHAMOMENT",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Flash of insight that cracks a hunt puzzle",
+    "What a well-written Mystery Hunt puzzle is designed to deliver"
+   ]
+  },
+  {
+   "a": "ALLNIGHTER",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Sleepless session common at the MIT Mystery Hunt",
+    "What Friday becomes for many a Mystery Hunt team"
+   ]
+  },
+  {
+   "a": "BACKSOLVE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Deduce a hunt puzzle's answer from the meta instead of the puzzle itself",
+    "Work in reverse from a metapuzzle, in Mystery Hunt slang"
+   ]
+  },
+  {
+   "a": "BRADSCHAEFER",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Founder of the MIT Mystery Hunt in 1981",
+    "MIT graduate student who wrote the first Mystery Hunt"
+   ]
+  },
+  {
+   "a": "CAESARSHIFT",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Cipher that moves each letter a fixed number of places, common in puzzle hunts",
+    "ROT13 is one, as any Mystery Hunt solver knows"
+   ]
+  },
+  {
+   "a": "CAMBRIDGE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Massachusetts city where the MIT Mystery Hunt is held",
+    "City across the Charles from Boston that fills with puzzle hunters each January"
+   ]
+  },
+  {
+   "a": "CLASSROOM",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Typical MIT team base during Mystery Hunt",
+    "Lecture space taken over by a puzzle-hunt team for a January weekend at MIT"
+   ]
+  },
+  {
+   "a": "EXTRACTION",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Final step of getting an answer out of a solved hunt puzzle",
+    "Stage of a Mystery Hunt puzzle that might involve indexing or reading first letters"
+   ]
+  },
+  {
+   "a": "FLAVORTEXT",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Hint-laden blurb at the top of a hunt puzzle",
+    "Mystery Hunt puzzle intro whose odd wording is rarely accidental"
+   ]
+  },
+  {
+   "a": "GALACTIC",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "___ Puzzle Hunt, annual online event since 2017",
+    "Trendsetters' adjective, in the name of the group that wrote the 2021 MIT Mystery Hunt"
+   ]
+  },
+  {
+   "a": "GREATDOME",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Iconic MIT landmark overlooking Killian Court, seen by Mystery Hunt visitors",
+    "Building 10 topper where pranksters once parked a police car, on the Mystery Hunt's home campus"
+   ]
+  },
+  {
+   "a": "HEADQUARTERS",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "A Mystery Hunt team's base of operations",
+    "HQ, in full, for a puzzle-hunt team"
+   ]
+  },
+  {
+   "a": "HINTREQUEST",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Stuck hunt team's plea to the organizers",
+    "Appeal for a nudge in an online puzzle hunt"
+   ]
+  },
+  {
+   "a": "INDEXING",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Puzzle-hunt technique of taking the nth letter of a word",
+    "Pulling letters out by number, in Mystery Hunt jargon"
+   ]
+  },
+  {
+   "a": "KENDALLSQUARE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Cambridge neighborhood and Red Line stop beside MIT, home of the Mystery Hunt",
+    "Tech hub where out-of-town Mystery Hunt solvers step off the T"
+   ]
+  },
+  {
+   "a": "METAMETA",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Puzzle built from the answers to a hunt's round-capping puzzles",
+    "Top of a puzzle hunt's pyramid, combining the answers of several capstones"
+   ]
+  },
+  {
+   "a": "METAPUZZLE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Capstone challenge that uses the answers from a hunt round",
+    "Its feeders' answers are its inputs, at Mystery Hunt"
+   ]
+  },
+  {
+   "a": "MORSECODE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Dots and dashes, a common puzzle-hunt cipher",
+    "What a Mystery Hunt solver suspects when data comes in long and short beats"
+   ]
+  },
+  {
+   "a": "MYSTERYHUNT",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "MIT's annual January puzzle marathon",
+    "MIT event begun by Brad Schaefer in 1981 whose winners find a coin"
+   ]
+  },
+  {
+   "a": "PUZZLEDPINT",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Monthly hunt-style solving event held in pubs",
+    "Beginner-friendly solving night with a bar-glass name, a gateway to bigger hunts"
+   ]
+  },
+  {
+   "a": "PUZZLEHUNT",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Team event of interlocking brainteasers capped by metas, like MIT's annual January tradition",
+    "DASH or Galactic, e.g."
+   ]
+  },
+  {
+   "a": "PUZZLERS",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "MIT Mystery Hunt participants",
+    "They descend on MIT each January to seek a hidden coin"
+   ]
+  },
+  {
+   "a": "REDHERRING",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Misleading clue in a mystery or a hunt puzzle",
+    "False trail that good puzzle-hunt editors try to remove"
+   ]
+  },
+  {
+   "a": "RUNAROUND",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Final campus-spanning stage of an MIT Mystery Hunt",
+    "Hunt finale that sends the first-place team trekking toward the coin"
+   ]
+  },
+  {
+   "a": "SEMAPHORE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Flag-signaling system often used as a puzzle-hunt code",
+    "Encoding with arm positions, a staple of Mystery Hunt reference sheets"
+   ]
+  },
+  {
+   "a": "SPREADSHEET",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Shared grid of cells where a puzzle-hunt team tracks its work",
+    "Mystery Hunt team's collaborative workspace, often one per puzzle"
+   ]
+  },
+  {
+   "a": "TEAMMATE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Fellow solver on a puzzle-hunt squad",
+    "With 'Hunt,' online puzzle event from the group that wrote the 2023 MIT Mystery Hunt"
+   ]
+  },
+  {
+   "a": "TEAMWORK",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Collaboration, essential to any puzzle hunt",
+    "What lets dozens of Mystery Hunt solvers share one spreadsheet"
+   ]
+  },
+  {
+   "a": "TESTSOLVER",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Person who tries out a hunt puzzle before it goes live",
+    "Guinea pig for a Mystery Hunt writing team"
+   ]
+  },
+  {
+   "a": "WINNINGTEAM",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Group that finds the Mystery Hunt coin first",
+    "Squad whose prize is writing next year's MIT Mystery Hunt"
+   ]
+  }
+ ],
+ "mathcs": [
+  {
+   "a": "ADALOVELACE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Byron's daughter, often called the first programmer",
+    "Countess who annotated plans for the Analytical Engine"
+   ]
+  },
+  {
+   "a": "ALANTURING",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "British code breaker of Bletchley Park",
+    "Namesake of computing's highest award"
+   ]
+  },
+  {
+   "a": "ALGORITHM",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Step-by-step procedure for a computer",
+    "Word derived from the name of al-Khwarizmi"
+   ]
+  },
+  {
+   "a": "ANDREWWILES",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Prover of Fermat's Last Theorem",
+    "Englishman who settled a 358-year-old problem in the 1990s"
+   ]
+  },
+  {
+   "a": "ARCHIMEDES",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Greek who reputedly shouted \"Eureka!\"",
+    "Syracusan who bounded pi between 223/71 and 22/7"
+   ]
+  },
+  {
+   "a": "ASYMPTOTE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Line a curve approaches but never reaches",
+    "The x-axis, for y = 1/x"
+   ]
+  },
+  {
+   "a": "BINARYSEARCH",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Halving method for finding an item in a sorted list",
+    "Logarithmic-time lookup"
+   ]
+  },
+  {
+   "a": "BINARYTREE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Structure in which each node has at most two children",
+    "It has a root and leaves but is drawn growing downward"
+   ]
+  },
+  {
+   "a": "BINOMIAL",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Two-term expression, like x + y",
+    "Kind of coefficient read \"n choose k\""
+   ]
+  },
+  {
+   "a": "BUBBLESORT",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Simple algorithm that swaps adjacent items",
+    "Quadratic-time method with an effervescent name"
+   ]
+  },
+  {
+   "a": "CALCULUS",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Study of derivatives and integrals",
+    "Subject Newton and Leibniz each claimed to invent"
+   ]
+  },
+  {
+   "a": "CHECKSUM",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Value computed to detect errors in data",
+    "Figure compared after a download to verify the file"
+   ]
+  },
+  {
+   "a": "CLAUDESHANNON",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Father of information theory",
+    "Bell Labs juggler and unicyclist who popularized the \"bit\""
+   ]
+  },
+  {
+   "a": "COMPILER",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Program that translates source code into machine code",
+    "Grace Hopper's A-0 was an early one"
+   ]
+  },
+  {
+   "a": "CONJECTURE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Unproven mathematical claim",
+    "Goldbach's remains open"
+   ]
+  },
+  {
+   "a": "CRYPTOGRAPHY",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Science of secret codes",
+    "Field of RSA and Diffie-Hellman"
+   ]
+  },
+  {
+   "a": "DERIVATIVE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Slope of a tangent line, in calculus",
+    "dy/dx"
+   ]
+  },
+  {
+   "a": "DIJKSTRA",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Dutch computer scientist with a shortest-path algorithm",
+    "\"Go To Statement Considered Harmful\" author"
+   ]
+  },
+  {
+   "a": "DONALDKNUTH",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "\"The Art of Computer Programming\" author",
+    "Creator of TeX"
+   ]
+  },
+  {
+   "a": "EIGENVALUE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "The scalar λ in Av = λv",
+    "Characteristic root of a matrix"
+   ]
+  },
+  {
+   "a": "EMMYNOETHER",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "German algebraist whose theorem links symmetries to conservation laws",
+    "Göttingen mathematician Einstein praised as a genius"
+   ]
+  },
+  {
+   "a": "EXPONENT",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "The 3 in x³",
+    "Power"
+   ]
+  },
+  {
+   "a": "FACTORIAL",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Operation shown with an exclamation point",
+    "120, for 5"
+   ]
+  },
+  {
+   "a": "FIBONACCI",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Mathematician of the sequence 1, 1, 2, 3, 5, 8 ...",
+    "Leonardo of Pisa, familiarly"
+   ]
+  },
+  {
+   "a": "FUNCTION",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "f(x), e.g.",
+    "It may call itself"
+   ]
+  },
+  {
+   "a": "GAMETHEORY",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Study of strategic decision-making",
+    "Field of the prisoner's dilemma"
+   ]
+  },
+  {
+   "a": "GAUSSIAN",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Shaped like a bell curve",
+    "Like a normal distribution"
+   ]
+  },
+  {
+   "a": "GEOMETRY",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Study of shapes and angles",
+    "Euclid's subject"
+   ]
+  },
+  {
+   "a": "GEORGEBOOLE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "English logician behind true/false algebra",
+    "\"The Laws of Thought\" author"
+   ]
+  },
+  {
+   "a": "GOLDENRATIO",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "About 1.618",
+    "Phi"
+   ]
+  },
+  {
+   "a": "GRACEHOPPER",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Navy rear admiral and COBOL pioneer",
+    "Yale Ph.D. who wrote the first compiler"
+   ]
+  },
+  {
+   "a": "GRAPHTHEORY",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Study of vertices and edges",
+    "Field born from the bridges of Königsberg"
+   ]
+  },
+  {
+   "a": "GREEDYALGORITHM",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Method that always takes the locally best choice",
+    "Approach behind Kruskal's and Huffman's procedures"
+   ]
+  },
+  {
+   "a": "HASHTABLE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Data structure with fast average lookups by key",
+    "Structure in which collisions may be resolved by chaining"
+   ]
+  },
+  {
+   "a": "HEXADECIMAL",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Base 16",
+    "System in which F means 15"
+   ]
+  },
+  {
+   "a": "HYPOTENUSE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Longest side of a right triangle",
+    "c, in a² + b² = c²"
+   ]
+  },
+  {
+   "a": "INDUCTION",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Proof technique with a base case and a step",
+    "Mathematical argument likened to falling dominoes"
+   ]
+  },
+  {
+   "a": "INFINITELOOP",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Code that never exits",
+    "Result of \"while (true)\" with no break"
+   ]
+  },
+  {
+   "a": "INFINITY",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Concept shown by a sideways 8",
+    "Aleph-null, for one"
+   ]
+  },
+  {
+   "a": "INTEGERS",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Whole numbers and their negatives",
+    "Members of the set Z"
+   ]
+  },
+  {
+   "a": "INTEGRAL",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Area under a curve, in calculus",
+    "Calculation written with an elongated S"
+   ]
+  },
+  {
+   "a": "IRRATIONAL",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Like pi or the square root of 2",
+    "Not expressible as a fraction"
+   ]
+  },
+  {
+   "a": "ISAACNEWTON",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Physicist of falling-apple legend",
+    "\"Principia\" author"
+   ]
+  },
+  {
+   "a": "JOHNNASH",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "\"A Beautiful Mind\" subject",
+    "Carnegie Tech graduate who shared the 1994 economics Nobel"
+   ]
+  },
+  {
+   "a": "KLEINBOTTLE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Closed surface with no distinct inside or outside",
+    "Nonorientable shape that needs four dimensions to avoid crossing itself"
+   ]
+  },
+  {
+   "a": "KURTGODEL",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Logician of the incompleteness theorems",
+    "Einstein's walking companion in Princeton"
+   ]
+  },
+  {
+   "a": "LEONHARDEULER",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Swiss mathematician for whom the number e is named",
+    "Solver of the Königsberg bridge problem"
+   ]
+  },
+  {
+   "a": "LINKEDLIST",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Chain of nodes joined by pointers",
+    "Structure with a head and perhaps a tail"
+   ]
+  },
+  {
+   "a": "LINUSTORVALDS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Finnish creator of a famous open-source kernel",
+    "Developer of Git"
+   ]
+  },
+  {
+   "a": "LOGARITHM",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Inverse of an exponential",
+    "John Napier's invention"
+   ]
+  },
+  {
+   "a": "LOGICGATE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "AND or XOR circuit element",
+    "NAND, for one"
+   ]
+  },
+  {
+   "a": "MACHINELEARNING",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Field in which models are trained on data",
+    "Discipline of gradient descent and backpropagation"
+   ]
+  },
+  {
+   "a": "MERGESORT",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Ordering method that splits, orders and recombines",
+    "Stable n log n algorithm credited to von Neumann"
+   ]
+  },
+  {
+   "a": "MOBIUSSTRIP",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "One-sided surface made with a half-twist",
+    "Loop an ant could cover entirely without crossing an edge"
+   ]
+  },
+  {
+   "a": "MODUSPONENS",
+   "t": 4,
+   "k": "foreign",
+   "c": [
+    "Rule: if P implies Q, and P, then Q",
+    "Latin-named inference that affirms the antecedent"
+   ]
+  },
+  {
+   "a": "MOORESLAW",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Observation that chip transistor counts double about every two years",
+    "Intel co-founder's 1965 prediction, as later revised"
+   ]
+  },
+  {
+   "a": "NPCOMPLETE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Like the Boolean satisfiability problem",
+    "As hard as anything whose answers can be checked quickly"
+   ]
+  },
+  {
+   "a": "NUMBERTHEORY",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Study of the integers",
+    "Gauss's \"queen of mathematics\""
+   ]
+  },
+  {
+   "a": "OPENSOURCE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Like Linux and Firefox",
+    "Free to fork"
+   ]
+  },
+  {
+   "a": "PARABOLA",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Graph of y = x²",
+    "Path of a thrown ball, ideally"
+   ]
+  },
+  {
+   "a": "PASCALSTRIANGLE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Array of binomial coefficients",
+    "Pyramid of integers whose rows sum to powers of 2"
+   ]
+  },
+  {
+   "a": "PAULERDOS",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Prolific Hungarian mathematician with a namesake \"number\"",
+    "Itinerant collaborator on roughly 1,500 papers"
+   ]
+  },
+  {
+   "a": "PERFECTNUMBER",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "6 or 28",
+    "It equals the sum of its proper divisors"
+   ]
+  },
+  {
+   "a": "PERMUTATION",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Ordered arrangement",
+    "One of 120 for five distinct objects"
+   ]
+  },
+  {
+   "a": "POLYNOMIAL",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Expression like x² + 3x + 2",
+    "Kind of time that defines the class P"
+   ]
+  },
+  {
+   "a": "PRIMENUMBER",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "2, 3, 5 or 7",
+    "It has exactly two positive divisors"
+   ]
+  },
+  {
+   "a": "PROBABILITY",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Likelihood",
+    "It is always between 0 and 1"
+   ]
+  },
+  {
+   "a": "PSEUDOCODE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Informal outline of a program",
+    "Algorithm sketch that will not compile"
+   ]
+  },
+  {
+   "a": "PVERSUSNP",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Famous open question of complexity theory",
+    "Millennium Prize problem about solving and checking"
+   ]
+  },
+  {
+   "a": "PYTHAGORAS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Greek of right-triangle theorem fame",
+    "Sage of Samos credited with a² + b² = c²"
+   ]
+  },
+  {
+   "a": "QUADRATIC",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Like the equation ax² + bx + c = 0",
+    "Of the second degree"
+   ]
+  },
+  {
+   "a": "QUICKSORT",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Fast divide-and-conquer ordering method",
+    "Tony Hoare's pivot-based algorithm"
+   ]
+  },
+  {
+   "a": "RAMANUJAN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Indian genius of \"The Man Who Knew Infinity\"",
+    "Hardy's collaborator, linked to the taxicab number 1729"
+   ]
+  },
+  {
+   "a": "RECURSION",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "A function calling itself",
+    "Technique that needs a base case"
+   ]
+  },
+  {
+   "a": "RUBIKSCUBE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "3x3x3 twisty puzzle",
+    "Toy that can always be solved in 20 moves or fewer"
+   ]
+  },
+  {
+   "a": "SEMICOLON",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Statement ender in C and Java",
+    "Its absence draws many a compiler error"
+   ]
+  },
+  {
+   "a": "SETTHEORY",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Branch of math dealing with unions and intersections",
+    "Georg Cantor's creation"
+   ]
+  },
+  {
+   "a": "STACKOVERFLOW",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Error caused by too-deep recursion",
+    "Q&A site for programmers"
+   ]
+  },
+  {
+   "a": "SYLLOGISM",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Argument such as \"All men are mortal; Socrates is a man ...\"",
+    "Deduction from a major and a minor premise"
+   ]
+  },
+  {
+   "a": "TAUTOLOGY",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Statement that is true by its form alone",
+    "\"It is what it is,\" e.g."
+   ]
+  },
+  {
+   "a": "TERENCETAO",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Fields Medalist at UCLA",
+    "Ben Green's partner in a theorem on primes in arithmetic progression"
+   ]
+  },
+  {
+   "a": "TIMBERNERSLEE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Inventor of the World Wide Web",
+    "CERN scientist who wrote the first web browser"
+   ]
+  },
+  {
+   "a": "TOPOLOGY",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Field in which a doughnut and a coffee cup are equivalent",
+    "Study of properties preserved under stretching"
+   ]
+  },
+  {
+   "a": "TRUTHTABLE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Grid of T's and F's",
+    "Chart for evaluating a logical formula"
+   ]
+  },
+  {
+   "a": "TURINGMACHINE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Abstract computer with an infinitely long tape",
+    "Theoretical device at the heart of the halting problem"
+   ]
+  },
+  {
+   "a": "TURINGTEST",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Imitation game for machines",
+    "Exam a chatbot hopes to pass"
+   ]
+  },
+  {
+   "a": "TWINPRIMES",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "11 and 13, e.g.",
+    "Subject of an open question about pairs that differ by 2"
+   ]
+  },
+  {
+   "a": "VARIABLE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "x or y, in algebra",
+    "It is declared before use in many languages"
+   ]
+  },
+  {
+   "a": "VENNDIAGRAM",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Chart of overlapping circles",
+    "Picture of sets and their intersections"
+   ]
+  },
+  {
+   "a": "VONNEUMANN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "John ___, namesake of a stored-program computer architecture",
+    "Hungarian-born polymath who co-founded game theory"
+   ]
+  }
+ ],
+ "misc": [
+  {
+   "a": "AARDVARK",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Animal whose name is Afrikaans for \"earth pig\"",
+    "Termite eater near the front of the dictionary"
+   ]
+  },
+  {
+   "a": "ACROSTIC",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Puzzle in which first letters spell a message",
+    "Form of the poem that ends \"Through the Looking-Glass\""
+   ]
+  },
+  {
+   "a": "ANDROMEDA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Nearest large galaxy to the Milky Way",
+    "Princess rescued by Perseus"
+   ]
+  },
+  {
+   "a": "ANDYWARHOL",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pop artist of Campbell's soup cans",
+    "Pittsburgh native who studied at Carnegie Tech"
+   ]
+  },
+  {
+   "a": "ANGKORWAT",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Vast Cambodian temple complex",
+    "12th-century Khmer monument shown on a national flag"
+   ]
+  },
+  {
+   "a": "ARCHAEOPTERYX",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "Feathered Jurassic \"first bird\"",
+    "Transitional fossil from Bavaria's Solnhofen limestone"
+   ]
+  },
+  {
+   "a": "AVOGADRO",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Italian chemist with a namesake number",
+    "Scientist honored on Mole Day"
+   ]
+  },
+  {
+   "a": "BETELGEUSE",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Red supergiant at Orion's shoulder",
+    "Star whose 2019-20 dimming puzzled astronomers"
+   ]
+  },
+  {
+   "a": "BIOLUMINESCENCE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Firefly's glow",
+    "Light show put on by dinoflagellates in a dark bay"
+   ]
+  },
+  {
+   "a": "BLOOMSDAY",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "June 16, to James Joyce fans",
+    "Dublin celebration of \"Ulysses\""
+   ]
+  },
+  {
+   "a": "BYZANTIUM",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Ancient city that became Constantinople",
+    "Destination in a Yeats poem"
+   ]
+  },
+  {
+   "a": "CARAVAGGIO",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Italian Baroque master of dramatic lighting",
+    "\"The Calling of St. Matthew\" painter"
+   ]
+  },
+  {
+   "a": "CATALYST",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Substance that speeds up a reaction",
+    "It lowers activation energy without being consumed"
+   ]
+  },
+  {
+   "a": "CEPHALOPOD",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Squid or octopus",
+    "Literally, \"head-foot\""
+   ]
+  },
+  {
+   "a": "CHIAROSCURO",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "Dramatic use of light and shadow in painting",
+    "Italian for \"light-dark\""
+   ]
+  },
+  {
+   "a": "CHLOROPHYLL",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Green pigment in plants",
+    "Magnesium-centered molecule that absorbs red and blue light"
+   ]
+  },
+  {
+   "a": "COELACANTH",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "\"Living fossil\" fish",
+    "Lobe-finned swimmer rediscovered off South Africa in 1938"
+   ]
+  },
+  {
+   "a": "CRYPTICCLUE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Staple of a British-style crossword",
+    "It hides a definition and wordplay in one line"
+   ]
+  },
+  {
+   "a": "DARKMATTER",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Unseen stuff thought to hold galaxies together",
+    "What Vera Rubin's rotation curves pointed to"
+   ]
+  },
+  {
+   "a": "DEFENESTRATE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Throw out a window",
+    "Do as Prague rebels did to royal officials in 1618"
+   ]
+  },
+  {
+   "a": "DOUBLEHELIX",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Shape of DNA",
+    "James Watson memoir, with \"The\""
+   ]
+  },
+  {
+   "a": "ENPASSANT",
+   "t": 4,
+   "k": "foreign",
+   "c": [
+    "Special pawn capture in chess",
+    "French for \"in passing\""
+   ]
+  },
+  {
+   "a": "EVENTHORIZON",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Black hole's point of no return",
+    "Boundary at the Schwarzschild radius"
+   ]
+  },
+  {
+   "a": "EXOPLANET",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "World orbiting another star",
+    "Discovery of the Kepler space telescope"
+   ]
+  },
+  {
+   "a": "FALLINGWATER",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Frank Lloyd Wright house built over a Pennsylvania stream",
+    "Kaufmann family retreat southeast of Pittsburgh"
+   ]
+  },
+  {
+   "a": "FINNEGANSWAKE",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "James Joyce novel that begins mid-sentence",
+    "Book that gave physics the word \"quark\""
+   ]
+  },
+  {
+   "a": "GALAPAGOS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Islands of giant tortoises",
+    "Ecuadorian archipelago whose finches shaped evolutionary theory"
+   ]
+  },
+  {
+   "a": "GILGAMESH",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Hero of a Mesopotamian epic",
+    "King of Uruk who seeks immortality"
+   ]
+  },
+  {
+   "a": "GUERNICA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Picasso's monumental antiwar painting",
+    "1937 canvas in Madrid's Reina Sofía museum"
+   ]
+  },
+  {
+   "a": "GUTENBERG",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Pioneer of movable type in Europe",
+    "Mainz printer of a 42-line Bible"
+   ]
+  },
+  {
+   "a": "HALFLIFE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Time for 50% of a radioactive sample to decay",
+    "About 5,730 years, for carbon-14"
+   ]
+  },
+  {
+   "a": "HEATHCLIFF",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Brooding hero of \"Wuthering Heights\"",
+    "Catherine Earnshaw's love"
+   ]
+  },
+  {
+   "a": "HEISENBERG",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Physicist of the uncertainty principle",
+    "Walter White's alias on \"Breaking Bad\""
+   ]
+  },
+  {
+   "a": "HIGGSBOSON",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Particle confirmed at CERN in 2012",
+    "So-called \"God particle\""
+   ]
+  },
+  {
+   "a": "HOLDENCAULFIELD",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Narrator of \"The Catcher in the Rye\"",
+    "Salinger teen who despises phonies"
+   ]
+  },
+  {
+   "a": "JABBERWOCKY",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Lewis Carroll nonsense poem",
+    "Source of \"chortle\" and \"galumph\""
+   ]
+  },
+  {
+   "a": "KAFKAESQUE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Nightmarishly bureaucratic",
+    "Like the plight of Josef K."
+   ]
+  },
+  {
+   "a": "LEVIATHAN",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Biblical sea monster",
+    "Hobbes treatise of 1651"
+   ]
+  },
+  {
+   "a": "MAGICSQUARE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Number grid whose rows, columns and diagonals have equal sums",
+    "Detail in Dürer's engraving \"Melencolia I\""
+   ]
+  },
+  {
+   "a": "MAGNACARTA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Charter sealed by King John in 1215",
+    "Runnymede document"
+   ]
+  },
+  {
+   "a": "MALAPROPISM",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "\"Dance a flamingo\" for \"dance a flamenco,\" e.g.",
+    "Slip named for a character in Sheridan's \"The Rivals\""
+   ]
+  },
+  {
+   "a": "MARIECURIE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Discoverer of polonium and radium",
+    "First person to win Nobel Prizes in two sciences"
+   ]
+  },
+  {
+   "a": "MENDELEEV",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Russian chemist of periodic table fame",
+    "Scientist who left gaps for undiscovered elements"
+   ]
+  },
+  {
+   "a": "MIDDLEMARCH",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "George Eliot novel subtitled \"A Study of Provincial Life\"",
+    "Dorothea Brooke's story"
+   ]
+  },
+  {
+   "a": "MITOCHONDRIA",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "\"Powerhouses\" of the cell",
+    "Organelles inherited from one's mother"
+   ]
+  },
+  {
+   "a": "NEUTRINO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Nearly massless particle with no charge",
+    "\"Little neutral one,\" as Fermi named it"
+   ]
+  },
+  {
+   "a": "OBSIDIAN",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Black volcanic glass",
+    "Material for Aztec blades"
+   ]
+  },
+  {
+   "a": "OCCAMSRAZOR",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Principle favoring the simplest explanation",
+    "Maxim attributed to a 14th-century English friar"
+   ]
+  },
+  {
+   "a": "ODALISQUE",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "Reclining harem figure in art",
+    "Subject for Ingres and Matisse"
+   ]
+  },
+  {
+   "a": "ONOMATOPOEIA",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "\"Buzz\" or \"sizzle\"",
+    "Bang-up literary device?"
+   ]
+  },
+  {
+   "a": "OORTCLOUD",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Distant shell of icy bodies surrounding the solar system",
+    "Reservoir of long-period comets"
+   ]
+  },
+  {
+   "a": "ORWELLIAN",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Like Big Brother's surveillance",
+    "Evoking Newspeak and doublethink"
+   ]
+  },
+  {
+   "a": "OZYMANDIAS",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Shelley sonnet about a ruined statue",
+    "\"King of kings\" of verse"
+   ]
+  },
+  {
+   "a": "PALINDROME",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "\"A man, a plan, a canal: Panama,\" e.g.",
+    "\"Taco cat\" or \"race car\""
+   ]
+  },
+  {
+   "a": "PARALLAX",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Apparent displacement of a nearby star against the background",
+    "Effect that defines the parsec"
+   ]
+  },
+  {
+   "a": "PAVLOVIAN",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Like a conditioned reflex",
+    "Like salivating at the sound of a bell"
+   ]
+  },
+  {
+   "a": "PENTAMETER",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Line of verse with five feet",
+    "Iambic ___"
+   ]
+  },
+  {
+   "a": "PENUMBRA",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Partial shadow in an eclipse",
+    "Zone of implied rights, in a famous Supreme Court metaphor"
+   ]
+  },
+  {
+   "a": "PLATYPUS",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Egg-laying mammal with a bill",
+    "Monotreme whose males have venomous spurs"
+   ]
+  },
+  {
+   "a": "POINTILLISM",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Seurat's technique of tiny dots",
+    "Style of \"A Sunday Afternoon on the Island of La Grande Jatte\""
+   ]
+  },
+  {
+   "a": "PORTMANTEAU",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "\"Brunch\" or \"smog\"",
+    "Kind of word that Humpty Dumpty explains to Alice"
+   ]
+  },
+  {
+   "a": "POSITRON",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Antimatter counterpart of the electron",
+    "Particle predicted by Dirac and found by Carl Anderson in 1932"
+   ]
+  },
+  {
+   "a": "PROMETHEUS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Titan who stole fire for humanity",
+    "\"The Modern ___\" (subtitle of \"Frankenstein\")"
+   ]
+  },
+  {
+   "a": "PRUFROCK",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "J. Alfred of a T. S. Eliot \"Love Song\"",
+    "Poetic figure who measured out his life with coffee spoons"
+   ]
+  },
+  {
+   "a": "QUEEQUEG",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Harpooner who befriends Ishmael",
+    "Tattooed Pequod crewman whose coffin becomes a life buoy"
+   ]
+  },
+  {
+   "a": "QUIXOTIC",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Idealistic to an impractical degree",
+    "Like one tilting at windmills"
+   ]
+  },
+  {
+   "a": "RAGNAROK",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Doom of the Norse gods",
+    "Battle in which Thor and the Midgard Serpent slay each other"
+   ]
+  },
+  {
+   "a": "REDSHIFT",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Stretching of light from receding galaxies",
+    "Hubble's evidence for an expanding universe"
+   ]
+  },
+  {
+   "a": "REYKJAVIK",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Capital of Iceland",
+    "Site of the 1972 Fischer-Spassky match"
+   ]
+  },
+  {
+   "a": "ROSETTASTONE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Slab that unlocked Egyptian hieroglyphs",
+    "British Museum treasure found by Napoleon's soldiers in 1799"
+   ]
+  },
+  {
+   "a": "SCHADENFREUDE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Pleasure in another's misfortune",
+    "German loanword built from \"harm\" and \"joy\""
+   ]
+  },
+  {
+   "a": "SCHEHERAZADE",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Storyteller of \"One Thousand and One Nights\"",
+    "Rimsky-Korsakov symphonic suite"
+   ]
+  },
+  {
+   "a": "SCHRODINGERSCAT",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Thought experiment involving a sealed box and a vial of poison",
+    "Paradoxical pet that is both alive and dead until observed"
+   ]
+  },
+  {
+   "a": "SERENDIPITY",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Happy accident",
+    "Word Horace Walpole coined from an old name for Sri Lanka"
+   ]
+  },
+  {
+   "a": "SISYPHUS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Boulder roller of Greek myth",
+    "Subject of a Camus essay on the absurd"
+   ]
+  },
+  {
+   "a": "SPACETIME",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Four-dimensional fabric of the universe",
+    "Minkowski's continuum"
+   ]
+  },
+  {
+   "a": "SPOONERISM",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "\"Blushing crow\" for \"crushing blow,\" e.g.",
+    "Slip named for an Oxford don"
+   ]
+  },
+  {
+   "a": "STALACTITE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Cave formation hanging from the ceiling",
+    "It holds \"tight,\" in a spelunker's mnemonic"
+   ]
+  },
+  {
+   "a": "SUPERNOVA",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Exploding star",
+    "What Tycho Brahe observed in Cassiopeia in 1572"
+   ]
+  },
+  {
+   "a": "SURREALISM",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Art movement of Dalí and Magritte",
+    "Movement launched by André Breton's 1924 manifesto"
+   ]
+  },
+  {
+   "a": "TARDIGRADE",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "Microscopic \"water bear\"",
+    "Eight-legged creature that has survived exposure to outer space"
+   ]
+  },
+  {
+   "a": "TESSERACT",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Four-dimensional analogue of a cube",
+    "Means of travel in \"A Wrinkle in Time\""
+   ]
+  },
+  {
+   "a": "TRILOBITE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Extinct three-lobed marine arthropod",
+    "Paleozoic fossil with eyes made of calcite"
+   ]
+  },
+  {
+   "a": "TROMPELOEIL",
+   "t": 5,
+   "k": "foreign",
+   "c": [
+    "Painting style that \"fools the eye\"",
+    "Illusionistic technique, as in a painted window on a solid wall"
+   ]
+  },
+  {
+   "a": "TUNGSTEN",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Element with the symbol W",
+    "Metal with the highest melting point"
+   ]
+  },
+  {
+   "a": "VILLANELLE",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "19-line poem with two refrains",
+    "Form of \"Do Not Go Gentle Into That Good Night\""
+   ]
+  },
+  {
+   "a": "WALTWHITMAN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "\"Leaves of Grass\" poet",
+    "Poet honored by a bridge between Philadelphia and Camden"
+   ]
+  },
+  {
+   "a": "YOKNAPATAWPHA",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Faulkner's fictional Mississippi county",
+    "Setting of \"The Sound and the Fury\""
+   ]
+  },
+  {
+   "a": "ZEITGEIST",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Spirit of the age",
+    "German loanword for a period's defining mood"
+   ]
+  },
+  {
+   "a": "ZUGZWANG",
+   "t": 5,
+   "k": "foreign",
+   "c": [
+    "Chess bind in which any move worsens one's position",
+    "German for \"compulsion to move\""
+   ]
+  }
+ ],
+ "music": [
+  {
+   "a": "ACAPPELLA",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Sung without instruments",
+    "Like the competitions in \"Pitch Perfect\""
+   ]
+  },
+  {
+   "a": "ACCORDION",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Squeezebox",
+    "\"Weird Al\" Yankovic's instrument"
+   ]
+  },
+  {
+   "a": "ARPEGGIO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Chord whose notes are played one after another",
+    "Triad taken apart, say"
+   ]
+  },
+  {
+   "a": "ARRANGER",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "One who adapts a song for a particular group",
+    "Person who decides who sings \"doo\" and who sings \"bum\""
+   ]
+  },
+  {
+   "a": "BACKBEAT",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Accent on counts two and four",
+    "Snare emphasis that drives rock and roll"
+   ]
+  },
+  {
+   "a": "BARBERSHOP",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Style of four-part close harmony",
+    "Kind of quartet with a tenor, lead, baritone and bass"
+   ]
+  },
+  {
+   "a": "BARITONE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Male voice between tenor and bass",
+    "Voice type of Verdi's Rigoletto"
+   ]
+  },
+  {
+   "a": "BASSCLEF",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Symbol at the start of a staff for low notes",
+    "Sign whose two dots surround the F line"
+   ]
+  },
+  {
+   "a": "BASSLINE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Lowest part of an arrangement",
+    "Foundation laid by the deepest voice in a vocal group"
+   ]
+  },
+  {
+   "a": "BEATBOXER",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Performer who makes drum sounds with the mouth",
+    "Percussionist with no kit to carry"
+   ]
+  },
+  {
+   "a": "BEATBOXING",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Making drum sounds with the mouth",
+    "Art of Doug E. Fresh and Rahzel"
+   ]
+  },
+  {
+   "a": "BEETHOVEN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Composer of nine symphonies",
+    "\"Fidelio\" composer"
+   ]
+  },
+  {
+   "a": "BILLIEJEAN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Michael Jackson hit from \"Thriller\"",
+    "Song during which the moonwalk debuted on TV in 1983"
+   ]
+  },
+  {
+   "a": "BILLYJOEL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "\"Piano Man\" singer",
+    "Singer of \"The Longest Time,\" a doo-wop tribute built on layered vocals"
+   ]
+  },
+  {
+   "a": "BLUEGRASS",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Banjo-and-fiddle genre named for Kentucky's nickname",
+    "Bill Monroe's genre"
+   ]
+  },
+  {
+   "a": "BOBBYMCFERRIN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "\"Don't Worry, Be Happy\" singer",
+    "Vocalist whose 1988 No. 1 hit used no instruments"
+   ]
+  },
+  {
+   "a": "BORNTORUN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1975 Bruce Springsteen album",
+    "Title track that made a New Jersey rocker a star"
+   ]
+  },
+  {
+   "a": "BOSSANOVA",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Brazilian style of \"The Girl From Ipanema\"",
+    "Jobim's genre, literally \"new trend\""
+   ]
+  },
+  {
+   "a": "CHESTVOICE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Lower, fuller register for a singer",
+    "Belter's register"
+   ]
+  },
+  {
+   "a": "CLARINET",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Single-reed woodwind",
+    "Instrument whose glissando opens \"Rhapsody in Blue\""
+   ]
+  },
+  {
+   "a": "COLORATURA",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Soprano style full of runs and trills",
+    "Queen of the Night's fireworks"
+   ]
+  },
+  {
+   "a": "CONTRALTO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Lowest female singing voice",
+    "Marian Anderson's voice type"
+   ]
+  },
+  {
+   "a": "COUNTERPOINT",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Art of interweaving independent melodies",
+    "Fugue writer's craft"
+   ]
+  },
+  {
+   "a": "CRESCENDO",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Gradual increase in volume",
+    "Meaning of a hairpin that opens to the right"
+   ]
+  },
+  {
+   "a": "DAVIDBOWIE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "\"Space Oddity\" singer",
+    "Creator of Ziggy Stardust"
+   ]
+  },
+  {
+   "a": "DISSONANCE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Clash of musical tones",
+    "What a resolution relieves"
+   ]
+  },
+  {
+   "a": "DOWNBEAT",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "First pulse of a measure",
+    "Where a conductor's baton drops"
+   ]
+  },
+  {
+   "a": "EARTRAINING",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Class where musicians learn to identify intervals",
+    "Course full of melodic dictation"
+   ]
+  },
+  {
+   "a": "FALSETTO",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "High register above a man's normal singing range",
+    "Bee Gees trademark"
+   ]
+  },
+  {
+   "a": "FRANKSINATRA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "\"My Way\" crooner",
+    "Hoboken-born Chairman of the Board"
+   ]
+  },
+  {
+   "a": "FRENCHHORN",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Coiled orchestral instrument with a flared bell",
+    "Brass whose player keeps one hand inside the bell"
+   ]
+  },
+  {
+   "a": "GLEECLUB",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "School choral group",
+    "Collegiate singing society, traditionally"
+   ]
+  },
+  {
+   "a": "GLISSANDO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Continuous slide between two notes",
+    "Sweep of a thumb down the piano keys"
+   ]
+  },
+  {
+   "a": "GRANDPIANO",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Steinway concert instrument",
+    "Nine-foot centerpiece of a recital stage"
+   ]
+  },
+  {
+   "a": "HALLELUJAH",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Leonard Cohen song famously covered by Jeff Buckley",
+    "Handel chorus for which audiences traditionally stand"
+   ]
+  },
+  {
+   "a": "HARMONICA",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Mouth organ",
+    "Instrument on Bob Dylan's neck rack"
+   ]
+  },
+  {
+   "a": "HARMONIZE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Sing a part that blends with the melody",
+    "Add a third above the tune, say"
+   ]
+  },
+  {
+   "a": "HARPSICHORD",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Plucked-string keyboard of the Baroque era",
+    "Instrument for which Bach wrote the \"Goldberg Variations\""
+   ]
+  },
+  {
+   "a": "HEADVOICE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Higher, lighter register for a singer",
+    "Where a tenor goes above the break"
+   ]
+  },
+  {
+   "a": "HEAVYMETAL",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Genre of Black Sabbath and Metallica",
+    "Loud genre that sounds like lead or mercury?"
+   ]
+  },
+  {
+   "a": "KEYSIGNATURE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Sharps or flats at the start of a staff",
+    "It is empty for C major"
+   ]
+  },
+  {
+   "a": "LIBRETTO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Text of an opera",
+    "Lorenzo Da Ponte's contribution to \"Don Giovanni\""
+   ]
+  },
+  {
+   "a": "MADRIGAL",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Renaissance part-song for several voices",
+    "Secular specialty of Monteverdi"
+   ]
+  },
+  {
+   "a": "MAJORSCALE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Do-re-mi-fa-sol-la-ti-do",
+    "Whole, whole, half, whole, whole, whole, half"
+   ]
+  },
+  {
+   "a": "METRONOME",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Ticking tempo keeper",
+    "Device patented by Johann Maelzel in 1815"
+   ]
+  },
+  {
+   "a": "MEZZOSOPRANO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Female voice between the highest and the lowest",
+    "Voice type of Bizet's Carmen"
+   ]
+  },
+  {
+   "a": "MINORTHIRD",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Interval from A up to C",
+    "Three semitones"
+   ]
+  },
+  {
+   "a": "MODULATION",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Change of key within a piece",
+    "\"Truck driver's gear change\" near a pop song's end, formally"
+   ]
+  },
+  {
+   "a": "MOONLIGHTSONATA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Beethoven piano work with a lunar nickname",
+    "Popular name for Beethoven's Op. 27, No. 2"
+   ]
+  },
+  {
+   "a": "MUSICTHEORY",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Study of harmony, rhythm and form",
+    "Course covering cadences and voice leading"
+   ]
+  },
+  {
+   "a": "NOCTURNE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Dreamy piano piece evoking the night",
+    "Any of 21 piano pieces by Chopin"
+   ]
+  },
+  {
+   "a": "ODETOJOY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Melody that serves as the anthem of the European Union",
+    "Schiller poem set in a symphony's choral finale"
+   ]
+  },
+  {
+   "a": "OPERETTA",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Light, comic stage work with songs",
+    "\"The Pirates of Penzance,\" e.g."
+   ]
+  },
+  {
+   "a": "ORATORIO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Handel's \"Messiah,\" for one",
+    "Large sacred work for voices, performed without staging"
+   ]
+  },
+  {
+   "a": "OVERTONE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Harmonic sounding above a fundamental pitch",
+    "What a Tuvan throat singer makes audible"
+   ]
+  },
+  {
+   "a": "PENTATONIX",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "A cappella quintet that won \"The Sing-Off\" in 2011",
+    "Vocal group whose Daft Punk medley won a Grammy"
+   ]
+  },
+  {
+   "a": "PERFECTFIFTH",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Interval from C up to G",
+    "Seven semitones"
+   ]
+  },
+  {
+   "a": "PERFECTPITCH",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Ability to name any note heard",
+    "Absolute gift for a musician"
+   ]
+  },
+  {
+   "a": "PITCHPERFECT",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "2012 film about college a cappella",
+    "Movie in which Anna Kendrick performs \"Cups\""
+   ]
+  },
+  {
+   "a": "PITCHPIPE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Small device that gives singers a starting note",
+    "Barbershop quartet's pocket tuner"
+   ]
+  },
+  {
+   "a": "PIZZICATO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Plucked rather than bowed",
+    "Score direction that gives the bow a rest"
+   ]
+  },
+  {
+   "a": "PURPLERAIN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "1984 Prince album and film",
+    "Power ballad that closes its Prince album of the same name"
+   ]
+  },
+  {
+   "a": "ROCKANDROLL",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Genre of Chuck Berry and Little Richard",
+    "Subject of a Cleveland hall of fame"
+   ]
+  },
+  {
+   "a": "SAXOPHONE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Charlie Parker's instrument",
+    "Brass-bodied woodwind patented in Paris in 1846"
+   ]
+  },
+  {
+   "a": "SEMITONE",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Half step",
+    "Distance from E to F"
+   ]
+  },
+  {
+   "a": "SERENADE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Love song sung beneath a window",
+    "Mozart's \"Eine kleine Nachtmusik,\" for one"
+   ]
+  },
+  {
+   "a": "SNAREDRUM",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Percussion instrument with rattling wires on its underside",
+    "Its crack usually lands on two and four"
+   ]
+  },
+  {
+   "a": "STACCATO",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Short and detached, in music",
+    "Marked with dots over the notes"
+   ]
+  },
+  {
+   "a": "STAYINALIVE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Bee Gees disco hit from \"Saturday Night Fever\"",
+    "Song whose tempo suits CPR compressions"
+   ]
+  },
+  {
+   "a": "STRATOCASTER",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Classic Fender guitar",
+    "Hendrix's instrument at Woodstock"
+   ]
+  },
+  {
+   "a": "STRINGQUARTET",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Two violins, a viola and a cello",
+    "Ensemble for which Haydn wrote dozens of works"
+   ]
+  },
+  {
+   "a": "SWEETCAROLINE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Neil Diamond singalong",
+    "Eighth-inning tradition at Fenway Park"
+   ]
+  },
+  {
+   "a": "SYNCOPATION",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Stress on the off beats",
+    "Rhythmic hallmark of ragtime"
+   ]
+  },
+  {
+   "a": "SYNTHESIZER",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Moog keyboard",
+    "Wendy Carlos's instrument on \"Switched-On Bach\""
+   ]
+  },
+  {
+   "a": "TAMBOURINE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "\"Mr. ___ Man\" (Bob Dylan song)",
+    "Frame drum ringed with jingles"
+   ]
+  },
+  {
+   "a": "TAYLORSWIFT",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "\"Shake It Off\" singer",
+    "Artist behind the Eras Tour"
+   ]
+  },
+  {
+   "a": "TCHAIKOVSKY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "\"The Nutcracker\" composer",
+    "Composer who scored cannon fire into an 1880 overture"
+   ]
+  },
+  {
+   "a": "THEBEATLES",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Fab Four",
+    "Band that played a final rooftop concert in 1969"
+   ]
+  },
+  {
+   "a": "THEMAGICFLUTE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Mozart opera with the Queen of the Night",
+    "Singspiel featuring the bird catcher Papageno"
+   ]
+  },
+  {
+   "a": "THRILLER",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Michael Jackson's best-selling 1982 album",
+    "Title track with a spoken part by Vincent Price"
+   ]
+  },
+  {
+   "a": "TIMESIGNATURE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "4/4 or 3/4, on a score",
+    "Fraction lookalike near the start of a staff"
+   ]
+  },
+  {
+   "a": "TREBLECLEF",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Curly symbol at the start of a violin part",
+    "It curls around the G line"
+   ]
+  },
+  {
+   "a": "TROMBONE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Brass instrument with a slide",
+    "One of 76 in a \"Music Man\" march"
+   ]
+  },
+  {
+   "a": "TUNINGFORK",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Two-pronged source of a reference pitch",
+    "Steel giver of A 440"
+   ]
+  },
+  {
+   "a": "VIOLONCELLO",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Yo-Yo Ma's instrument, formally",
+    "Full name of the instrument of Bach's six unaccompanied suites"
+   ]
+  },
+  {
+   "a": "VOCALCORDS",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Folds in the larynx that vibrate in song",
+    "A singer's only strings?"
+   ]
+  },
+  {
+   "a": "VOCALPERCUSSION",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Drum sounds made with the mouth",
+    "An a cappella group's rhythm section"
+   ]
+  },
+  {
+   "a": "WALTZTIME",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Three beats to the measure, in a ballroom",
+    "Meter of \"The Blue Danube\""
+   ]
+  },
+  {
+   "a": "XYLOPHONE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Percussion instrument with wooden bars",
+    "Its name comes from the Greek for \"wood\" and \"sound\""
+   ]
+  },
+  {
+   "a": "YESTERDAY",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Beatles ballad Paul McCartney sang with a string quartet",
+    "Much-covered 1965 song with the working title \"Scrambled Eggs\""
+   ]
+  }
+ ],
+ "nj": [
+  {
+   "a": "AARONBURR",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Vice president born in Newark, N.J.",
+    "Princeton alumnus who dueled in Weehawken, N.J., in 1804"
+   ]
+  },
+  {
+   "a": "BASEBALL",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Sport whose first officially recorded game was played in Hoboken, N.J., in 1846",
+    "Pastime with roots at New Jersey's Elysian Fields"
+   ]
+  },
+  {
+   "a": "BLUEBERRY",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Official state fruit of New Jersey",
+    "Fruit first cultivated commercially at Whitesbog, N.J."
+   ]
+  },
+  {
+   "a": "BOARDWALK",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Wooden walkway along the Jersey Shore",
+    "'___ Empire' (HBO drama set in Prohibition-era Atlantic City)"
+   ]
+  },
+  {
+   "a": "BUZZALDRIN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Apollo 11 astronaut raised in Montclair, N.J.",
+    "Second man on the moon, born in Glen Ridge, N.J."
+   ]
+  },
+  {
+   "a": "DISCOFRIES",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "New Jersey diner dish topped with gravy and melted mozzarella",
+    "The Garden State's late-night answer to poutine"
+   ]
+  },
+  {
+   "a": "ELLISISLAND",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Historic immigration station reachable by ferry from Jersey City",
+    "Landmark that a 1998 Supreme Court ruling placed mostly in New Jersey"
+   ]
+  },
+  {
+   "a": "FRANKSINATRA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Crooner born in Hoboken, N.J.",
+    "Ol' Blue Eyes, whose name is on a waterfront park in his New Jersey hometown"
+   ]
+  },
+  {
+   "a": "FULLSERVICE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Like every gas station in New Jersey, by law",
+    "Kind of pump attention that sets the Garden State apart from the other 49"
+   ]
+  },
+  {
+   "a": "GARDENSTATE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Nickname on New Jersey license plates",
+    "___ Parkway (toll road to the Jersey Shore)"
+   ]
+  },
+  {
+   "a": "GROVERCLEVELAND",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Only U.S. president born in New Jersey",
+    "Caldwell, N.J., native who served two nonconsecutive White House terms"
+   ]
+  },
+  {
+   "a": "HADROSAURUS",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Official state dinosaur of New Jersey",
+    "Duck-billed giant unearthed in Haddonfield, N.J., in 1858"
+   ]
+  },
+  {
+   "a": "HOLLANDTUNNEL",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Hudson River crossing from Jersey City to Lower Manhattan",
+    "1927 link between New Jersey and New York named for its chief engineer"
+   ]
+  },
+  {
+   "a": "JERSEYDEVIL",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Legendary winged creature of the Pine Barrens",
+    "Folklore figure that gave the Garden State's NHL team its name"
+   ]
+  },
+  {
+   "a": "JERSEYGIRL",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Tom Waits song that became a Bruce Springsteen concert favorite",
+    "2004 Kevin Smith film named for a native of the director's home state"
+   ]
+  },
+  {
+   "a": "JONBONJOVI",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Rocker from Sayreville, N.J.",
+    "Singer whose band named a 1988 album for the Garden State"
+   ]
+  },
+  {
+   "a": "JUDYBLUME",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "'Superfudge' author born in Elizabeth, N.J.",
+    "Novelist who set 'Are You There God? It's Me, Margaret' in suburban New Jersey"
+   ]
+  },
+  {
+   "a": "LUCYTHEELEPHANT",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Six-story pachyderm-shaped landmark in Margate, N.J.",
+    "Jersey Shore roadside attraction built in 1881, with a howdah on top"
+   ]
+  },
+  {
+   "a": "MISSAMERICA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Pageant that began in Atlantic City in 1921",
+    "Title first won by Margaret Gorman in Atlantic City"
+   ]
+  },
+  {
+   "a": "MONOPOLY",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Board game with streets named for Atlantic City's",
+    "Its Marvin Gardens misspells a real place near Atlantic City, New Jersey"
+   ]
+  },
+  {
+   "a": "NEWYORKGIANTS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "NFL team that actually plays in East Rutherford, N.J.",
+    "MetLife Stadium co-tenants whose name points across the Hudson from their New Jersey home"
+   ]
+  },
+  {
+   "a": "PHONOGRAPH",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Sound-recording invention that Edison unveiled in Menlo Park, N.J.",
+    "1877 New Jersey invention first tested with 'Mary Had a Little Lamb'"
+   ]
+  },
+  {
+   "a": "REDBULLS",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "New York-named MLS team that plays in Harrison, N.J.",
+    "New Jersey-based soccer club formerly called the MetroStars"
+   ]
+  },
+  {
+   "a": "SANDYHOOK",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "New Jersey peninsula at the entrance to New York Harbor",
+    "Site of the oldest working lighthouse in the U.S., at the Jersey Shore's northern tip"
+   ]
+  },
+  {
+   "a": "SIXFLAGS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Theme park chain with a Great Adventure in Jackson, N.J.",
+    "Company behind New Jersey's El Toro and Nitro coasters"
+   ]
+  },
+  {
+   "a": "THOMASEDISON",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "'Wizard of Menlo Park,' New Jersey",
+    "Inventor whose West Orange, N.J., laboratory is a national historical park"
+   ]
+  },
+  {
+   "a": "TOMATOPIE",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Trenton-style pizza, with the sauce on top",
+    "Cheese-first specialty of New Jersey's capital"
+   ]
+  },
+  {
+   "a": "TRANSISTOR",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Electronic component invented at New Jersey's Bell Labs in 1947",
+    "Murray Hill, N.J., breakthrough that earned a 1956 Nobel Prize in Physics"
+   ]
+  },
+  {
+   "a": "WHATEXIT",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Joking question asked of a New Jerseyan",
+    "Turnpike-themed response to 'I'm from Jersey'"
+   ]
+  },
+  {
+   "a": "WILDWOOD",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Jersey Shore resort known for its doo-wop motels",
+    "New Jersey beach town whose boardwalk tram car warns walkers to watch out"
+   ]
+  }
+ ],
+ "puzzles": [
+  {
+   "a": "ACROSTIC",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Puzzle or poem whose first letters spell a message",
+    "Quotation puzzle solved by transferring clue answers into a grid"
+   ]
+  },
+  {
+   "a": "ANAGRAMS",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "LISTEN and SILENT, e.g.",
+    "Rearrangements signaled by 'mixed' or 'wild' in cryptic crossword clues"
+   ]
+  },
+  {
+   "a": "ANAGRIND",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "Cryptic solver's slang for a signal like 'scrambled' or 'drunk'",
+    "Blend coined by cryptic crossword fans for the part of a clue that calls for letter-mixing"
+   ]
+  },
+  {
+   "a": "ANSWERKEY",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Solution page at the back of a puzzle book",
+    "What a stumped crossword solver may peek at"
+   ]
+  },
+  {
+   "a": "ARTHURWYNNE",
+   "t": 4,
+   "k": "proper",
+   "c": [
+    "Inventor of the crossword puzzle",
+    "Liverpool-born editor whose 1913 diamond-shaped grid started a puzzle craze"
+   ]
+  },
+  {
+   "a": "BANANAGRAMS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Word game with tiles sold in a yellow fruit-shaped pouch",
+    "Word game in which players shout 'Split!' and 'Peel!'"
+   ]
+  },
+  {
+   "a": "BLANKTILE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Wild piece worth zero points in Scrabble",
+    "One of two in a Scrabble bag that can stand for any letter"
+   ]
+  },
+  {
+   "a": "BOOKKEEPER",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Word-trivia staple with three consecutive double letters",
+    "Ledger worker whose title is a favorite of wordplay fans for its OO-KK-EE"
+   ]
+  },
+  {
+   "a": "BOSWORDS",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Crossword tournament and online league based in the capital of Massachusetts",
+    "Puzzle competition whose punny name nods to Beantown"
+   ]
+  },
+  {
+   "a": "BRAINTEASER",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Tricky puzzle or riddle",
+    "Lateral-thinking puzzle, informally"
+   ]
+  },
+  {
+   "a": "CHARADES",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Party guessing game of acting out phrases",
+    "Cryptic crossword clues built by stringing parts together, like CAR + PET"
+   ]
+  },
+  {
+   "a": "CODENAMES",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Party game in which spymasters give one-word clues",
+    "2016 Spiel des Jahres winner about linking words on a 5x5 grid"
+   ]
+  },
+  {
+   "a": "CONNECTIONS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "New York Times game of sorting 16 words into four groups",
+    "Daily puzzle edited by Wyna Liu, with a dreaded purple category"
+   ]
+  },
+  {
+   "a": "CONTAINER",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Cryptic crossword clue type in which one part goes inside another",
+    "Wordplay device signaled by 'swallowing' or 'around' in a cryptic"
+   ]
+  },
+  {
+   "a": "CONTRONYM",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Term that is its own opposite, like CLEAVE or SANCTION",
+    "DUST or OVERSIGHT, to a wordplay fan"
+   ]
+  },
+  {
+   "a": "CONUNDRUM",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Riddle whose answer involves a pun",
+    "Nine-letter anagram that ends each episode of Britain's 'Countdown'"
+   ]
+  },
+  {
+   "a": "CRISSCROSS",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Puzzle in which listed words must be fitted into an interlocking grid",
+    "Fill-in puzzle type; also, the start of Scrabble's 1938 working title"
+   ]
+  },
+  {
+   "a": "CROSSWORD",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Daily newspaper grid with Across and Down clues",
+    "Diversion that debuted in the New York World on December 21, 1913"
+   ]
+  },
+  {
+   "a": "CROSSWORDPUZZLE",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Black-and-white grid with Across and Down clues",
+    "What Arthur Wynne introduced to newspaper readers in 1913"
+   ]
+  },
+  {
+   "a": "CRUCIVERBALIST",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Crossword enthusiast or constructor, formally",
+    "Latin-rooted label for one who lives for grids and clues"
+   ]
+  },
+  {
+   "a": "CRYPTICS",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "British-style crosswords with wordplay in every clue",
+    "Puzzles whose clues each hide a definition and a second route to the answer"
+   ]
+  },
+  {
+   "a": "CRYPTOGRAM",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Puzzle in which each letter stands for another",
+    "Substitution-cipher quotation in a newspaper's puzzle section"
+   ]
+  },
+  {
+   "a": "CURTAILMENT",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "Wordplay in which a word loses its last letter, as PLANET to PLANE",
+    "Tail-dropping puzzle type in the National Puzzlers' League, counterpart to a beheadment"
+   ]
+  },
+  {
+   "a": "DELETION",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Cryptic crossword clue type signaled by 'heartless' or 'endless'",
+    "Wordplay operation that turns FRIEND into FIEND"
+   ]
+  },
+  {
+   "a": "DIAGRAMLESS",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Crossword variety printed without its black squares",
+    "Kind of crossword in which the solver must deduce the grid pattern"
+   ]
+  },
+  {
+   "a": "DOUBLECROSTIC",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Elizabeth Kingsley's 1934 quotation puzzle",
+    "Saturday Review puzzle type that hides an author and title in the initials of its clue answers"
+   ]
+  },
+  {
+   "a": "DOUBLETS",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Lewis Carroll's name for the word ladder puzzle",
+    "Puzzle introduced in Vanity Fair in 1879 that turns HEAD into TAIL"
+   ]
+  },
+  {
+   "a": "ENIGMATOLOGY",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Study of puzzles, Will Shortz's self-designed college major",
+    "Indiana University degree subject unique to one 1974 graduate, a future crossword editor"
+   ]
+  },
+  {
+   "a": "ENUMERATION",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Parenthetical letter count after a cryptic crossword clue, like (5,4)",
+    "What tells a cryptic solver the lengths of an answer's words"
+   ]
+  },
+  {
+   "a": "ESCAPEROOM",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Group activity of solving puzzles to get out before time expires",
+    "Locked-in puzzle outing, often with a 60-minute clock"
+   ]
+  },
+  {
+   "a": "FACETIOUS",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Wordplay favorite containing A, E, I, O and U in order",
+    "Joking adjective prized by word buffs for its alphabetical vowels"
+   ]
+  },
+  {
+   "a": "HIDDENWORD",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Cryptic crossword clue type in which the answer sits inside consecutive letters of the clue",
+    "Wordplay device signaled by 'some' or 'part of' in a cryptic"
+   ]
+  },
+  {
+   "a": "HOMOPHONE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Sound-alike, such as KNIGHT for NIGHT",
+    "Cryptic crossword clue type signaled by 'we hear' or 'on the radio'"
+   ]
+  },
+  {
+   "a": "INDICATOR",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Signal in a cryptic crossword clue, like 'broken' for an anagram",
+    "'Oddly' or 'initially,' in a cryptic crossword"
+   ]
+  },
+  {
+   "a": "JIGSAWPUZZLE",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Picture cut into interlocking pieces for reassembly",
+    "Pastime that began as John Spilsbury's 'dissected maps' in the 1760s"
+   ]
+  },
+  {
+   "a": "KANGAROOWORD",
+   "t": 5,
+   "k": "phrase",
+   "c": [
+    "Term that carries a synonym inside it, as MASCULINE holds MALE",
+    "OBSERVE, with SEE in its pouch, to a wordplay fan"
+   ]
+  },
+  {
+   "a": "LETTERBANK",
+   "t": 5,
+   "k": "phrase",
+   "c": [
+    "Wordplay type in which LENS can supply SENSELESSNESS",
+    "National Puzzlers' League term for a short word whose characters, reused freely, spell a longer one"
+   ]
+  },
+  {
+   "a": "LETTERBOXED",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "New York Times word game played around the sides of a square",
+    "Daily word game in which consecutive picks can't come from the same side"
+   ]
+  },
+  {
+   "a": "LIPOGRAM",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Wordplay feat: a text that deliberately avoids one letter",
+    "'Gadsby,' a 1939 novel without the letter E, is a famous one"
+   ]
+  },
+  {
+   "a": "LOGICPUZZLE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Deduction challenge solved with a grid of X's and checks",
+    "'Who owns the zebra?' is a classic one"
+   ]
+  },
+  {
+   "a": "LOGOPHILE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Lover of language, as many a crossword fan is",
+    "Word nerd, more formally"
+   ]
+  },
+  {
+   "a": "LOLLAPUZZOOLA",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Crossword tournament held in New York City each August",
+    "Solving competition whose name riffs on a Chicago music festival"
+   ]
+  },
+  {
+   "a": "MALAPROPISM",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Comic misuse of a word, like 'dance a flamingo'",
+    "Verbal slip, beloved of wordplay fans, named for a character in Sheridan's 'The Rivals'"
+   ]
+  },
+  {
+   "a": "MASTERMIND",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Code-breaking puzzle game with colored pegs",
+    "Peg-based deduction game often cited as a forerunner of Wordle's feedback"
+   ]
+  },
+  {
+   "a": "MERLREAGLE",
+   "t": 5,
+   "k": "proper",
+   "c": [
+    "Pun-loving Sunday crossword constructor featured in 'Wordplay'",
+    "Puzzlemaker who voiced himself in a crossword-themed episode of 'The Simpsons'"
+   ]
+  },
+  {
+   "a": "MINICROSSWORD",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "The New York Times's daily 5x5 puzzle",
+    "Bite-size daily grid launched by Joel Fagliano in 2014"
+   ]
+  },
+  {
+   "a": "MONDEGREEN",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Misheard lyric or phrase, a favorite subject of wordplay fans",
+    "Wordplay term coined by Sylvia Wright from a 'Lady' who never existed in a Scottish ballad"
+   ]
+  },
+  {
+   "a": "NONOGRAM",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Picture logic puzzle solved with number clues along its rows and columns",
+    "Picross puzzle, generically"
+   ]
+  },
+  {
+   "a": "ODDONEOUT",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Classic puzzle: find the item that doesn't belong",
+    "What the solver of a 'which doesn't fit?' brainteaser seeks"
+   ]
+  },
+  {
+   "a": "PALINDROME",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Wordplay that reads the same backward, like RACECAR",
+    "'A man, a plan, a canal: Panama,' for one"
+   ]
+  },
+  {
+   "a": "PANGRAMS",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Sentences using every letter of the alphabet",
+    "Top finds in the Spelling Bee game, using all seven letters"
+   ]
+  },
+  {
+   "a": "PENTOMINO",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Five-square tile in a classic packing puzzle",
+    "One of 12 puzzle shapes named by mathematician Solomon Golomb"
+   ]
+  },
+  {
+   "a": "PORTMANTEAU",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Blend word like BRUNCH or SMOG",
+    "Wordplay term that Humpty Dumpty explains to Alice"
+   ]
+  },
+  {
+   "a": "PUZZLEBOX",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Trick container that opens only after a sequence of hidden moves",
+    "Japanese himitsu-bako, e.g."
+   ]
+  },
+  {
+   "a": "QUEUEING",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Wordplay-trivia favorite with five vowels in a row",
+    "Lining up, in a British spelling prized by word buffs for its vowel streak"
+   ]
+  },
+  {
+   "a": "REBUSPUZZLE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Picture riddle in which images and letters stand for words",
+    "'Eye' + 'heart' + 'ewe,' e.g."
+   ]
+  },
+  {
+   "a": "REVERSAL",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Cryptic crossword clue type signaled by 'back' or 'returning'",
+    "What turns STRESSED into DESSERTS, in wordplay terms"
+   ]
+  },
+  {
+   "a": "RUBIKSCUBE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Colorful 3x3x3 twisty puzzle",
+    "Puzzle with over 43 quintillion arrangements, any of them solvable in 20 moves or fewer"
+   ]
+  },
+  {
+   "a": "SCAVENGERHUNT",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Team game of tracking down items from a list, a cousin of the puzzle hunt",
+    "The University of Chicago holds a famously elaborate four-day one each May"
+   ]
+  },
+  {
+   "a": "SCRABBLE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Board game with 100 lettered tiles",
+    "Alfred Butts's word game, once called Criss-Crosswords"
+   ]
+  },
+  {
+   "a": "SCRAMBLE",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Mix up, as the letters in a Jumble puzzle",
+    "Do the Jumble setter's job"
+   ]
+  },
+  {
+   "a": "SPELLINGBEE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "New York Times word game played on a honeycomb of seven letters",
+    "Daily word hunt whose top regular rank is Genius"
+   ]
+  },
+  {
+   "a": "SPOONERISM",
+   "t": 3,
+   "k": "word",
+   "c": [
+    "Swap of initial sounds, as in 'blushing crow' for 'crushing blow'",
+    "Wordplay named for an Oxford don, signaled in cryptic crosswords by 'the Reverend'"
+   ]
+  },
+  {
+   "a": "STRENGTHS",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Nine-letter entry with only one vowel, in word-trivia lists",
+    "Fortes; also, a famously vowel-poor entry in wordplay records"
+   ]
+  },
+  {
+   "a": "SUNDAYPUZZLE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Big 21x21 crossword of the week",
+    "Weekly NPR word-game segment hosted by Will Shortz"
+   ]
+  },
+  {
+   "a": "TAUTONYM",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "Term made of two identical halves, like MURMUR, to wordplay fans",
+    "TARTAR or COUSCOUS, in recreational linguistics"
+   ]
+  },
+  {
+   "a": "TOMSWIFTY",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Pun such as 'I need a pencil sharpener,' he said bluntly",
+    "Adverbial wordplay named for a boys' adventure hero"
+   ]
+  },
+  {
+   "a": "TONGUETWISTER",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Wordplay like 'She sells seashells by the seashore'",
+    "Wordplay that's a real mouthful, like 'unique New York'?"
+   ]
+  },
+  {
+   "a": "TREASUREHUNT",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Puzzle-trail search for a hidden prize",
+    "Kit Williams's book 'Masquerade' launched a famous armchair one for a golden hare"
+   ]
+  },
+  {
+   "a": "TRIPLEWORDSCORE",
+   "t": 2,
+   "k": "phrase",
+   "c": [
+    "Red square on a Scrabble board",
+    "Each corner of a Scrabble board holds one"
+   ]
+  },
+  {
+   "a": "TYPEWRITER",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Word famous among puzzle fans for using only the top row of a QWERTY keyboard",
+    "Ten-letter wordplay-trivia answer spelled with only the keys Q through P"
+   ]
+  },
+  {
+   "a": "UNCOPYRIGHTABLE",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "15-letter adjective cited by wordplay fans for having no repeated letters",
+    "Like material in the public domain; also, a celebrated isogram among word buffs"
+   ]
+  },
+  {
+   "a": "WILLSHORTZ",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "New York Times crossword editor since 1993",
+    "NPR puzzlemaster who founded the American Crossword Puzzle Tournament"
+   ]
+  },
+  {
+   "a": "WORDCROSS",
+   "t": 4,
+   "k": "word",
+   "c": [
+    "Original name of Arthur Wynne's 1913 newspaper puzzle",
+    "Title of the first Arthur Wynne grid puzzle, before its two halves swapped places"
+   ]
+  },
+  {
+   "a": "WORDLADDER",
+   "t": 3,
+   "k": "phrase",
+   "c": [
+    "Puzzle that changes one letter per step, as COLD to CORD to CARD to WARD to WARM",
+    "Lewis Carroll's puzzle Doublets, by its modern name"
+   ]
+  },
+  {
+   "a": "WORDPLAY",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Puns, anagrams and the like",
+    "2006 documentary about Will Shortz and crossword tournament solvers"
+   ]
+  },
+  {
+   "a": "WORDSEARCH",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Puzzle with a letter grid and a list of hidden terms",
+    "Circle-the-answers puzzle on many a kids' menu"
+   ]
+  },
+  {
+   "a": "WORDSMITH",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Person skilled with language, like a crossword clue writer",
+    "Crossword constructor or punster, by craft"
+   ]
+  },
+  {
+   "a": "WORDSQUARE",
+   "t": 4,
+   "k": "phrase",
+   "c": [
+    "Puzzle grid of letters reading the same across and down",
+    "The ancient Latin SATOR arrangement is a famous one, to wordplay historians"
+   ]
+  },
+  {
+   "a": "XIMENEAN",
+   "t": 5,
+   "k": "word",
+   "c": [
+    "Like cryptic crossword clues that follow strict fair-play rules",
+    "Adjective from the pen name of setter D. S. Macnutt, describing rigorously sound cryptic cluing"
+   ]
+  }
+ ],
+ "world": [
+  {
+   "a": "ACONCAGUA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Highest mountain in South America",
+    "Tallest peak outside Asia"
+   ]
+  },
+  {
+   "a": "ANTARCTICA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Continent around the South Pole",
+    "Land governed by a 1959 treaty"
+   ]
+  },
+  {
+   "a": "ARCHIPELAGO",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Chain of islands",
+    "Japan or the Bahamas, geographically"
+   ]
+  },
+  {
+   "a": "ARCTICCIRCLE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Line of latitude around the far north",
+    "Above it, the midnight sun shines"
+   ]
+  },
+  {
+   "a": "ARGENTINA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country whose capital is Buenos Aires",
+    "Nation named from the Latin for \"silver\""
+   ]
+  },
+  {
+   "a": "ATLANTICOCEAN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Body of water between the Americas and Europe",
+    "What Lindbergh crossed solo in 1927"
+   ]
+  },
+  {
+   "a": "AUSTRALIA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country that is also a continent",
+    "Its name comes from the Latin for \"southern\""
+   ]
+  },
+  {
+   "a": "BANGLADESH",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Country whose capital is Dhaka",
+    "Formerly East Pakistan"
+   ]
+  },
+  {
+   "a": "BASTILLEDAY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "French national holiday on July 14",
+    "Fete marked by a military parade on the Champs-Elysees"
+   ]
+  },
+  {
+   "a": "BERLINWALL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Cold War barrier that fell in 1989",
+    "Checkpoint Charlie was a gap in it"
+   ]
+  },
+  {
+   "a": "BYZANTIUM",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Ancient city that became Constantinople",
+    "Greek colony on the Bosporus, later renamed twice"
+   ]
+  },
+  {
+   "a": "CAMBODIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Country whose flag depicts Angkor Wat",
+    "Kingdom on the Tonle Sap"
+   ]
+  },
+  {
+   "a": "CASPIANSEA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "World's largest inland body of water",
+    "Baku is on it"
+   ]
+  },
+  {
+   "a": "COLOMBIA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country whose capital is Bogota",
+    "Only South American nation with coasts on both the Pacific and the Caribbean"
+   ]
+  },
+  {
+   "a": "CONTINENT",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Africa or Asia",
+    "One of seven, by the usual count"
+   ]
+  },
+  {
+   "a": "COSTARICA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country between Nicaragua and Panama",
+    "Nation that abolished its army in 1948"
+   ]
+  },
+  {
+   "a": "CZECHREPUBLIC",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Country whose capital is Prague",
+    "Bohemia and Moravia, today"
+   ]
+  },
+  {
+   "a": "ESPERANTO",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Invented international language",
+    "Tongue created by L. L. Zamenhof in 1887"
+   ]
+  },
+  {
+   "a": "ETHIOPIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Country once known as Abyssinia",
+    "Where the Blue Nile begins"
+   ]
+  },
+  {
+   "a": "EUPHRATES",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "River paired with the Tigris",
+    "Longest river of Western Asia"
+   ]
+  },
+  {
+   "a": "GOBIDESERT",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Arid region of Mongolia and China",
+    "Dry expanse crossed by the Trans-Mongolian Railway"
+   ]
+  },
+  {
+   "a": "GREATBRITAIN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Island containing England, Scotland and Wales",
+    "Largest island in Europe"
+   ]
+  },
+  {
+   "a": "GREATWALL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "China's famous fortification",
+    "Barrier largely rebuilt under the Ming dynasty"
+   ]
+  },
+  {
+   "a": "GUATEMALA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Central American country bordering Mexico",
+    "Where the quetzal is both the national bird and the currency"
+   ]
+  },
+  {
+   "a": "HEMISPHERE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Half of the globe",
+    "Northern or Southern division"
+   ]
+  },
+  {
+   "a": "HIMALAYAS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Mountain range containing Everest",
+    "Range whose name is Sanskrit for \"abode of snow\""
+   ]
+  },
+  {
+   "a": "HOLYROMANEMPIRE",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Central European realm founded in 962 and dissolved in 1806",
+    "Voltaire quipped that it was none of the three things in its name"
+   ]
+  },
+  {
+   "a": "INDIANOCEAN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Body of water between Africa and Australia",
+    "Where the Maldives and Seychelles lie"
+   ]
+  },
+  {
+   "a": "INDONESIA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country that includes Java and Sumatra",
+    "World's largest archipelagic state"
+   ]
+  },
+  {
+   "a": "IRONCURTAIN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Cold War divider of Europe",
+    "Metaphor popularized by Churchill in a 1946 speech in Fulton, Missouri"
+   ]
+  },
+  {
+   "a": "JAPANESE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Language written with kanji",
+    "Tongue that also uses hiragana and katakana"
+   ]
+  },
+  {
+   "a": "KAZAKHSTAN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Largest landlocked country",
+    "Home of the Baikonur Cosmodrome"
+   ]
+  },
+  {
+   "a": "KILIMANJARO",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Africa's highest mountain",
+    "Peak whose \"snows\" title a Hemingway story"
+   ]
+  },
+  {
+   "a": "LAKEBAIKAL",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "World's deepest freshwater body",
+    "Siberian holder of about a fifth of Earth's unfrozen fresh surface water"
+   ]
+  },
+  {
+   "a": "LAKETITICACA",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Large body of water on the Peru-Bolivia border",
+    "Andean home of floating reed islands"
+   ]
+  },
+  {
+   "a": "LIECHTENSTEIN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Tiny principality between Switzerland and Austria",
+    "One of only two doubly landlocked countries"
+   ]
+  },
+  {
+   "a": "LITHUANIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Baltic country whose capital is Vilnius",
+    "First Soviet republic to declare independence, in 1990"
+   ]
+  },
+  {
+   "a": "LONGITUDE",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "East-west map coordinate",
+    "Problem at sea that John Harrison's chronometer solved"
+   ]
+  },
+  {
+   "a": "LUXEMBOURG",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Small country bordered by Belgium, France and Germany",
+    "World's only remaining grand duchy"
+   ]
+  },
+  {
+   "a": "MACHUPICCHU",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Inca citadel in the Andes of Peru",
+    "\"Lost city\" publicized by Hiram Bingham in 1911"
+   ]
+  },
+  {
+   "a": "MADAGASCAR",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Island nation off southeastern Africa",
+    "Only natural home of lemurs"
+   ]
+  },
+  {
+   "a": "MAGNACARTA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Charter sealed by King John in 1215",
+    "\"Great\" document of Runnymede"
+   ]
+  },
+  {
+   "a": "MANDARIN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Most widely spoken form of Chinese",
+    "Tongue with four main tones"
+   ]
+  },
+  {
+   "a": "MATTERHORN",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Pyramid-shaped Alpine peak",
+    "Mountain above Zermatt"
+   ]
+  },
+  {
+   "a": "MEDITERRANEAN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Sea between Europe and Africa",
+    "Literally, \"in the middle of land\""
+   ]
+  },
+  {
+   "a": "MERIDIAN",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Line of longitude",
+    "Greenwich has the prime one"
+   ]
+  },
+  {
+   "a": "MESOPOTAMIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Ancient \"land between the rivers\"",
+    "Home of Sumer and Babylon"
+   ]
+  },
+  {
+   "a": "MISSISSIPPI",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "River flowing past Memphis and New Orleans",
+    "\"Father of Waters\""
+   ]
+  },
+  {
+   "a": "MONGOLIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Country between Russia and China",
+    "Most sparsely populated sovereign country"
+   ]
+  },
+  {
+   "a": "MONTBLANC",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Highest peak in the Alps",
+    "Alpine giant with a road tunnel beneath it linking France and Italy"
+   ]
+  },
+  {
+   "a": "MONTENEGRO",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Balkan country whose capital is Podgorica",
+    "Nation that split from Serbia in 2006"
+   ]
+  },
+  {
+   "a": "MOUNTEVEREST",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "World's highest peak",
+    "Chomolungma, to Tibetans"
+   ]
+  },
+  {
+   "a": "MOUNTFUJI",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Japan's tallest peak",
+    "Volcano depicted in a famous series of Hokusai prints"
+   ]
+  },
+  {
+   "a": "NETHERLANDS",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country known for tulips and windmills",
+    "Where about a quarter of the territory lies below sea level"
+   ]
+  },
+  {
+   "a": "NEWZEALAND",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country whose people are called Kiwis",
+    "Aotearoa, by another name"
+   ]
+  },
+  {
+   "a": "NORTHERNIRELAND",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Part of the U.K. whose capital is Belfast",
+    "Home of the Giant's Causeway"
+   ]
+  },
+  {
+   "a": "OTTOMANEMPIRE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Turkish realm that lasted until 1922",
+    "Suleiman the Magnificent's domain"
+   ]
+  },
+  {
+   "a": "PACIFICOCEAN",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Largest body of water on Earth",
+    "Magellan named it for its calm"
+   ]
+  },
+  {
+   "a": "PANAMACANAL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Waterway linking the Atlantic and Pacific",
+    "It opened in 1914 with locks at Miraflores"
+   ]
+  },
+  {
+   "a": "PARAGUAY",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Landlocked neighbor of Brazil and Argentina",
+    "Country whose flag differs on its front and back"
+   ]
+  },
+  {
+   "a": "PATAGONIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Southern region of Argentina and Chile",
+    "Land of Torres del Paine"
+   ]
+  },
+  {
+   "a": "PENINSULA",
+   "t": 1,
+   "k": "word",
+   "c": [
+    "Land surrounded by water on three sides",
+    "Florida or Korea, e.g."
+   ]
+  },
+  {
+   "a": "PHILIPPINES",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country whose capital is Manila",
+    "Archipelago named for a Spanish king"
+   ]
+  },
+  {
+   "a": "PORTUGAL",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country whose capital is Lisbon",
+    "Its flag features an armillary sphere"
+   ]
+  },
+  {
+   "a": "PORTUGUESE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Language of Brazil",
+    "Official tongue of Angola and Mozambique"
+   ]
+  },
+  {
+   "a": "RENAISSANCE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Era of Leonardo and Michelangelo",
+    "Literally, \"rebirth\""
+   ]
+  },
+  {
+   "a": "RIOGRANDE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "River separating Texas and Mexico",
+    "Its Mexican name is Rio Bravo"
+   ]
+  },
+  {
+   "a": "ROCKOFGIBRALTAR",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "British-held promontory at the mouth of the Mediterranean",
+    "One of the Pillars of Hercules"
+   ]
+  },
+  {
+   "a": "ROMANEMPIRE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Realm ruled by Augustus and Nero",
+    "Its western half fell in A.D. 476"
+   ]
+  },
+  {
+   "a": "ROSETTASTONE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Artifact that unlocked Egyptian hieroglyphs",
+    "British Museum slab inscribed in three scripts"
+   ]
+  },
+  {
+   "a": "SAHARADESERT",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Vast arid region of North Africa",
+    "Expanse whose first name is from the Arabic for its second"
+   ]
+  },
+  {
+   "a": "SARDINIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Italian island south of Corsica",
+    "Mediterranean island whose capital is Cagliari"
+   ]
+  },
+  {
+   "a": "SAUDIARABIA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country that contains Mecca",
+    "Kingdom whose green flag bears a sword and the Islamic creed"
+   ]
+  },
+  {
+   "a": "SCANDINAVIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Region that includes Norway and Sweden",
+    "Homeland of the Vikings"
+   ]
+  },
+  {
+   "a": "SILKROAD",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Ancient trade route between China and the West",
+    "Network that linked Xi'an and Samarkand"
+   ]
+  },
+  {
+   "a": "SOUTHAFRICA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Nelson Mandela's country",
+    "Nation with three capital cities"
+   ]
+  },
+  {
+   "a": "STONEHENGE",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Prehistoric monument on Salisbury Plain",
+    "Circle of sarsens"
+   ]
+  },
+  {
+   "a": "SUEZCANAL",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Waterway linking the Mediterranean and Red Seas",
+    "Egyptian shortcut opened in 1869"
+   ]
+  },
+  {
+   "a": "SWITZERLAND",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Alpine country known for banks and chocolate",
+    "Confederation of 26 cantons"
+   ]
+  },
+  {
+   "a": "TANZANIA",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Home of Serengeti National Park",
+    "Nation formed by the 1964 union of Tanganyika and Zanzibar"
+   ]
+  },
+  {
+   "a": "THAILAND",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country once called Siam",
+    "Where the currency is the baht"
+   ]
+  },
+  {
+   "a": "TIMEZONE",
+   "t": 1,
+   "k": "phrase",
+   "c": [
+    "Eastern or Pacific, e.g.",
+    "China has only one, despite its width"
+   ]
+  },
+  {
+   "a": "TRICOLOR",
+   "t": 2,
+   "k": "word",
+   "c": [
+    "Flag like France's or Italy's",
+    "Three-striped national standard"
+   ]
+  },
+  {
+   "a": "TURKMENISTAN",
+   "t": 3,
+   "k": "proper",
+   "c": [
+    "Central Asian country whose capital is Ashgabat",
+    "Site of the burning \"Door to Hell\" gas crater"
+   ]
+  },
+  {
+   "a": "UNIONJACK",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Britain's flag",
+    "It appears in the corner of Australia's flag"
+   ]
+  },
+  {
+   "a": "UNITEDKINGDOM",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "England, Scotland, Wales and Northern Ireland, collectively",
+    "Sovereign state that left the E.U. in 2020"
+   ]
+  },
+  {
+   "a": "VENEZUELA",
+   "t": 1,
+   "k": "proper",
+   "c": [
+    "Country whose capital is Caracas",
+    "Its name means \"little Venice\""
+   ]
+  },
+  {
+   "a": "VICTORIAFALLS",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Huge cataract on the Zambezi",
+    "\"The smoke that thunders\""
+   ]
+  },
+  {
+   "a": "YELLOWRIVER",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "China's second-longest waterway",
+    "Huang He, in English"
+   ]
+  },
+  {
+   "a": "ZIMBABWE",
+   "t": 2,
+   "k": "proper",
+   "c": [
+    "Country formerly called Rhodesia",
+    "Nation named for a ruined medieval stone city"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{"a":"USE","t":1,"k":"word","c":["Employ","Purpose"],"tags":[]}
+{"a":"URN","t":2,"k":"word","c":["Coffee dispenser at a banquet","Subject of a Keats ode"],"tags":[]}
+{"a":"UMP","t":2,"k":"word","c":["Caller of balls and strikes, for short","Arbiter at home, briefly"],"tags":["sport"]}
+{"a":"UGH","t":1,"k":"word","c":["\"Yuck!\"","\"Not Monday again ...\""],"tags":[]}
+{"a":"UPS","t":2,"k":"word","c":["Raises, as the stakes","Highs, as opposed to downs"],"tags":[]}
+{"a":"UKE","t":2,"k":"word","c":["Small four-stringed instrument, for short","Luau strummer, briefly"],"tags":["music"]}
+{"a":"UNI","t":3,"k":"word","c":["Sea urchin, at a sushi bar","College, to a Brit"],"tags":["food"]}
+{"a":"UTE","t":4,"k":"word","c":["Salt Lake City collegian","Pickup truck, to an Aussie"],"tags":["sport"]}
+{"a":"UMS","t":3,"k":"word","c":["Hesitant sounds","Fillers that speech coaches count"],"tags":[]}
+{"a":"UNO","t":2,"k":"proper","c":["Card game with Skips and Reverses","One, in Spanish"],"tags":["puzzles"]}
+{"a":"UMA","t":3,"k":"proper","c":["Actress Thurman","First name of the Bride's portrayer in \"Kill Bill\""],"tags":["film"]}
+{"a":"UFO","t":1,"k":"abbr","c":["Flying saucer, for short","Roswell sighting, supposedly: Abbr."],"tags":["science"]}
+{"a":"USA","t":1,"k":"abbr","c":["Olympic chant","Springsteen's \"Born in the ___\""],"tags":["music","sport"]}
+{"a":"USB","t":2,"k":"abbr","c":["Kind of port on a laptop","Thumb drive connection: Abbr."],"tags":["mathcs"]}
+{"a":"URL","t":2,"k":"abbr","c":["Web address, for short","It may start with https"],"tags":["mathcs"]}
+{"a":"UAE","t":3,"k":"abbr","c":["Dubai's fed.","Abu Dhabi's country: Abbr."],"tags":["world"]}
+{"a":"USC","t":3,"k":"abbr","c":["L.A. sch.","Trojans' sch."],"tags":["sport"]}
+{"a":"USS","t":3,"k":"abbr","c":["Navy ship letters","Enterprise prefix"],"tags":[]}
+{"a":"UNE","t":4,"k":"foreign","c":["A, in French","Article in Le Monde"],"tags":["world"]}
+{"a":"VAN","t":1,"k":"word","c":["Mover's vehicle","Leading edge of a movement, for short"],"tags":[]}
+{"a":"VAT","t":2,"k":"word","c":["Big tub","Brewery container"],"tags":["food"]}
+{"a":"VET","t":1,"k":"word","c":["Animal doc","Check out thoroughly"],"tags":[]}
+{"a":"VIA","t":2,"k":"word","c":["By way of","Road, in ancient Rome"],"tags":["world"]}
+{"a":"VIE","t":2,"k":"word","c":["Compete","Jockey (for)"],"tags":[]}
+{"a":"VIM","t":3,"k":"word","c":["Energy","Vigor's partner"],"tags":[]}
+{"a":"VOW","t":1,"k":"word","c":["Solemn promise","Wedding exchange"],"tags":[]}
+{"a":"VEX","t":3,"k":"word","c":["Annoy","Stump, as a puzzle might"],"tags":["puzzles"]}
+{"a":"VEG","t":3,"k":"word","c":["Relax, with \"out\"","Side dish, to a Brit"],"tags":["food"]}
+{"a":"VEE","t":3,"k":"word","c":["Shape of a flock of geese","Neckline type"],"tags":[]}
+{"a":"VIP","t":1,"k":"abbr","c":["Big shot, for short","Backstage pass holder, perhaps: Abbr."],"tags":[]}
+{"a":"VCR","t":2,"k":"abbr","c":["Tape player of the '80s, for short","Device that blinked 12:00, in old jokes: Abbr."],"tags":["film"]}
+{"a":"VHS","t":2,"k":"abbr","c":["Betamax rival","Tape format at Blockbuster"],"tags":["film"]}
+{"a":"VOL","t":2,"k":"abbr","c":["Remote control abbr.","Tennessee athlete, for short"],"tags":["sport"]}
+{"a":"VAL","t":3,"k":"proper","c":["Actor Kilmer","___ d'Isère (French ski resort)"],"tags":["film","travel"]}
+{"a":"VIN","t":3,"k":"foreign","c":["Wine, in French","Actor Diesel"],"tags":["food","film"]}
+{"a":"VON","t":3,"k":"foreign","c":["German name part meaning \"from\"","Maria ___ Trapp"],"tags":["world","music"]}
+{"a":"VOX","t":4,"k":"foreign","c":["Voice, in Latin","___ populi"],"tags":["world"]}
+{"a":"WAD","t":2,"k":"word","c":["Lump of gum","Roll of bills"],"tags":[]}
+{"a":"WAG","t":2,"k":"word","c":["Move, as a dog's tail","Witty joker"],"tags":[]}
+{"a":"WAR","t":1,"k":"word","c":["Card game for two","\"___ and Peace\""],"tags":["puzzles"]}
+{"a":"WAS","t":1,"k":"word","c":["Used to be","\"___ it something I said?\""],"tags":[]}
+{"a":"WAX","t":1,"k":"word","c":["Candle material","Grow, as the moon"],"tags":["science"]}
+{"a":"WAY","t":1,"k":"word","c":["Path","Far, informally"],"tags":[]}
+{"a":"WEB","t":1,"k":"word","c":["Spider's creation","Tim Berners-Lee's invention"],"tags":["mathcs"]}
+{"a":"WED","t":2,"k":"word","c":["Marry","Midweek day: Abbr."],"tags":[]}
+{"a":"WEE","t":2,"k":"word","c":["Tiny","Like the hours after midnight"],"tags":[]}
+{"a":"WET","t":1,"k":"word","c":["Soaked","Like fresh paint"],"tags":[]}
+{"a":"WHO","t":1,"k":"word","c":["\"Guess ___?\"","First baseman in a classic comedy routine"],"tags":["sport"]}
+{"a":"WHY","t":1,"k":"word","c":["For what reason","Toddler's repeated question"],"tags":[]}
+{"a":"WIG","t":1,"k":"word","c":["Hairpiece","British barrister's headwear"],"tags":[]}
+{"a":"WIN","t":1,"k":"word","c":["Victory","W, in the standings"],"tags":["sport"]}
+{"a":"WIT","t":2,"k":"word","c":["Clever humor","Oscar Wilde, notably"],"tags":[]}
+{"a":"WOE","t":2,"k":"word","c":["Misery","\"___ is me!\""],"tags":[]}
+{"a":"WOK","t":2,"k":"word","c":["Stir-fry pan","Round-bottomed cooking vessel"],"tags":["food"]}
+{"a":"WON","t":1,"k":"word","c":["Was victorious","South Korean currency"],"tags":["world"]}
+{"a":"WOO","t":2,"k":"word","c":["Court romantically","Pursue, as a voter"],"tags":[]}
+{"a":"WOW","t":1,"k":"word","c":["\"Amazing!\"","Impress greatly"],"tags":[]}
+{"a":"WRY","t":3,"k":"word","c":["Dryly humorous","Twisted, as a smile"],"tags":[]}
+{"a":"WIZ","t":3,"k":"word","c":["Expert, informally","\"The ___\" (Motown take on Oz)"],"tags":["film","music"]}
+{"a":"WWW","t":2,"k":"abbr","c":["Start of many web addresses","Letters after https://"],"tags":["mathcs"]}
+{"a":"WII","t":2,"k":"proper","c":["Nintendo console with motion controls","Game system that popularized virtual bowling"],"tags":["puzzles"]}
+{"a":"WES","t":3,"k":"proper","c":["Director Anderson","Craven of horror films"],"tags":["film"]}
+{"a":"WNW","t":4,"k":"junk","c":["Opposite of ESE","Compass pt. between W and NW"],"tags":[]}
+{"a":"XXL","t":3,"k":"abbr","c":["Very big, on a clothing tag","T-shirt size for a linebacker: Abbr."],"tags":[]}
+{"a":"XES","t":4,"k":"junk","c":["Marks on treasure maps","Tic-tac-toe plays"],"tags":["puzzles"]}
+{"a":"XYZ","t":4,"k":"junk","c":["Last three letters","\"___ Affair\" (1797 diplomatic scandal)"],"tags":["world"]}
+{"a":"XIS","t":5,"k":"junk","c":["Greek letters after nus","Letters between nus and omicrons"],"tags":[]}
+{"a":"YAK","t":2,"k":"word","c":["Shaggy Himalayan ox","Chatter on and on"],"tags":["world"]}
+{"a":"YAM","t":2,"k":"word","c":["Orange tuber","Thanksgiving side, often"],"tags":["food"]}
+{"a":"YAP","t":2,"k":"word","c":["Bark shrilly","Mouth, slangily"],"tags":[]}
+{"a":"YAW","t":4,"k":"word","c":["Swerve off course, as a ship","Rotation about a vertical axis, in aviation"],"tags":["science"]}
+{"a":"YEA","t":2,"k":"word","c":["Vote in favor","Aye's kin"],"tags":[]}
+{"a":"YEN","t":2,"k":"word","c":["Japanese currency","Strong craving"],"tags":["world"]}
+{"a":"YES","t":1,"k":"word","c":["\"Absolutely!\"","Prog-rock band with \"Roundabout\""],"tags":["music"]}
+{"a":"YET","t":1,"k":"word","c":["So far","Nevertheless"],"tags":[]}
+{"a":"YEW","t":3,"k":"word","c":["Evergreen used for longbows","Churchyard tree in England"],"tags":[]}
+{"a":"YIN","t":3,"k":"word","c":["Yang's counterpart","Dark half of a Taoist symbol"],"tags":["world"]}
+{"a":"YIP","t":2,"k":"word","c":["Small dog's bark","Puppy's cry"],"tags":[]}
+{"a":"YOU","t":1,"k":"word","c":["Second-person pronoun","The solver of this puzzle"],"tags":["puzzles"]}
+{"a":"YUM","t":1,"k":"word","c":["\"Delicious!\"","Diner's delighted syllable"],"tags":["food"]}
+{"a":"YUP","t":1,"k":"word","c":["\"Uh-huh\"","Casual assent"],"tags":[]}
+{"a":"YEP","t":1,"k":"word","c":["\"Sure thing\"","Informal affirmative"],"tags":[]}
+{"a":"YAY","t":1,"k":"word","c":["\"Hooray!\"","Cheer of delight"],"tags":[]}
+{"a":"YON","t":4,"k":"word","c":["Over there, quaintly","Hither's distant partner"],"tags":[]}
+{"a":"YUK","t":3,"k":"word","c":["Big laugh","Guffaw's syllable"],"tags":[]}
+{"a":"YDS","t":2,"k":"abbr","c":["Football gains: Abbr.","Fabric store units: Abbr."],"tags":["sport"]}
+{"a":"YRS","t":2,"k":"abbr","c":["Decade parts: Abbr.","Letter sign-off, briefly"],"tags":[]}
+{"a":"YAO","t":3,"k":"proper","c":["Basketball's ___ Ming","7'6\" Rockets center from Shanghai"],"tags":["sport"]}
+{"a":"YUL","t":4,"k":"proper","c":["Brynner of \"The King and I\"","Montréal airport code"],"tags":["film","travel"]}
+{"a":"YMA","t":5,"k":"junk","c":["Singer Sumac with a famous vocal range","First name in exotica music"],"tags":["music"]}
+{"a":"ZAG","t":2,"k":"word","c":["Second half of a sharp back-and-forth turn","Veer opposite to the previous veer"],"tags":[]}
+{"a":"ZAP","t":2,"k":"word","c":["Microwave, slangily","Hit with a laser"],"tags":[]}
+{"a":"ZEN","t":2,"k":"word","c":["Calm, informally","School of Buddhism with koans"],"tags":["world"]}
+{"a":"ZIG","t":2,"k":"word","c":["Turn sharply one way","Start to dodge, in a way"],"tags":[]}
+{"a":"ZIP","t":1,"k":"word","c":["Fasten, as a jacket","Nothing"],"tags":[]}
+{"a":"ZOO","t":1,"k":"word","c":["Place to see pandas","Scene of chaos"],"tags":[]}
+{"a":"ZED","t":3,"k":"word","c":["Last letter, in London","What a Canadian calls the final letter"],"tags":["world"]}
+{"a":"ZEE","t":3,"k":"word","c":["Last letter","Sound of sleep, in comics, when tripled"],"tags":[]}
+{"a":"ZZZ","t":3,"k":"word","c":["Snoring sound in comics","Sleeper's speech balloon"],"tags":[]}
+{"a":"ZIN","t":4,"k":"word","c":["California red wine, for short","Red at a Sonoma tasting, briefly"],"tags":["food"]}
+{"a":"ZOE","t":3,"k":"proper","c":["Actress Saldaña","Kravitz who played Catwoman"],"tags":["film"]}
+{"a":"ZAC","t":3,"k":"proper","c":["Actor Efron","___ Brown, leader of a namesake country band"],"tags":["film","music"]}
+{"a":"ZSA","t":5,"k":"junk","c":["Half of a Gabor sister's first name","When repeated, a famed Hungarian socialite"],"tags":["film"]}

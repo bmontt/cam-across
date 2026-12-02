@@ -1,0 +1,30 @@
+{"a":"STAMFORD","t":2,"k":"proper","c":["Connecticut city that hosts the American Crossword Puzzle Tournament","ACPT's home since 1978, apart from a stretch in Brooklyn"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"MARRIOTT","t":2,"k":"proper","c":["Hotel chain whose Stamford location hosts the ACPT","Name on the Connecticut ballroom where hundreds of crossword solvers compete each spring"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"ERASURES","t":2,"k":"word","c":["Rubbed-out letters on a tournament solver's grid","Evidence of second thoughts at a crossword competition"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"SYMMETRY","t":2,"k":"word","c":["180-degree rotational property of a standard crossword grid","What makes a crossword's black squares look the same upside down"],"tags":["puzzles","mathcs"],"theme":"acpt"}
+{"a":"REVEALER","t":3,"k":"word","c":["Crossword entry that explains the puzzle's theme","Late-in-the-grid payoff of a themed crossword"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"WORDLIST","t":3,"k":"phrase","c":["Scored database that a crossword constructor fills grids from","Constructor's curated file, consulted by grid-filling software"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"DANFEYER","t":5,"k":"proper","c":["Speed solver who won six straight ACPT titles from 2010 to 2015","Music director by profession who has won the ACPT more often than anyone else"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"THEMELESS","t":2,"k":"word","c":["Like a Friday or Saturday crossword, typically","Kind of crossword with a 72-entry maximum at The New York Times"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"TIMEBONUS","t":3,"k":"phrase","c":["Extra ACPT points for finishing a puzzle early","25 points per full minute to spare, in ACPT scoring"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"WORDCOUNT","t":2,"k":"phrase","c":["Number of entries in a crossword grid","78, at most, for a standard 15x15 themed crossword"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"SEEDENTRY","t":4,"k":"phrase","c":["Marquee answer that a themeless crossword is built around","First thing a constructor places in a wide-open grid"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"DOWNSONLY","t":3,"k":"phrase","c":["Way to solve a crossword while ignoring half the clues","Self-imposed handicap for speed solvers who never look at the Acrosses"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"ERIKAGARD","t":4,"k":"proper","c":["2018 ACPT champion","Crossword constructor and 'Jeopardy!' champion who became USA Today's puzzle editor"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"TOURNAMENT","t":1,"k":"word","c":["Competition, like the annual one for crossword solvers in Stamford","The 'T' of ACPT"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"WHITEBOARD","t":2,"k":"word","c":["Giant erasable surface on which ACPT finalists solve","Onstage grid holder for the ACPT championship round"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"HEADPHONES","t":1,"k":"word","c":["Noise-blocking gear worn by ACPT finalists","They keep crossword finalists from hearing the live commentary"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"PUZZLEFIVE","t":4,"k":"phrase","c":["Notoriously hardest round of the ACPT","Saturday-afternoon crusher that separates the field at the ACPT"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"PAOLOPASCO","t":5,"k":"proper","c":["Constructor who won his first ACPT title in 2024","Crossword champion and Harvard graduate also known for a 'Jeopardy!' run"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"THEMEENTRY","t":3,"k":"phrase","c":["One of the long related answers in a crossword","Answer that a crossword's revealer helps explain"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"SPEEDSOLVER","t":3,"k":"phrase","c":["Competitor who finishes crosswords in a few minutes","One for whom a Monday crossword is a two-minute affair"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"BLACKSQUARE","t":1,"k":"phrase","c":["Dark block in a crossword grid","Grid element limited to about one-sixth of a New York Times crossword"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"CONSTRUCTOR","t":2,"k":"word","c":["Person who makes crossword puzzles","Holder of the byline on a crossword"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"TRIPLESTACK","t":4,"k":"phrase","c":["Three long entries piled atop one another in a themeless crossword","Showy feature of a wide-open crossword grid, such as three 15s in adjacent rows"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"TYLERHINMAN","t":5,"k":"proper","c":["Champion who won five straight ACPT titles from 2005 to 2009","Solver who became the youngest ACPT champion at age 20"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"LEADERBOARD","t":2,"k":"word","c":["Standings display at a crossword tournament","Where ACPT competitors check their rank after each puzzle"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"QUESTIONMARK","t":1,"k":"phrase","c":["Punctuation that signals wordplay in a crossword clue","Clue-ending warning to a crossword solver that something punny is afoot"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"CROSSWORDESE","t":3,"k":"word","c":["Entries like ERNE and ETUI, seen more in grids than in life","Constructor's term for overused short fill"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"CHEATERSQUARE","t":4,"k":"phrase","c":["Black block that doesn't change a crossword grid's entry total","Crossword constructor's fill-easing addition, also called a helper"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"ELLENRIPSTEIN","t":5,"k":"proper","c":["2001 ACPT champion","Baton-twirling crossword champion featured in the documentary 'Wordplay'"],"tags":["puzzles"],"theme":"acpt"}
+{"a":"UNCHECKEDLETTER","t":4,"k":"phrase","c":["Crossword grid cell that belongs to only one answer","Feature of cryptic crosswords that's forbidden in American-style grids"],"tags":["puzzles"],"theme":"acpt"}

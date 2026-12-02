@@ -1,0 +1,18 @@
+{
+  "name": "cam-across",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cam Across — a deterministic daily crossword",
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "lint:random": "node scripts/lint-random.js",
+    "test": "node scripts/lint-random.js && node --test test/*.test.js",
+    "build": "node scripts/lint-random.js && node scripts/generate.js --verify --jobs 4",
+    "smoke": "node scripts/browser/smoke.js",
+    "shot": "node scripts/browser/shot.js",
+    "bank": "node scripts/bank/build-bank.js",
+    "dev": "node scripts/dev-server.js"
+  },
+  "engines": { "node": ">=22" }
+}

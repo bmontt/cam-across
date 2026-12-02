@@ -1,0 +1,122 @@
+{"a":"OATMEAL","t":1,"k":"word","c":["Hot breakfast cereal","Kind of cookie with raisins"],"tags":["food"]}
+{"a":"OBELISK","t":3,"k":"word","c":["Washington Monument, for one","Four-sided pillar with a pyramid on top"],"tags":["world"]}
+{"a":"OBSERVE","t":1,"k":"word","c":["Watch","Celebrate, as a holiday"],"tags":[]}
+{"a":"OBVIOUS","t":1,"k":"word","c":["Plain as day","Captain ___ (stater of the evident)"],"tags":[]}
+{"a":"OCTAGON","t":1,"k":"word","c":["Eight-sided figure","Cage shape in mixed martial arts"],"tags":["mathcs","sport"]}
+{"a":"OCTOBER","t":1,"k":"word","c":["Halloween month","Month named for eight, though it's tenth"],"tags":[]}
+{"a":"OCTOPUS","t":1,"k":"word","c":["Eight-armed sea creature","Animal with three hearts"],"tags":["science"]}
+{"a":"ODYSSEY","t":2,"k":"word","c":["Long, eventful journey","Honda minivan"],"tags":["travel"]}
+{"a":"OFFENSE","t":1,"k":"word","c":["Team trying to score","Something taken by the touchy"],"tags":["sport"]}
+{"a":"OMELETS","t":2,"k":"word","c":["Egg dishes folded over fillings","Denver and Spanish, at a diner"],"tags":["food"]}
+{"a":"ONTARIO","t":2,"k":"proper","c":["Toronto's province","Smallest Great Lake by surface area"],"tags":["world"]}
+{"a":"OPENAIR","t":2,"k":"phrase","c":["Outdoor, as a market","Alfresco"],"tags":[]}
+{"a":"OPENING","t":1,"k":"word","c":["Job vacancy","First few moves of a chess game"],"tags":["puzzles"]}
+{"a":"OPOSSUM","t":2,"k":"word","c":["Marsupial that plays dead","Only marsupial native to the United States"],"tags":["science"]}
+{"a":"OPTICAL","t":2,"k":"word","c":["Kind of illusion","Related to sight"],"tags":["science"]}
+{"a":"OPTIMAL","t":2,"k":"word","c":["Best possible","Like the solution an algorithm designer hopes for"],"tags":["mathcs"]}
+{"a":"ORACLES","t":3,"k":"word","c":["Prophets of ancient Greece","Delphi's was the most famous of them"],"tags":["world"]}
+{"a":"ORANGES","t":1,"k":"word","c":["Citrus fruits","Navels, e.g."],"tags":["food"]}
+{"a":"ORBITED","t":2,"k":"word","c":["Circled, as a planet","Went around the world?"],"tags":["science"]}
+{"a":"ORCHARD","t":1,"k":"word","c":["Apple grove","Chekhov's \"The Cherry ___\""],"tags":[]}
+{"a":"ORDERED","t":1,"k":"word","c":["Asked a waiter for","Like the pair (x, y)"],"tags":["mathcs"]}
+{"a":"OREGANO","t":2,"k":"word","c":["Pizza herb","Wild marjoram, by another name"],"tags":["food"]}
+{"a":"ORGANIC","t":1,"k":"word","c":["Grown without synthetic pesticides","Kind of chemistry focused on carbon compounds"],"tags":["science","food"]}
+{"a":"ORIGAMI","t":2,"k":"word","c":["Japanese paper folding","Art form that produces cranes"],"tags":["world"]}
+{"a":"ORIOLES","t":2,"k":"word","c":["Baltimore ballplayers","Black-and-orange songbirds"],"tags":["sport"]}
+{"a":"ORLANDO","t":2,"k":"proper","c":["Florida city near Walt Disney World","Virginia Woolf novel whose hero lives for centuries"],"tags":["travel"]}
+{"a":"OSTRICH","t":1,"k":"word","c":["Largest living bird","Flightless sprinter of the savanna"],"tags":["science"]}
+{"a":"OTTOMAN","t":2,"k":"word","c":["Footstool","Empire that lasted until 1922"],"tags":["world"]}
+{"a":"OUTCOME","t":2,"k":"word","c":["Result","One of 36 when rolling two dice"],"tags":["mathcs"]}
+{"a":"OUTLETS","t":1,"k":"word","c":["Places to plug in","Discount mall stores"],"tags":[]}
+{"a":"OUTLINE","t":1,"k":"word","c":["Rough plan for an essay","Silhouette"],"tags":[]}
+{"a":"OUTLOOK","t":2,"k":"word","c":["Forecast","Microsoft email program"],"tags":[]}
+{"a":"OUTSIDE","t":1,"k":"word","c":["Not indoors","Like a slim chance"],"tags":[]}
+{"a":"OVATION","t":2,"k":"word","c":["Standing ___","Big hand"],"tags":[]}
+{"a":"OVEREAT","t":2,"k":"word","c":["Have too many helpings","Go back for fourths, say"],"tags":["food"]}
+{"a":"OVERLAP","t":2,"k":"word","c":["Partly cover","Shared region of a Venn diagram"],"tags":["mathcs"]}
+{"a":"OVERUSE","t":2,"k":"word","c":["Wear out by repetition","What turns a phrase into a cliché"],"tags":[]}
+{"a":"OXIDIZE","t":3,"k":"word","c":["Rust, chemically","Lose electrons"],"tags":["science"]}
+{"a":"OYSTERS","t":1,"k":"word","c":["Pearl makers","Shellfish served on the half shell"],"tags":["food"]}
+{"a":"ONESTAR","t":3,"k":"phrase","c":["Like a terrible review","Like a brigadier general"],"tags":[]}
+{"a":"ONTHEGO","t":2,"k":"phrase","c":["Busy and always moving","Like a breakfast eaten in the car"],"tags":[]}
+{"a":"ORATORS","t":3,"k":"word","c":["Public speakers","Cicero and Demosthenes"],"tags":[]}
+{"a":"ORATION","t":3,"k":"word","c":["Formal speech","Original ___ (speech and debate category)"],"tags":[]}
+{"a":"OSMOSIS","t":3,"k":"word","c":["Diffusion through a membrane","Way to learn by simply being around"],"tags":["science"]}
+{"a":"OKINAWA","t":3,"k":"proper","c":["Japanese island south of Kyushu","Prefecture whose capital is Naha"],"tags":["world"]}
+{"a":"OCEANIA","t":3,"k":"proper","c":["Region including Australia and Fiji","Superstate in \"1984\""],"tags":["world"]}
+{"a":"PACKAGE","t":1,"k":"word","c":["Parcel","Bundle of software or vacation deals"],"tags":[]}
+{"a":"PAINTER","t":1,"k":"word","c":["Artist with an easel","Monet or Manet"],"tags":[]}
+{"a":"PAJAMAS","t":1,"k":"word","c":["Sleepwear","Flannel set for bedtime"],"tags":[]}
+{"a":"PALETTE","t":2,"k":"word","c":["Artist's paint board","Range of colors"],"tags":[]}
+{"a":"PANCAKE","t":1,"k":"word","c":["Flapjack","Kind of stage makeup"],"tags":["food"]}
+{"a":"PANTHER","t":1,"k":"word","c":["Black jungle cat","University of Pittsburgh athlete"],"tags":["home","sport"]}
+{"a":"PAPRIKA","t":2,"k":"word","c":["Red spice in goulash","Deviled egg dusting"],"tags":["food"]}
+{"a":"PARADES","t":1,"k":"word","c":["Events with floats","Shows off"],"tags":[]}
+{"a":"PARASOL","t":2,"k":"word","c":["Sun umbrella","Shade provider on a stroll"],"tags":[]}
+{"a":"PARENTS","t":1,"k":"word","c":["Mom and dad","Raises"],"tags":[]}
+{"a":"PARKING","t":1,"k":"word","c":["Kind of lot or meter","Free ___ (Monopoly corner)"],"tags":["puzzles"]}
+{"a":"PARSLEY","t":2,"k":"word","c":["Green garnish","Main herb in tabbouleh"],"tags":["food"]}
+{"a":"PARTNER","t":1,"k":"word","c":["Teammate in bridge","Law firm bigwig"],"tags":["puzzles"]}
+{"a":"PASSAGE","t":1,"k":"word","c":["Corridor","Excerpt on a reading test"],"tags":[]}
+{"a":"PASSION","t":1,"k":"word","c":["Strong feeling","Kind of fruit"],"tags":[]}
+{"a":"PASTIME","t":2,"k":"word","c":["Hobby","Baseball, to America"],"tags":["sport"]}
+{"a":"PASTURE","t":2,"k":"word","c":["Grazing land","Where the herd is heard?"],"tags":[]}
+{"a":"PATIENT","t":1,"k":"word","c":["Willing to wait","Doctor's charge"],"tags":[]}
+{"a":"PATRIOT","t":1,"k":"word","c":["New England football player","Paul Revere, for one"],"tags":["sport"]}
+{"a":"PATTERN","t":1,"k":"word","c":["Plaid or paisley","Dressmaker's guide"],"tags":[]}
+{"a":"PAYMENT","t":1,"k":"word","c":["Monthly mortgage installment","Remittance"],"tags":[]}
+{"a":"PEACOCK","t":1,"k":"word","c":["Bird with showy tail feathers","NBC's streaming service"],"tags":[]}
+{"a":"PEANUTS","t":1,"k":"word","c":["Ballpark snack","Paltry pay"],"tags":["food"]}
+{"a":"PEBBLES","t":1,"k":"word","c":["Small smooth stones","Fred and Wilma's daughter"],"tags":[]}
+{"a":"PELICAN","t":2,"k":"word","c":["Bird with a pouched bill","New Orleans basketball player"],"tags":["sport"]}
+{"a":"PENALTY","t":1,"k":"word","c":["Punishment for a foul","Kind of kick or box"],"tags":["sport"]}
+{"a":"PENGUIN","t":1,"k":"word","c":["Tuxedoed bird","Pittsburgh hockey player"],"tags":["home","sport"]}
+{"a":"PENNANT","t":2,"k":"word","c":["Flag for a league champion","Triangular felt souvenir"],"tags":["sport"]}
+{"a":"PERFECT","t":1,"k":"word","c":["Flawless","Kind of number, like 6 or 28"],"tags":["mathcs"]}
+{"a":"PERFORM","t":1,"k":"word","c":["Act or sing onstage","Carry out"],"tags":[]}
+{"a":"PERFUME","t":1,"k":"word","c":["Chanel No. 5, e.g.","Counter spray?"],"tags":[]}
+{"a":"PERSIST","t":2,"k":"word","c":["Keep at it","Hang around, as a rumor"],"tags":[]}
+{"a":"PIANIST","t":1,"k":"word","c":["Keyboard player","Thelonious Monk or Lang Lang"],"tags":["music"]}
+{"a":"PICKLES","t":1,"k":"word","c":["Dills and gherkins","Jams"],"tags":["food"]}
+{"a":"PICTURE","t":1,"k":"word","c":["Photo","Imagine"],"tags":[]}
+{"a":"PIGEONS","t":1,"k":"word","c":["City birds","Message carriers of old"],"tags":[]}
+{"a":"PILGRIM","t":2,"k":"word","c":["Mayflower passenger","Traveler to a shrine"],"tags":["travel"]}
+{"a":"PILLOWS","t":1,"k":"word","c":["Head rests in bed","Sleepover fight weapons"],"tags":[]}
+{"a":"PIONEER","t":2,"k":"word","c":["Trailblazer","Covered wagon traveler"],"tags":[]}
+{"a":"PIRATES","t":1,"k":"word","c":["Pittsburgh ballplayers","Jolly Roger flyers"],"tags":["home","sport"]}
+{"a":"PITCHER","t":1,"k":"word","c":["Player on the mound","Lemonade vessel"],"tags":["sport"]}
+{"a":"PLANETS","t":1,"k":"word","c":["Mars and Venus","Holst suite, with \"The\""],"tags":["science","music"]}
+{"a":"PLASTIC","t":1,"k":"word","c":["Material for many bottles and toys","Credit cards, slangily"],"tags":[]}
+{"a":"PLATEAU","t":2,"k":"word","c":["Flat elevated land","Stop improving for a while"],"tags":["world"]}
+{"a":"PLAYOFF","t":2,"k":"word","c":["Postseason game","Tiebreaker in golf"],"tags":["sport"]}
+{"a":"PLUMBER","t":1,"k":"word","c":["Leak fixer","Mario or Luigi, by trade"],"tags":["puzzles"]}
+{"a":"POINTER","t":2,"k":"word","c":["Helpful tip","Variable holding a memory address"],"tags":["mathcs"]}
+{"a":"POLYGON","t":2,"k":"word","c":["Triangle or hexagon","Closed figure made of line segments"],"tags":["mathcs"]}
+{"a":"POPCORN","t":1,"k":"word","c":["Movie theater snack","Kind of bumpy ceiling"],"tags":["food","film"]}
+{"a":"POSTAGE","t":2,"k":"word","c":["Stamp cost","What a Forever stamp covers"],"tags":[]}
+{"a":"POTTERY","t":2,"k":"word","c":["Clay creations","Work that gets fired"],"tags":[]}
+{"a":"PRAIRIE","t":2,"k":"word","c":["Grassy plain","Kind of dog that isn't a dog"],"tags":["world"]}
+{"a":"PREDICT","t":1,"k":"word","c":["Forecast","Call in advance?"],"tags":[]}
+{"a":"PRELUDE","t":2,"k":"word","c":["Introductory piece of music","Fugue's partner in Bach's \"Well-Tempered Clavier\""],"tags":["music"]}
+{"a":"PRETZEL","t":1,"k":"word","c":["Twisted salty snack","Philadelphia street cart buy"],"tags":["food"]}
+{"a":"PRIMARY","t":1,"k":"word","c":["Like red, yellow and blue","Election before the general"],"tags":[]}
+{"a":"PROBLEM","t":1,"k":"word","c":["Trouble","Item on a math contest"],"tags":["mathcs"]}
+{"a":"PROGRAM","t":1,"k":"word","c":["Code written by a software developer","Playbill"],"tags":["mathcs"]}
+{"a":"PROJECT","t":1,"k":"word","c":["Science fair entry","Throw one's voice"],"tags":[]}
+{"a":"PROTEIN","t":1,"k":"word","c":["Nutrient in meat and beans","Chain of amino acids"],"tags":["science","food"]}
+{"a":"PROVERB","t":2,"k":"word","c":["\"A stitch in time saves nine\", e.g.","Wise old saw"],"tags":[]}
+{"a":"PUMPKIN","t":1,"k":"word","c":["Jack-o'-lantern gourd","Fall latte flavor"],"tags":["food"]}
+{"a":"PUZZLES","t":1,"k":"word","c":["Crosswords and jigsaws","Baffles"],"tags":["puzzles"]}
+{"a":"PYRAMID","t":1,"k":"word","c":["Giza tomb","Solid with a square base and four triangular faces"],"tags":["mathcs","world"]}
+{"a":"PIEROGI","t":2,"k":"word","c":["Polish dumpling","Racing mascot at Pittsburgh Pirates games"],"tags":["home","food"]}
+{"a":"PANGRAM","t":3,"k":"word","c":["Sentence using every letter of the alphabet","Spelling Bee solver's top find"],"tags":["puzzles"]}
+{"a":"PIZZAZZ","t":3,"k":"word","c":["Flair","Razzle-dazzle"],"tags":[]}
+{"a":"PHOENIX","t":2,"k":"proper","c":["Capital of Arizona","Bird reborn from its own ashes"],"tags":["world"]}
+{"a":"PICASSO","t":2,"k":"proper","c":["\"Guernica\" painter","Cubism pioneer Pablo"],"tags":["world"]}
+{"a":"PRETEEN","t":2,"k":"word","c":["Kid of 11 or 12","Middle schooler, often"],"tags":[]}
+{"a":"PETUNIA","t":2,"k":"word","c":["Trumpet-shaped garden flower","Harry Potter's aunt"],"tags":[]}
+{"a":"PARFAIT","t":2,"k":"word","c":["Layered dessert in a tall glass","Dessert whose name is French for \"perfect\""],"tags":["food"]}
+{"a":"POTLUCK","t":2,"k":"word","c":["Meal where every guest brings a dish","Dinner of many casseroles"],"tags":["food"]}
+{"a":"PERCENT","t":1,"k":"word","c":["Part per hundred","Word after \"one hundred\" for total certainty"],"tags":["mathcs"]}
+{"a":"PIRANHA","t":2,"k":"word","c":["Sharp-toothed Amazon fish","School member in South American rivers"],"tags":["science"]}
+{"a":"PAGODAS","t":3,"k":"word","c":["Tiered Asian towers","Temple structures with stacked eaves"],"tags":["world","travel"]}

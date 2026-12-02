@@ -1,0 +1,124 @@
+{"a":"LANDLOCKED","t":2,"k":"word","c":["Having no coastline","Like Bolivia and Mongolia"],"tags":["world"]}
+{"a":"LAUNDROMAT","t":1,"k":"word","c":["Place with coin-operated washers","Where quarters go for a spin?"],"tags":[]}
+{"a":"LIGHTHOUSE","t":1,"k":"word","c":["Coastal beacon tower","Keeper's workplace"],"tags":["travel"]}
+{"a":"LOCOMOTIVE","t":2,"k":"word","c":["Train engine","Puller of freight"],"tags":["travel"]}
+{"a":"LOGARITHMS","t":3,"k":"word","c":["Inverses of exponentials","Slide rule's mathematical basis"],"tags":["mathcs"]}
+{"a":"LUMBERJACK","t":2,"k":"word","c":["Tree feller","Plaid-clad singer in a Monty Python sketch"],"tags":[]}
+{"a":"LASTRESORT","t":2,"k":"phrase","c":["Final option","What you turn to when all else fails"],"tags":[]}
+{"a":"LINERNOTES","t":3,"k":"phrase","c":["Text inside an album sleeve","Credits and essays tucked in a record jacket"],"tags":["music"]}
+{"a":"MARIONETTE","t":2,"k":"word","c":["Puppet on strings","Pinocchio, before his transformation"],"tags":[]}
+{"a":"MASTERMIND","t":2,"k":"word","c":["Brains behind a scheme","Code-breaking game with colored pegs"],"tags":["puzzles"]}
+{"a":"MATCHMAKER","t":2,"k":"word","c":["One arranging romances","Yente in \"Fiddler on the Roof,\" e.g."],"tags":["film"]}
+{"a":"MICROPHONE","t":1,"k":"word","c":["Singer's handheld amplifying device","It's dropped after a triumphant line"],"tags":["music"]}
+{"a":"MINESTRONE","t":2,"k":"word","c":["Italian vegetable soup","Hearty first course with beans and pasta"],"tags":["food"]}
+{"a":"MOTORCYCLE","t":1,"k":"word","c":["Harley, e.g.","Hog"],"tags":["travel"]}
+{"a":"MOZZARELLA","t":1,"k":"word","c":["Pizza cheese","Caprese salad slice"],"tags":["food"]}
+{"a":"MAINCOURSE","t":1,"k":"phrase","c":["Entree","It follows the appetizer"],"tags":["food"]}
+{"a":"MILLENNIAL","t":2,"k":"word","c":["Member of Gen Y","Happening once every thousand years"],"tags":[]}
+{"a":"MONTENEGRO","t":3,"k":"proper","c":["Balkan country on the Adriatic","Nation whose capital is Podgorica"],"tags":["world"]}
+{"a":"MONKEYBARS","t":1,"k":"phrase","c":["Playground climbing structure","Rungs kids swing across at recess"],"tags":[]}
+{"a":"NEWSLETTER","t":1,"k":"word","c":["Emailed bulletin to subscribers","Substack offering"],"tags":[]}
+{"a":"NIGHTSTAND","t":1,"k":"word","c":["Bedside table","Alarm clock's perch"],"tags":[]}
+{"a":"NUTCRACKER","t":2,"k":"word","c":["Tool for opening walnuts","Holiday ballet with a Sugar Plum Fairy, with \"The\""],"tags":["music"]}
+{"a":"NUMBERLINE","t":2,"k":"phrase","c":["Classroom strip showing integers in order","Where negatives sit to the left of zero"],"tags":["mathcs"]}
+{"a":"NEWORLEANS","t":1,"k":"proper","c":["Mardi Gras city","The Big Easy"],"tags":["world","travel"]}
+{"a":"NESTEDLOOP","t":4,"k":"phrase","c":["One \"for\" inside another, in code","Common cause of quadratic running time"],"tags":["mathcs"]}
+{"a":"NINETOFIVE","t":2,"k":"phrase","c":["Standard office hours","1980 Dolly Parton hit and film"],"tags":["music","film"]}
+{"a":"OUTERSPACE","t":1,"k":"phrase","c":["Where astronauts go","Final frontier"],"tags":["science"]}
+{"a":"OCEANLINER","t":2,"k":"phrase","c":["Queen Mary 2, for one","Transatlantic passenger ship"],"tags":["travel"]}
+{"a":"ONEANDDONE","t":3,"k":"phrase","c":["Eliminated after a single game","Like a college star who leaves after freshman year"],"tags":["sport"]}
+{"a":"ONTHEFENCE","t":2,"k":"phrase","c":["Undecided","Not ready to pick a side"],"tags":[]}
+{"a":"ONTHEHOUSE","t":2,"k":"phrase","c":["Free, at a bar","Comped"],"tags":["food"]}
+{"a":"OPENSOURCE","t":2,"k":"word","c":["Like Linux's code","Freely available to modify, as software"],"tags":["mathcs"]}
+{"a":"ONIONRINGS","t":1,"k":"phrase","c":["Fried side alternative to fries","Battered circles at a burger joint"],"tags":["food"]}
+{"a":"OPENINGACT","t":2,"k":"phrase","c":["Band that plays before the headliner","Warm-up for the main attraction"],"tags":["music"]}
+{"a":"ONTHEROCKS","t":2,"k":"phrase","c":["Served over ice","In serious trouble, as a marriage"],"tags":["food"]}
+{"a":"OFFTHEGRID","t":2,"k":"phrase","c":["Living without public utilities","Unreachable, in a way"],"tags":[]}
+{"a":"PALINDROME","t":2,"k":"word","c":["\"Racecar\" or \"kayak\"","It's the same either way"],"tags":["puzzles"]}
+{"a":"PEPPERMINT","t":1,"k":"word","c":["Candy cane flavor","First name of Patty in \"Peanuts\""],"tags":["food"]}
+{"a":"PERCUSSION","t":2,"k":"word","c":["Drums and cymbals section","\"Vocal\" beat-making in an a cappella group"],"tags":["music"]}
+{"a":"PITTSBURGH","t":1,"k":"proper","c":["City of Steelers and Pirates","Where the Allegheny and Monongahela meet"],"tags":["home","world"]}
+{"a":"PUZZLEHUNT","t":3,"k":"phrase","c":["Team event culminating in a meta","Weekend-long solving marathon, like MIT's Mystery one"],"tags":["puzzles"]}
+{"a":"PRIVATEEYE","t":2,"k":"phrase","c":["Hired detective","Gumshoe"],"tags":[]}
+{"a":"PINACOLADA","t":2,"k":"phrase","c":["Rum-and-coconut tropical cocktail","Drink in the chorus of Rupert Holmes's \"Escape\""],"tags":["food","music"]}
+{"a":"POSTSEASON","t":2,"k":"word","c":["Playoff time","When wild cards come into play"],"tags":["sport"]}
+{"a":"PLOTTWISTS","t":2,"k":"phrase","c":["Surprise story developments","M. Night Shyamalan specialties"],"tags":["film"]}
+{"a":"PIGEONHOLE","t":3,"k":"word","c":["Put in a narrow category","Kind of principle in combinatorics"],"tags":["mathcs"]}
+{"a":"PICTIONARY","t":2,"k":"proper","c":["Drawing-and-guessing party game","Game where artists can't speak"],"tags":["puzzles"]}
+{"a":"POWERCHORD","t":3,"k":"phrase","c":["Root-and-fifth rock guitar staple","Punk riff building block"],"tags":["music"]}
+{"a":"QUESADILLA","t":1,"k":"word","c":["Folded tortilla with melted cheese","Griddled Tex-Mex appetizer"],"tags":["food"]}
+{"a":"QUIZMASTER","t":3,"k":"word","c":["Trivia night host","One with all the answers?"],"tags":["puzzles"]}
+{"a":"QUADRATICS","t":3,"k":"word","c":["Equations with an x-squared term","Their graphs are parabolas"],"tags":["mathcs"]}
+{"a":"REPERTOIRE","t":3,"k":"word","c":["Pieces a performer has ready","Stock of songs"],"tags":["music"]}
+{"a":"RESTAURANT","t":1,"k":"word","c":["Place with menus and waiters","Zagat listing"],"tags":["food"]}
+{"a":"RHINESTONE","t":2,"k":"word","c":["Fake diamond","Sparkler on a Glen Campbell \"Cowboy\""],"tags":["music"]}
+{"a":"ROADRUNNER","t":2,"k":"word","c":["Speedy desert bird","Wile E. Coyote's quarry"],"tags":["science","film"]}
+{"a":"ROTISSERIE","t":2,"k":"word","c":["Rotating spit for chicken","Fantasy baseball format"],"tags":["food","sport"]}
+{"a":"ROUNDABOUT","t":2,"k":"word","c":["Traffic circle","Indirect"],"tags":["travel"]}
+{"a":"RAINFOREST","t":1,"k":"word","c":["Amazon ecosystem","Humid home to toucans and tree frogs"],"tags":["science","world"]}
+{"a":"REDHERRING","t":3,"k":"phrase","c":["Misleading clue","Mystery writer's decoy"],"tags":["puzzles"]}
+{"a":"REALNUMBER","t":3,"k":"phrase","c":["Any rational or irrational value","It has no imaginary part"],"tags":["mathcs"]}
+{"a":"RUBIKSCUBE","t":1,"k":"proper","c":["Six-colored twisty puzzle","Toy with over 43 quintillion configurations"],"tags":["puzzles"]}
+{"a":"RIVERDANCE","t":3,"k":"proper","c":["Irish step-dancing stage show","Phenomenon that began as a 1994 Eurovision interval act"],"tags":["music"]}
+{"a":"SANDCASTLE","t":1,"k":"word","c":["Beach construction","Structure doomed by high tide"],"tags":["travel"]}
+{"a":"SCOREBOARD","t":1,"k":"word","c":["Stadium display of runs or points","Jumbotron neighbor"],"tags":["sport"]}
+{"a":"SKATEBOARD","t":1,"k":"word","c":["Tony Hawk's ride","Deck with trucks"],"tags":["sport"]}
+{"a":"SKYSCRAPER","t":1,"k":"word","c":["Very tall building","Burj Khalifa, e.g."],"tags":["world"]}
+{"a":"SOUNDTRACK","t":1,"k":"word","c":["Movie's music","Hans Zimmer creation"],"tags":["film","music"]}
+{"a":"STALACTITE","t":3,"k":"word","c":["Cave formation hanging from the ceiling","It holds tight to the roof, per a mnemonic"],"tags":["science"]}
+{"a":"STATIONERY","t":2,"k":"word","c":["Letter-writing paper","Word often confused with one meaning \"not moving\""],"tags":[]}
+{"a":"STRAWBERRY","t":1,"k":"word","c":["Shortcake fruit","Fruit with seeds on the outside"],"tags":["food"]}
+{"a":"SUNGLASSES","t":1,"k":"word","c":["Shades","Ray-Bans, e.g."],"tags":[]}
+{"a":"SOURCECODE","t":3,"k":"phrase","c":["What a programmer writes","Compiler input"],"tags":["mathcs"]}
+{"a":"SESAMESEED","t":2,"k":"phrase","c":["Bagel or bun topper","Tahini's origin"],"tags":["food"]}
+{"a":"SHEETMUSIC","t":2,"k":"phrase","c":["Printed notes on a stand","Score, in paper form"],"tags":["music"]}
+{"a":"STEELDRUMS","t":3,"k":"phrase","c":["Caribbean pans","Trinidadian percussion made from oil barrels"],"tags":["music"]}
+{"a":"SOLOARTIST","t":2,"k":"phrase","c":["Performer without a band","Beyonce, after Destiny's Child"],"tags":["music"]}
+{"a":"SQUAREROOT","t":2,"k":"phrase","c":["Four, to sixteen","Operation shown with a radical sign"],"tags":["mathcs"]}
+{"a":"SCATSINGER","t":3,"k":"phrase","c":["Jazz vocalist improvising nonsense syllables","Ella Fitzgerald, notably"],"tags":["music"]}
+{"a":"TAMBOURINE","t":2,"k":"word","c":["Handheld instrument with jingles","Instrument of a Bob Dylan title \"Man\""],"tags":["music"]}
+{"a":"THERMOSTAT","t":1,"k":"word","c":["Home temperature control","Nest product"],"tags":["science"]}
+{"a":"TOURNAMENT","t":1,"k":"word","c":["Bracketed competition","The \"T\" of ACPT"],"tags":["sport","puzzles"]}
+{"a":"TRAMPOLINE","t":1,"k":"word","c":["Backyard bouncer","Olympic gymnastics apparatus since 2000"],"tags":["sport"]}
+{"a":"TROMBONIST","t":3,"k":"word","c":["Slide player in a jazz band","Glenn Miller or Tommy Dorsey, instrumentally"],"tags":["music"]}
+{"a":"TYPEWRITER","t":1,"k":"word","c":["Old office machine with a ribbon","Ten-letter word spelled using only the top row of a keyboard"],"tags":["puzzles"]}
+{"a":"TIEBREAKER","t":2,"k":"word","c":["Decider when scores are level","Extra question at trivia night"],"tags":["sport","puzzles"]}
+{"a":"TORTELLINI","t":2,"k":"word","c":["Ring-shaped stuffed pasta","Bologna specialty served in broth"],"tags":["food"]}
+{"a":"TERRACOTTA","t":2,"k":"word","c":["Clay used for flowerpots","Material of an army buried with China's first emperor"],"tags":["world"]}
+{"a":"TEAMPLAYER","t":2,"k":"phrase","c":["One who cooperates well","Opposite of a ball hog"],"tags":["sport"]}
+{"a":"TURTLENECK","t":2,"k":"word","c":["High-collared sweater","Steve Jobs's signature top"],"tags":[]}
+{"a":"TURINGTEST","t":3,"k":"proper","c":["Benchmark for machine intelligence named for a British mathematician","\"Imitation game\" proposed in 1950"],"tags":["mathcs"]}
+{"a":"TIMETRAVEL","t":2,"k":"phrase","c":["Journeying to another era","What a DeLorean enables, in film"],"tags":["film","science"]}
+{"a":"UNDERSCORE","t":2,"k":"word","c":["The _ character","Emphasize"],"tags":["mathcs"]}
+{"a":"UNDERWATER","t":1,"k":"word","c":["Beneath the surface of the sea","Owing more than the house is worth"],"tags":[]}
+{"a":"UNIVERSITY","t":1,"k":"word","c":["Carnegie Mellon, for one","Institution with a provost"],"tags":["home"]}
+{"a":"UNDERSTUDY","t":2,"k":"word","c":["Actor ready to fill in","One waiting in the wings"],"tags":["film"]}
+{"a":"UPINTHEAIR","t":2,"k":"phrase","c":["Undecided","2009 George Clooney film about a frequent flier"],"tags":["film","travel"]}
+{"a":"UNSOLVABLE","t":3,"k":"word","c":["Having no answer","Like a sudoku with a contradiction"],"tags":["puzzles"]}
+{"a":"VEGETARIAN","t":1,"k":"word","c":["One who eats no meat","Like a menu item marked with a leaf, often"],"tags":["food"]}
+{"a":"VOCABULARY","t":1,"k":"word","c":["Stock of words","What reading widely builds"],"tags":["puzzles"]}
+{"a":"VOLLEYBALL","t":1,"k":"word","c":["Sport with spikes and digs","Beach game for two-person teams"],"tags":["sport"]}
+{"a":"VERTEBRATE","t":3,"k":"word","c":["Animal with a backbone","Fish or mammal, but not an octopus"],"tags":["science"]}
+{"a":"VANITYFAIR","t":3,"k":"proper","c":["Magazine known for its Oscar party","Thackeray novel featuring Becky Sharp"],"tags":["film"]}
+{"a":"VERSAILLES","t":2,"k":"proper","c":["Palace of Louis XIV","Site of the Hall of Mirrors"],"tags":["world","travel"]}
+{"a":"VOCALCORDS","t":2,"k":"phrase","c":["Folds in the larynx","Singer's instrument, anatomically"],"tags":["music","science"]}
+{"a":"WALLFLOWER","t":2,"k":"word","c":["Shy person at a dance","One hugging the edge of the party"],"tags":[]}
+{"a":"WATERCOLOR","t":2,"k":"word","c":["Paint type that's diluted with a wet brush","Winslow Homer medium"],"tags":[]}
+{"a":"WATERMELON","t":1,"k":"word","c":["Big green picnic fruit with red flesh","Source of seeds for a spitting contest"],"tags":["food"]}
+{"a":"WAVELENGTH","t":2,"k":"word","c":["Distance between crests","What people who think alike are on"],"tags":["science"]}
+{"a":"WOODPECKER","t":1,"k":"word","c":["Bird that drums on trees","Woody of cartoons, for one"],"tags":["science"]}
+{"a":"WHITENOISE","t":2,"k":"phrase","c":["Steady hiss that helps some sleep","Don DeLillo novel"],"tags":["science"]}
+{"a":"WORDLADDER","t":3,"k":"phrase","c":["Puzzle changing one letter at a time, like COLD to WARM","Lewis Carroll invention originally called doublets"],"tags":["puzzles"]}
+{"a":"WAKEUPCALL","t":2,"k":"phrase","c":["Hotel phone service in the morning","Alarming event that prompts change"],"tags":["travel"]}
+{"a":"WORDSEARCH","t":1,"k":"phrase","c":["Grid puzzle with hidden vocabulary","Puzzle where answers get circled"],"tags":["puzzles"]}
+{"a":"WINDCHIMES","t":2,"k":"phrase","c":["Tinkling porch decoration","Breeze-powered percussion"],"tags":["music"]}
+{"a":"WHOLENOTES","t":3,"k":"phrase","c":["Four-beat symbols in common time","Hollow ovals without stems"],"tags":["music"]}
+{"a":"WESTORANGE","t":4,"k":"proper","c":["New Jersey town where Edison had his laboratory","Essex County home of Thomas Edison National Historical Park"],"tags":["home"]}
+{"a":"WATERTOWER","t":2,"k":"phrase","c":["Tall municipal tank","Home of the Animaniacs, on the Warner lot"],"tags":["film"]}
+{"a":"XRAYVISION","t":2,"k":"phrase","c":["Superman's see-through power","Ability to look through walls"],"tags":["film"]}
+{"a":"YOURSTRULY","t":2,"k":"phrase","c":["Letter sign-off","Me, jokingly"],"tags":[]}
+{"a":"YOGASTUDIO","t":2,"k":"phrase","c":["Place for downward dog classes","Business with mats and blocks"],"tags":["sport"]}
+{"a":"YOUNGADULT","t":2,"k":"phrase","c":["Fiction category for teens","Like the target readers of \"The Hunger Games\""],"tags":[]}
+{"a":"YOUDONTSAY","t":2,"k":"phrase","c":["\"Really?!\"","Sarcastic reply to old news"],"tags":[]}
+{"a":"ZENGARDENS","t":3,"k":"phrase","c":["Raked rock-and-sand landscapes","Tranquil Kyoto temple features"],"tags":["world","travel"]}
+{"a":"ZOOMLENSES","t":3,"k":"phrase","c":["Camera attachments for close-ups from afar","Paparazzi gear"],"tags":["film"]}

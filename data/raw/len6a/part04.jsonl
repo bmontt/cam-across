@@ -1,0 +1,83 @@
+{"a":"DABBLE","t":2,"k":"word","c":["Try casually","Take a nonprofessional interest (in)"],"tags":[]}
+{"a":"DAGGER","t":2,"k":"word","c":["Short blade","Footnote symbol after an asterisk"],"tags":[]}
+{"a":"DAINTY","t":2,"k":"word","c":["Delicate","Like finger sandwiches"],"tags":[]}
+{"a":"DALLAS","t":1,"k":"proper","c":["Texas city, home of the Cowboys","Soap opera with J.R. Ewing"],"tags":["world"]}
+{"a":"DAMPEN","t":2,"k":"word","c":["Moisten","Put a wet blanket on, as spirits"],"tags":[]}
+{"a":"DANCER","t":1,"k":"word","c":["Ballerina, e.g.","One of Santa's reindeer"],"tags":[]}
+{"a":"DANISH","t":1,"k":"word","c":["From Copenhagen","Fruit-filled pastry"],"tags":["food","world"]}
+{"a":"DARING","t":1,"k":"word","c":["Bold","Like a trapeze act without a net"],"tags":[]}
+{"a":"DARTED","t":2,"k":"word","c":["Moved suddenly","Zipped, like a hummingbird"],"tags":[]}
+{"a":"DARWIN","t":2,"k":"proper","c":["\"On the Origin of Species\" author","Northern Australian city"],"tags":["science","world"]}
+{"a":"DASHED","t":1,"k":"word","c":["Ran fast","Ruined, as hopes"],"tags":[]}
+{"a":"DAZZLE","t":2,"k":"word","c":["Amaze","Blind with brilliance"],"tags":[]}
+{"a":"DEALER","t":1,"k":"word","c":["Blackjack card handler","Car seller"],"tags":["puzzles"]}
+{"a":"DEBATE","t":1,"k":"word","c":["Formal argument","Lincoln-Douglas event"],"tags":[]}
+{"a":"DEBRIS","t":2,"k":"word","c":["Rubble","Storm's leftovers"],"tags":[]}
+{"a":"DEBUGS","t":3,"k":"word","c":["Fixes code","Hunts for glitches"],"tags":["mathcs"]}
+{"a":"DECADE","t":1,"k":"word","c":["Ten years","The Sixties, e.g."],"tags":[]}
+{"a":"DECENT","t":1,"k":"word","c":["Pretty good","Dressed enough to answer the door"],"tags":[]}
+{"a":"DECIDE","t":1,"k":"word","c":["Make up one's mind","Settle"],"tags":[]}
+{"a":"DECODE","t":2,"k":"word","c":["Crack, as a cipher","Make sense of"],"tags":["puzzles"]}
+{"a":"DECREE","t":2,"k":"word","c":["Official order","Command from on high"],"tags":[]}
+{"a":"DEFEAT","t":1,"k":"word","c":["Loss","Beat"],"tags":[]}
+{"a":"DEFEND","t":1,"k":"word","c":["Protect","Argue for, as a thesis"],"tags":[]}
+{"a":"DEFINE","t":1,"k":"word","c":["Give the meaning of","Characterize"],"tags":[]}
+{"a":"DEGREE","t":1,"k":"word","c":["College graduate's credential","One of 360 in a circle"],"tags":["mathcs"]}
+{"a":"DELETE","t":1,"k":"word","c":["Key that removes text","Strike"],"tags":["mathcs"]}
+{"a":"DELTAS","t":2,"k":"word","c":["River mouth formations","Changes, in math"],"tags":["world","mathcs"]}
+{"a":"DELUXE","t":2,"k":"word","c":["Top of the line","Upgraded, as a hotel room"],"tags":[]}
+{"a":"DEMAND","t":1,"k":"word","c":["Insist on","Supply's counterpart"],"tags":[]}
+{"a":"DENIAL","t":1,"k":"word","c":["Refusal","\"Not me!\", for one"],"tags":[]}
+{"a":"DENOTE","t":3,"k":"word","c":["Signify","Stand for"],"tags":[]}
+{"a":"DENTAL","t":1,"k":"word","c":["Kind of floss","Related to teeth"],"tags":[]}
+{"a":"DENVER","t":1,"k":"proper","c":["Colorado's capital","The Mile High City"],"tags":["world"]}
+{"a":"DEPART","t":1,"k":"word","c":["Leave","Take off"],"tags":["travel"]}
+{"a":"DEPEND","t":1,"k":"word","c":["Rely (on)","Hinge (on)"],"tags":[]}
+{"a":"DEPICT","t":2,"k":"word","c":["Portray","Show in a painting"],"tags":[]}
+{"a":"DEPLOY","t":3,"k":"word","c":["Send into action","Push to production, as software"],"tags":["mathcs"]}
+{"a":"DEPTHS","t":2,"k":"word","c":["Deep places","Sonar readings"],"tags":[]}
+{"a":"DEPUTY","t":1,"k":"word","c":["Sheriff's assistant","Second in command"],"tags":[]}
+{"a":"DERIVE","t":3,"k":"word","c":["Get (from)","Work out, as a formula"],"tags":["mathcs"]}
+{"a":"DESERT","t":1,"k":"word","c":["Sahara or Gobi","Abandon"],"tags":["world"]}
+{"a":"DESIGN","t":1,"k":"word","c":["Blueprint","Plan, as a building"],"tags":[]}
+{"a":"DESIRE","t":1,"k":"word","c":["Want","Streetcar name in a Tennessee Williams title"],"tags":[]}
+{"a":"DETAIL","t":1,"k":"word","c":["Small particular","Clean thoroughly, as a car"],"tags":[]}
+{"a":"DETECT","t":1,"k":"word","c":["Notice","Sniff out"],"tags":[]}
+{"a":"DETOUR","t":1,"k":"word","c":["Roadwork route","Scenic alternative, perhaps"],"tags":["travel"]}
+{"a":"DEVICE","t":1,"k":"word","c":["Gadget","Literary technique"],"tags":[]}
+{"a":"DEVILS","t":2,"k":"word","c":["Little demons","Newark skaters"],"tags":["home","sport"]}
+{"a":"DEVOTE","t":2,"k":"word","c":["Dedicate","Give over entirely"],"tags":[]}
+{"a":"DIALED","t":1,"k":"word","c":["Phoned","Focused, with \"in\""],"tags":[]}
+{"a":"DIESEL","t":2,"k":"word","c":["Truck fuel","Action star Vin"],"tags":["film"]}
+{"a":"DIGITS","t":1,"k":"word","c":["Fingers and toes","0 through 9"],"tags":["mathcs"]}
+{"a":"DIGSIN","t":3,"k":"phrase","c":["Starts eating","Refuses to budge"],"tags":[]}
+{"a":"DILUTE","t":2,"k":"word","c":["Water down","Weaken"],"tags":[]}
+{"a":"DIMSUM","t":2,"k":"phrase","c":["Chinese brunch of small plates","Meal with dumplings served from carts"],"tags":["food"]}
+{"a":"DINERS","t":1,"k":"word","c":["Restaurant patrons","Roadside eateries New Jersey is famous for"],"tags":["home","food"]}
+{"a":"DINNER","t":1,"k":"word","c":["Evening meal","Bell's signal on a ranch"],"tags":["food"]}
+{"a":"DIRECT","t":1,"k":"word","c":["Straight","Helm, as a film"],"tags":["film"]}
+{"a":"DISNEY","t":1,"k":"proper","c":["Mickey Mouse's creator Walt","Studio behind \"Frozen\""],"tags":["film"]}
+{"a":"DIVERS","t":2,"k":"word","c":["Scuba enthusiasts","Platform athletes"],"tags":["sport"]}
+{"a":"DIVIDE","t":1,"k":"word","c":["Split","Continental ___"],"tags":["mathcs"]}
+{"a":"DIVINE","t":2,"k":"word","c":["Heavenly","Figure out by intuition"],"tags":[]}
+{"a":"DOCTOR","t":1,"k":"word","c":["Physician","Tamper with"],"tags":[]}
+{"a":"DOLLAR","t":1,"k":"word","c":["Buck","Bill with Washington's face"],"tags":[]}
+{"a":"DOMAIN","t":2,"k":"word","c":["Website address part","Set of inputs for a function"],"tags":["mathcs"]}
+{"a":"DOMINO","t":2,"k":"word","c":["Tile with pips","Kind of chain-reaction effect"],"tags":["puzzles"]}
+{"a":"DONATE","t":1,"k":"word","c":["Give to charity","Contribute"],"tags":[]}
+{"a":"DONKEY","t":1,"k":"word","c":["Braying animal","Shrek's sidekick"],"tags":["film"]}
+{"a":"DOODLE","t":2,"k":"word","c":["Idle sketch","Google homepage art"],"tags":[]}
+{"a":"DOTTED","t":2,"k":"word","c":["Like the i and j","Kind of line to sign on"],"tags":[]}
+{"a":"DOUBLE","t":1,"k":"word","c":["Twice as much","Two-base hit"],"tags":["sport"]}
+{"a":"DRAGON","t":1,"k":"word","c":["Fire-breathing beast","Smaug, for one"],"tags":[]}
+{"a":"DRAPES","t":2,"k":"word","c":["Window hangings","Hangs loosely"],"tags":[]}
+{"a":"DRAWER","t":1,"k":"word","c":["Sock holder","Compartment that slides"],"tags":[]}
+{"a":"DREAMS","t":1,"k":"word","c":["Sleep visions","Aspirations"],"tags":[]}
+{"a":"DRIVER","t":1,"k":"word","c":["Person behind the wheel","Club used off the tee"],"tags":["sport"]}
+{"a":"DRONES","t":2,"k":"word","c":["Unmanned aircraft","Male bees"],"tags":[]}
+{"a":"DROPBY","t":2,"k":"phrase","c":["Visit casually","Pop in on"],"tags":[]}
+{"a":"DROWSY","t":2,"k":"word","c":["Sleepy","Ready to nod off"],"tags":[]}
+{"a":"DRYRUN","t":3,"k":"phrase","c":["Rehearsal","Practice before the real thing"],"tags":[]}
+{"a":"DUBLIN","t":1,"k":"proper","c":["Capital of Ireland","Setting of Joyce's \"Ulysses\""],"tags":["world"]}
+{"a":"DUGOUT","t":2,"k":"word","c":["Baseball team's bench area","Canoe carved from a log"],"tags":["sport"]}
+{"a":"DUSTED","t":1,"k":"word","c":["Cleaned the shelves","Sprinkled, as with powdered sugar"],"tags":[]}

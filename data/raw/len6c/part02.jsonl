@@ -1,0 +1,73 @@
+{"a":"SMILED","t":1,"k":"word","c":["Grinned","Said cheese, perhaps"],"tags":[]}
+{"a":"SMOOTH","t":1,"k":"word","c":["Not bumpy","Suave"],"tags":[]}
+{"a":"SNACKS","t":1,"k":"word","c":["Chips and pretzels","Bites between meals"],"tags":["food"]}
+{"a":"SNEEZE","t":2,"k":"word","c":["Reaction to pepper, perhaps","It may earn a \"Bless you\""],"tags":[]}
+{"a":"SOCCER","t":1,"k":"word","c":["Sport with a World Cup","Football, to Americans"],"tags":["sport"]}
+{"a":"SOCIAL","t":2,"k":"word","c":["Outgoing","Mixer"],"tags":[]}
+{"a":"SOCKET","t":2,"k":"word","c":["Place to plug in","Network connection endpoint, in programming"],"tags":["mathcs"]}
+{"a":"SODIUM","t":2,"k":"word","c":["Element in table salt","Na, on the periodic table"],"tags":["science"]}
+{"a":"SOLOED","t":3,"k":"word","c":["Performed alone","Flew without an instructor"],"tags":["music"]}
+{"a":"SOLVED","t":1,"k":"word","c":["Figured out, as a puzzle","Cracked"],"tags":["puzzles"]}
+{"a":"SOLVER","t":2,"k":"word","c":["Person doing a crossword","One racing the clock at the American Crossword Puzzle Tournament"],"tags":["puzzles"]}
+{"a":"SONATA","t":2,"k":"word","c":["Classical piece, often in three movements","Beethoven's \"Moonlight,\" for one"],"tags":["music"]}
+{"a":"SOONER","t":2,"k":"word","c":["Earlier","Oklahoma athlete"],"tags":["sport"]}
+{"a":"SOURCE","t":1,"k":"word","c":["Where something comes from","Reporter's contact"],"tags":[]}
+{"a":"SPARED","t":2,"k":"word","c":["Let off the hook","Knocked down ten pins in two rolls"],"tags":["sport"]}
+{"a":"SPEECH","t":1,"k":"word","c":["Address to an audience","It may be extemporaneous"],"tags":[]}
+{"a":"SPHERE","t":2,"k":"word","c":["Ball shape","Set of points equidistant from a center in 3-D"],"tags":["mathcs"]}
+{"a":"SPICES","t":1,"k":"word","c":["Cumin and paprika","Rack contents"],"tags":["food"]}
+{"a":"SPIDER","t":1,"k":"word","c":["Web spinner","Charlotte, in a children's classic"],"tags":[]}
+{"a":"SPIRAL","t":2,"k":"word","c":["Coil shape","Kind of notebook or galaxy"],"tags":[]}
+{"a":"SPOKEN","t":2,"k":"word","c":["Said aloud","Not written"],"tags":[]}
+{"a":"SPRING","t":1,"k":"word","c":["Season after winter","Mattress coil"],"tags":[]}
+{"a":"SPRINT","t":2,"k":"word","c":["Short, fast race","Two-week work cycle for a software team"],"tags":["sport","mathcs"]}
+{"a":"SQUARE","t":1,"k":"word","c":["Shape with four equal sides","Nine, for three"],"tags":["mathcs"]}
+{"a":"STABLE","t":1,"k":"word","c":["Home for horses","Not wobbly"],"tags":[]}
+{"a":"STAGES","t":1,"k":"word","c":["Theater platforms","Tour de France segments"],"tags":["sport"]}
+{"a":"STAIRS","t":1,"k":"word","c":["Steps between floors","Flight components"],"tags":[]}
+{"a":"STANZA","t":2,"k":"word","c":["Section of a poem","Quatrain, for one"],"tags":[]}
+{"a":"STAPLE","t":2,"k":"word","c":["Paper fastener","Rice or bread, in many diets"],"tags":[]}
+{"a":"STARED","t":1,"k":"word","c":["Looked fixedly","Didn't blink, maybe"],"tags":[]}
+{"a":"STATES","t":1,"k":"word","c":["New Jersey and Pennsylvania","Declares"],"tags":["home"]}
+{"a":"STATIC","t":2,"k":"word","c":["Radio interference","Unchanging"],"tags":[]}
+{"a":"STATUE","t":1,"k":"word","c":["Sculpture of a person","Liberty, for one"],"tags":[]}
+{"a":"STEREO","t":2,"k":"word","c":["Home sound system","Not mono"],"tags":["music"]}
+{"a":"STICKY","t":1,"k":"word","c":["Like tape or glue","Tricky, as a situation"],"tags":[]}
+{"a":"STOLEN","t":2,"k":"word","c":["Taken without permission","Like second base, sometimes"],"tags":["sport"]}
+{"a":"STORES","t":1,"k":"word","c":["Shops","Saves, as data"],"tags":[]}
+{"a":"STREAM","t":1,"k":"word","c":["Small river","Watch on Netflix, say"],"tags":[]}
+{"a":"STREET","t":1,"k":"word","c":["Road in a city","Wall or Sesame follower"],"tags":[]}
+{"a":"STRING","t":1,"k":"word","c":["Guitar part","Sequence of characters, to a programmer"],"tags":["mathcs","music"]}
+{"a":"STRIPE","t":2,"k":"word","c":["Line on a zebra","Sergeant's sleeve mark"],"tags":[]}
+{"a":"STROLL","t":2,"k":"word","c":["Leisurely walk","Amble"],"tags":[]}
+{"a":"STUDIO","t":1,"k":"word","c":["Artist's workspace","Apartment with no separate bedroom"],"tags":[]}
+{"a":"SUBMIT","t":2,"k":"word","c":["Hand in","Button at the bottom of a form"],"tags":[]}
+{"a":"SUBTLE","t":2,"k":"word","c":["Not obvious","Delicately understated"],"tags":[]}
+{"a":"SUBWAY","t":1,"k":"word","c":["Underground train","Chain with footlong sandwiches"],"tags":["travel"]}
+{"a":"SUDOKU","t":2,"k":"word","c":["Number puzzle on a 9x9 grid","Puzzle with nine 3x3 boxes"],"tags":["puzzles"]}
+{"a":"SUMMER","t":1,"k":"word","c":["Season for the beach","Adding machine?"],"tags":[]}
+{"a":"SUMMIT","t":2,"k":"word","c":["Mountain top","Meeting of world leaders"],"tags":[]}
+{"a":"SUNDAE","t":2,"k":"word","c":["Ice cream dessert with toppings","Treat whose name respells a day of the week"],"tags":["food"]}
+{"a":"SUNSET","t":1,"k":"word","c":["Dusk event","Phase out, as an old software feature"],"tags":[]}
+{"a":"SUPERB","t":2,"k":"word","c":["Excellent","Worthy of five stars"],"tags":[]}
+{"a":"SUPPLY","t":1,"k":"word","c":["Demand's counterpart","Provide"],"tags":[]}
+{"a":"SURVEY","t":2,"k":"word","c":["Questionnaire","Map out, as land"],"tags":[]}
+{"a":"SWITCH","t":1,"k":"word","c":["Light controller on a wall","Nintendo console"],"tags":[]}
+{"a":"SYMBOL","t":1,"k":"word","c":["Sign that stands for something","Ag for silver, e.g."],"tags":[]}
+{"a":"SYSTEM","t":1,"k":"word","c":["Organized method","Word after solar or operating"],"tags":[]}
+{"a":"SYRUPS","t":2,"k":"word","c":["Pancake toppers","Coffee shop flavorings"],"tags":["food"]}
+{"a":"SWEDEN","t":1,"k":"proper","c":["Stockholm's country","Birthplace of Ikea and Spotify"],"tags":["world"]}
+{"a":"SYDNEY","t":1,"k":"proper","c":["Australian city with a famous opera house","Host of the 2000 Summer Olympics"],"tags":["world"]}
+{"a":"SATURN","t":1,"k":"proper","c":["Ringed planet","Titan orbits it"],"tags":["science"]}
+{"a":"SAHARA","t":1,"k":"proper","c":["Largest hot desert on Earth","Its name comes from the Arabic for \"desert\""],"tags":["world"]}
+{"a":"SICILY","t":2,"k":"proper","c":["Island at the toe of Italy's boot","Home of Mount Etna"],"tags":["world","travel"]}
+{"a":"SCOTTY","t":3,"k":"proper","c":["\"Star Trek\" engineer","Carnegie Mellon's Scottish terrier mascot"],"tags":["home","film"]}
+{"a":"SENORA","t":2,"k":"foreign","c":["Mrs., in Madrid","Married mujer"],"tags":["world"]}
+{"a":"SHOWUP","t":2,"k":"phrase","c":["Arrive","Outperform embarrassingly"],"tags":[]}
+{"a":"SOLONG","t":2,"k":"phrase","c":["\"Goodbye\"","\"Until next time\""],"tags":[]}
+{"a":"SORTOF","t":2,"k":"phrase","c":["Kinda","\"In a way\""],"tags":[]}
+{"a":"STAYUP","t":2,"k":"phrase","c":["Not go to bed","Burn the midnight oil"],"tags":[]}
+{"a":"SUMSUP","t":3,"k":"phrase","c":["Recaps","Puts in a nutshell"],"tags":[]}
+{"a":"SOWHAT","t":2,"k":"phrase","c":["\"Big deal!\"","Opening track of Miles Davis's \"Kind of Blue\""],"tags":["music"]}
+{"a":"SETSUP","t":2,"k":"phrase","c":["Arranges","Frames"],"tags":[]}
+{"a":"STEPUP","t":2,"k":"phrase","c":["Rise to the occasion","Increase, as efforts"],"tags":[]}

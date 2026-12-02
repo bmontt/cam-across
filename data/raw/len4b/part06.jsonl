@@ -1,0 +1,139 @@
+{"a":"NABS","t":2,"k":"word","c":["Catches","Collars"],"tags":[]}
+{"a":"NAGS","t":2,"k":"word","c":["Pesters","Old horses"],"tags":[]}
+{"a":"NAIL","t":1,"k":"word","c":["Hammer's target","Get exactly right"],"tags":[]}
+{"a":"NAME","t":1,"k":"word","c":["Word on a luggage tag","Identify, as a suspect"],"tags":[]}
+{"a":"NANA","t":1,"k":"word","c":["Grandma","Dog in \"Peter Pan\""],"tags":[]}
+{"a":"NAPE","t":2,"k":"word","c":["Back of the neck","Scruff"],"tags":[]}
+{"a":"NAPS","t":1,"k":"word","c":["Short sleeps","Fuzzy surfaces of fabrics"],"tags":[]}
+{"a":"NAVY","t":1,"k":"word","c":["Dark blue","Army's football rival"],"tags":["sport"]}
+{"a":"NAYS","t":2,"k":"word","c":["No votes","Opposition on the floor"],"tags":[]}
+{"a":"NEAR","t":1,"k":"word","c":["Close by","Approach"],"tags":[]}
+{"a":"NEAT","t":1,"k":"word","c":["Tidy","Served without ice"],"tags":["food"]}
+{"a":"NECK","t":1,"k":"word","c":["Giraffe's long feature","Guitar part"],"tags":["music"]}
+{"a":"NEED","t":1,"k":"word","c":["Require","Must-have"],"tags":[]}
+{"a":"NEON","t":1,"k":"word","c":["Glowing sign gas","Element 10"],"tags":["science"]}
+{"a":"NERD","t":1,"k":"word","c":["Brainy sort","Single piece of a tangy Wonka candy"],"tags":[]}
+{"a":"NEST","t":1,"k":"word","c":["Bird's home","Smart thermostat brand"],"tags":[]}
+{"a":"NETS","t":1,"k":"word","c":["Tennis court dividers","Brooklyn team that once played in New Jersey"],"tags":["home","sport"]}
+{"a":"NEWS","t":1,"k":"word","c":["Headlines","It may be breaking"],"tags":[]}
+{"a":"NEWT","t":2,"k":"word","c":["Small salamander","Eye donor for a witches' brew"],"tags":["science"]}
+{"a":"NEXT","t":1,"k":"word","c":["Following","Cry at the deli counter"],"tags":[]}
+{"a":"NIBS","t":3,"k":"word","c":["Pen points","Crunchy cacao bits"],"tags":["food"]}
+{"a":"NICE","t":1,"k":"word","c":["Pleasant","City on the French Riviera"],"tags":["world"]}
+{"a":"NICK","t":2,"k":"word","c":["Small cut","Channel with \"SpongeBob,\" for short"],"tags":[]}
+{"a":"NINE","t":1,"k":"word","c":["Number of innings","Square of three"],"tags":["mathcs","sport"]}
+{"a":"NODE","t":2,"k":"word","c":["Vertex in a graph","Point on a stem where a leaf attaches"],"tags":["mathcs"]}
+{"a":"NODS","t":1,"k":"word","c":["Signals yes","Dozes (off)"],"tags":[]}
+{"a":"NOEL","t":2,"k":"word","c":["Christmas carol","Playwright Coward"],"tags":["music"]}
+{"a":"NONE","t":1,"k":"word","c":["Not any","\"And Then There Were ___\""],"tags":[]}
+{"a":"NOOK","t":2,"k":"word","c":["Cozy corner","Barnes & Noble e-reader"],"tags":[]}
+{"a":"NOON","t":1,"k":"word","c":["Midday","High time?"],"tags":[]}
+{"a":"NOPE","t":1,"k":"word","c":["Casual refusal","2022 Jordan Peele film"],"tags":["film"]}
+{"a":"NORM","t":2,"k":"word","c":["Standard","Measure of a vector's length"],"tags":["mathcs"]}
+{"a":"NOSE","t":1,"k":"word","c":["Smelling organ","Plane's front"],"tags":[]}
+{"a":"NOSY","t":2,"k":"word","c":["Prying","Asking too many questions"],"tags":[]}
+{"a":"NOTE","t":1,"k":"word","c":["Short letter","C or D, in music"],"tags":["music"]}
+{"a":"NOUN","t":1,"k":"word","c":["Person, place or thing","\"Crossword,\" for one"],"tags":["puzzles"]}
+{"a":"NOVA","t":2,"k":"word","c":["Star that suddenly brightens","Long-running PBS science series"],"tags":["science"]}
+{"a":"NULL","t":2,"k":"word","c":["Empty, as a set","Pointer to nothing"],"tags":["mathcs"]}
+{"a":"NUMB","t":2,"k":"word","c":["Lacking feeling","Like fingers in the cold"],"tags":[]}
+{"a":"NUNS","t":1,"k":"word","c":["Convent residents","Sisters"],"tags":[]}
+{"a":"NUTS","t":1,"k":"word","c":["Almonds and pecans","Bolts' partners"],"tags":["food"]}
+{"a":"NILE","t":1,"k":"proper","c":["Egypt's river","River with Blue and White branches"],"tags":["world"]}
+{"a":"NEMO","t":2,"k":"proper","c":["Pixar clownfish","Captain of the Nautilus"],"tags":["film"]}
+{"a":"NERO","t":2,"k":"proper","c":["Roman emperor who supposedly fiddled","Detective Wolfe"],"tags":["world"]}
+{"a":"NASA","t":1,"k":"abbr","c":["Org. that launched Apollo","Artemis program org."],"tags":["science"]}
+{"a":"NATO","t":2,"k":"abbr","c":["Western military alliance: Abbr.","Org. with an alphabet from Alfa to Zulu"],"tags":["world"]}
+{"a":"NCAA","t":2,"k":"abbr","c":["Org. for college athletes","March Madness organizer, for short"],"tags":["sport"]}
+{"a":"NOAH","t":1,"k":"proper","c":["Ark builder","Webster of dictionaries"],"tags":[]}
+{"a":"NAAN","t":2,"k":"word","c":["Indian flatbread","Bread baked on the wall of a tandoor"],"tags":["food"]}
+{"a":"NAVE","t":3,"k":"word","c":["Main part of a church","Where the pews are"],"tags":[]}
+{"a":"NIGH","t":3,"k":"word","c":["Near, poetically","Well-___ (almost)"],"tags":[]}
+{"a":"NIPS","t":2,"k":"word","c":["Small bites","Barely beats"],"tags":[]}
+{"a":"NITS","t":3,"k":"word","c":["Petty criticisms","Measures of screen brightness, in candelas per square meter"],"tags":["science"]}
+{"a":"NOIR","t":2,"k":"word","c":["Dark film genre","Pinot ___"],"tags":["film","food"]}
+{"a":"NONO","t":2,"k":"word","c":["Forbidden thing","Double-dipping, e.g."],"tags":[]}
+{"a":"NOSH","t":2,"k":"word","c":["Snack","Light bite, from Yiddish"],"tags":["food"]}
+{"a":"NUBS","t":3,"k":"word","c":["Small lumps","Hearts of matters"],"tags":[]}
+{"a":"NYET","t":3,"k":"foreign","c":["Russian refusal","Moscow veto"],"tags":["world"]}
+{"a":"NADA","t":2,"k":"foreign","c":["Nothing, in Spanish","Zilch"],"tags":["world"]}
+{"a":"NEIN","t":3,"k":"foreign","c":["German refusal","Opposite of ja"],"tags":["world"]}
+{"a":"NIKE","t":1,"k":"proper","c":["Swoosh brand","Greek goddess of victory"],"tags":["sport"]}
+{"a":"NAPA","t":2,"k":"proper","c":["California wine valley","Kind of cabbage"],"tags":["food","travel"]}
+{"a":"NOME","t":3,"k":"proper","c":["Alaskan city on the Bering Sea","Iditarod's finish line"],"tags":["world","sport"]}
+{"a":"NANO","t":3,"k":"word","c":["Prefix meaning \"billionth\"","Tiny iPod of the 2000s"],"tags":["science"]}
+{"a":"NARY","t":3,"k":"word","c":["___ a soul (no one)","Not one, quaintly"],"tags":[]}
+{"a":"NENE","t":5,"k":"junk","c":["Hawaiian goose","Hawaii's state bird"],"tags":["science"]}
+{"a":"NOGS","t":3,"k":"word","c":["Holiday drinks made with eggs","Seasonal cartons in the dairy aisle"],"tags":["food"]}
+{"a":"OAFS","t":2,"k":"word","c":["Clumsy sorts","Lummoxes"],"tags":[]}
+{"a":"OAKS","t":1,"k":"word","c":["Acorn trees","Sources of wood for wine barrels"],"tags":["science"]}
+{"a":"OARS","t":1,"k":"word","c":["Rowboat pair","Crew team's blades"],"tags":["sport"]}
+{"a":"OATH","t":1,"k":"word","c":["Solemn promise","Words said with a raised right hand"],"tags":[]}
+{"a":"OATS","t":1,"k":"word","c":["Horse feed","Granola grain"],"tags":["food"]}
+{"a":"OBEY","t":1,"k":"word","c":["Do as told","Comply with"],"tags":[]}
+{"a":"OBOE","t":1,"k":"word","c":["Double-reed woodwind","Instrument that sounds the orchestra's tuning note"],"tags":["music"]}
+{"a":"ODDS","t":1,"k":"word","c":["Betting chances","Numbers like 3, 5 and 7"],"tags":["mathcs"]}
+{"a":"ODES","t":2,"k":"word","c":["Poems of praise","Keats works"],"tags":[]}
+{"a":"ODOR","t":1,"k":"word","c":["Smell","Skunk's defense"],"tags":[]}
+{"a":"OGLE","t":2,"k":"word","c":["Stare at","Eye rudely"],"tags":[]}
+{"a":"OGRE","t":1,"k":"word","c":["Fairy-tale monster","Shrek, e.g."],"tags":["film"]}
+{"a":"OHIO","t":1,"k":"proper","c":["Buckeye State","River that begins in Pittsburgh"],"tags":["home","world"]}
+{"a":"OHMS","t":2,"k":"word","c":["Units of resistance","Volts divided by amps"],"tags":["science"]}
+{"a":"OILS","t":1,"k":"word","c":["Lubricates","Some paintings in a museum"],"tags":[]}
+{"a":"OILY","t":1,"k":"word","c":["Greasy","Too smooth to be trusted"],"tags":[]}
+{"a":"OINK","t":1,"k":"word","c":["Pig's sound","Sty cry"],"tags":[]}
+{"a":"OKAY","t":1,"k":"word","c":["All right","Approve"],"tags":[]}
+{"a":"OKRA","t":2,"k":"word","c":["Gumbo vegetable","Pods often fried in the South"],"tags":["food"]}
+{"a":"OMEN","t":1,"k":"word","c":["Sign of things to come","Black cat, to some"],"tags":[]}
+{"a":"OMIT","t":1,"k":"word","c":["Leave out","Skip"],"tags":[]}
+{"a":"ONCE","t":1,"k":"word","c":["A single time","Fairy tale's first word"],"tags":[]}
+{"a":"ONES","t":1,"k":"word","c":["Singles","Binary digits that aren't zeros"],"tags":["mathcs"]}
+{"a":"ONLY","t":1,"k":"word","c":["Just","Sole"],"tags":[]}
+{"a":"ONTO","t":1,"k":"word","c":["Aware of","Surjective, in math"],"tags":["mathcs"]}
+{"a":"ONUS","t":2,"k":"word","c":["Burden","Responsibility that falls to someone"],"tags":[]}
+{"a":"ONYX","t":3,"k":"word","c":["Black gemstone","Banded variety of chalcedony"],"tags":["science"]}
+{"a":"OOHS","t":2,"k":"word","c":["Fireworks reactions","Aahs' partners"],"tags":[]}
+{"a":"OOPS","t":1,"k":"word","c":["\"My mistake!\"","Word after a spill"],"tags":[]}
+{"a":"OOZE","t":2,"k":"word","c":["Seep","Slime"],"tags":[]}
+{"a":"OPAL","t":2,"k":"word","c":["October birthstone","Iridescent gem mined in Australia"],"tags":[]}
+{"a":"OPEN","t":1,"k":"word","c":["Not closed","Kind of tennis tournament"],"tags":["sport"]}
+{"a":"OPTS","t":2,"k":"word","c":["Chooses, with \"for\"","Declines, with \"out\""],"tags":[]}
+{"a":"OPUS","t":2,"k":"word","c":["Musical work","Penguin in \"Bloom County\""],"tags":["music"]}
+{"a":"ORAL","t":1,"k":"word","c":["Spoken","Kind of exam for a PhD candidate"],"tags":[]}
+{"a":"ORBS","t":2,"k":"word","c":["Spheres","Eyes, poetically"],"tags":[]}
+{"a":"ORCA","t":1,"k":"word","c":["Killer whale","Shamu, for one"],"tags":["science"]}
+{"a":"ORES","t":2,"k":"word","c":["Mined rocks","Bauxite and galena"],"tags":["science"]}
+{"a":"ORZO","t":2,"k":"word","c":["Rice-shaped pasta","Pasta whose name means \"barley\""],"tags":["food"]}
+{"a":"OSLO","t":1,"k":"proper","c":["Capital of Norway","Nobel Peace Prize city"],"tags":["world"]}
+{"a":"OTTO","t":2,"k":"proper","c":["___ von Bismarck","Bus driver on \"The Simpsons\""],"tags":[]}
+{"a":"OUCH","t":1,"k":"word","c":["\"That hurts!\"","Reaction to a sick burn"],"tags":[]}
+{"a":"OURS","t":1,"k":"word","c":["Belonging to us","Not theirs"],"tags":[]}
+{"a":"OUST","t":2,"k":"word","c":["Kick out","Vote off the island, say"],"tags":[]}
+{"a":"OUTS","t":1,"k":"word","c":["Three per half-inning","Escape clauses"],"tags":["sport"]}
+{"a":"OVAL","t":1,"k":"word","c":["Egg-shaped","Shape of the president's office"],"tags":["mathcs"]}
+{"a":"OVEN","t":1,"k":"word","c":["Baking appliance","Pizza place?"],"tags":["food"]}
+{"a":"OVER","t":1,"k":"word","c":["Finished","Radio operator's sign-off word"],"tags":[]}
+{"a":"OWED","t":1,"k":"word","c":["Was in debt","Hadn't paid back"],"tags":[]}
+{"a":"OWES","t":1,"k":"word","c":["Is in debt","Has a tab to settle"],"tags":[]}
+{"a":"OWLS","t":1,"k":"word","c":["Night hooters","Hogwarts mail carriers"],"tags":["film"]}
+{"a":"OWNS","t":1,"k":"word","c":["Possesses","Thoroughly defeats, in gamer slang"],"tags":["puzzles"]}
+{"a":"OXEN","t":1,"k":"word","c":["Plow pullers","Wagon team on the Oregon Trail"],"tags":[]}
+{"a":"OAHU","t":2,"k":"proper","c":["Honolulu's island","Home of Diamond Head and Waikiki"],"tags":["world","travel"]}
+{"a":"ODIN","t":2,"k":"proper","c":["Chief Norse god","One-eyed ruler of Asgard"],"tags":["world"]}
+{"a":"OHNO","t":2,"k":"phrase","c":["\"This is bad!\"","Words upon seeing a typo after hitting send"],"tags":[]}
+{"a":"OHMY","t":2,"k":"phrase","c":["\"Goodness gracious!\"","End of the chant \"Lions and tigers and bears ...\""],"tags":["film"]}
+{"a":"ONIT","t":2,"k":"phrase","c":["\"I'll handle that\"","Already working, in a two-word assurance"],"tags":[]}
+{"a":"OREO","t":1,"k":"proper","c":["Sandwich cookie","Treat that's often twisted apart"],"tags":["food"]}
+{"a":"OMAN","t":2,"k":"proper","c":["Muscat's country","Sultanate on the Arabian Sea"],"tags":["world"]}
+{"a":"OPEC","t":3,"k":"abbr","c":["Oil cartel: Abbr.","Vienna-based petroleum grp."],"tags":["world"]}
+{"a":"OSHA","t":3,"k":"abbr","c":["Workplace safety org.","Hard hat requirer: Abbr."],"tags":[]}
+{"a":"OTIS","t":2,"k":"proper","c":["Elevator pioneer","Singer Redding"],"tags":["music"]}
+{"a":"OLAF","t":2,"k":"proper","c":["\"Frozen\" snowman","Name of several Norwegian kings"],"tags":["film"]}
+{"a":"ODIE","t":3,"k":"proper","c":["Garfield's canine pal","Drooling dog of the comics"],"tags":[]}
+{"a":"OLEO","t":4,"k":"junk","c":["Margarine, old-style","Butter substitute of yore"],"tags":["food"]}
+{"a":"OLIO","t":5,"k":"junk","c":["Hodgepodge","Mixed bag"],"tags":[]}
+{"a":"OMNI","t":4,"k":"junk","c":["Prefix meaning \"all\"","Hotel chain name"],"tags":[]}
+{"a":"ORSO","t":3,"k":"phrase","c":["\"Give or take\"","Estimate's tail"],"tags":[]}
+{"a":"OPED","t":2,"k":"word","c":["Newspaper opinion piece","Guest essay in the paper"],"tags":[]}
+{"a":"ORCS","t":2,"k":"word","c":["Tolkien baddies","Mordor soldiers"],"tags":["film"]}
+{"a":"OLES","t":3,"k":"word","c":["Bullring cheers","Soccer chant syllables"],"tags":["sport"]}

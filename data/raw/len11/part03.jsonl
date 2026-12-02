@@ -1,0 +1,120 @@
+{"a": "ZUCCHINIBREAD", "t": 2, "k": "phrase", "c": ["Loaf baked with shredded summer squash", "Use for a garden surplus"], "tags": ["food"]}
+{"a": "COMBINATORICS", "t": 4, "k": "word", "c": ["Branch of math concerned with counting", "Field of permutations and graph colorings"], "tags": ["mathcs"]}
+{"a": "TONGUETWISTER", "t": 1, "k": "phrase", "c": ["\"She sells seashells by the seashore,\" e.g.", "Hard line to deliver?"], "tags": ["puzzles"]}
+{"a": "ACCOMPANIMENT", "t": 2, "k": "word", "c": ["Piano part behind a singer", "Side dish"], "tags": ["music"]}
+{"a": "ARCHAEOLOGIST", "t": 2, "k": "word", "c": ["Scientist on a dig", "Indiana Jones, by profession"], "tags": ["science"]}
+{"a": "BUTTERFINGERS", "t": 2, "k": "word", "c": ["Clumsy person who drops things", "Cry after a fumble"], "tags": []}
+{"a": "CHOCOLATECHIP", "t": 1, "k": "phrase", "c": ["Popular cookie variety", "Toll House morsel"], "tags": ["food"]}
+{"a": "COFFEEGROUNDS", "t": 2, "k": "phrase", "c": ["What's left in the filter after brewing", "Compost pile addition from the kitchen"], "tags": ["food"]}
+{"a": "CONCENTRATION", "t": 1, "k": "word", "c": ["Focus", "Card-matching memory game"], "tags": ["puzzles"]}
+{"a": "ELECTROMAGNET", "t": 3, "k": "word", "c": ["Coil of wire around an iron core, carrying current", "Junkyard crane attachment"], "tags": ["science"]}
+{"a": "ENTERTAINMENT", "t": 1, "k": "word", "c": ["Amusement", "Movies, music and such"], "tags": ["film"]}
+{"a": "EXTRAORDINARY", "t": 1, "k": "word", "c": ["Remarkable", "Far from run-of-the-mill"], "tags": []}
+{"a": "FORTUNETELLER", "t": 2, "k": "phrase", "c": ["Crystal ball reader", "One with a deck of tarot cards"], "tags": []}
+{"a": "FRINGEBENEFIT", "t": 3, "k": "phrase", "c": ["Perk beyond salary", "Company car, for one"], "tags": []}
+{"a": "HAIRSPLITTING", "t": 3, "k": "word", "c": ["Making overly fine distinctions", "Pedant's pastime"], "tags": []}
+{"a": "IMPROVISATION", "t": 2, "k": "word", "c": ["Performance made up on the spot", "Jazz soloist's skill"], "tags": ["music"]}
+{"a": "INTERNATIONAL", "t": 1, "k": "word", "c": ["Involving multiple countries", "Like flights requiring a passport"], "tags": ["travel"]}
+{"a": "JIGSAWPUZZLES", "t": 1, "k": "phrase", "c": ["Pastimes with interlocking pieces", "Many people start them with the edges"], "tags": ["puzzles"]}
+{"a": "KNOWLEDGEABLE", "t": 2, "k": "word", "c": ["Well-informed", "Up on things"], "tags": []}
+{"a": "KISSANDMAKEUP", "t": 2, "k": "phrase", "c": ["Reconcile after a quarrel", "Bury the hatchet, romantically"], "tags": []}
+{"a": "LAUGHINGSTOCK", "t": 3, "k": "phrase", "c": ["Object of ridicule", "One whose blunder goes viral, say"], "tags": []}
+{"a": "LETTERCARRIER", "t": 2, "k": "phrase", "c": ["Postal worker on a route", "One with a daily walk and a satchel"], "tags": []}
+{"a": "MAGNIFICATION", "t": 3, "k": "word", "c": ["Enlargement by a lens", "10x, for many binoculars"], "tags": ["science"]}
+{"a": "MISCELLANEOUS", "t": 2, "k": "word", "c": ["Of various kinds", "Label for a catchall folder"], "tags": []}
+{"a": "MOUTHWATERING", "t": 2, "k": "word", "c": ["Delicious-looking", "Like the aroma of baking bread"], "tags": ["food"]}
+{"a": "NIGHTCRAWLERS", "t": 3, "k": "word", "c": ["Large earthworms used as bait", "Wrigglers on the lawn after dark"], "tags": []}
+{"a": "NORTHEASTERLY", "t": 3, "k": "word", "c": ["Blowing from the direction of Maine, to a New Yorker", "Toward Boston, from Philadelphia"], "tags": ["world"]}
+{"a": "OPERATINGROOM", "t": 2, "k": "phrase", "c": ["Surgeon's workplace", "Theater in a hospital"], "tags": ["science"]}
+{"a": "ORANGEBLOSSOM", "t": 3, "k": "phrase", "c": ["Florida's state flower", "Source of a floral water used in Middle Eastern desserts"], "tags": ["food"]}
+{"a": "PAINSTAKINGLY", "t": 3, "k": "word", "c": ["With great care", "How a ship in a bottle gets built"], "tags": []}
+{"a": "PARALLELOGRAM", "t": 2, "k": "word", "c": ["Rhombus or rectangle, e.g.", "Slanted four-sided figure, often"], "tags": ["mathcs"]}
+{"a": "PEANUTBRITTLE", "t": 2, "k": "phrase", "c": ["Crunchy candy made with goobers", "Hard confection that's broken into shards"], "tags": ["food"]}
+{"a": "PRIMEMERIDIAN", "t": 2, "k": "phrase", "c": ["Line of zero degrees longitude", "It runs through Greenwich"], "tags": ["world"]}
+{"a": "QUADRILATERAL", "t": 2, "k": "word", "c": ["Any four-sided polygon", "Trapezoid or kite"], "tags": ["mathcs"]}
+{"a": "QUARTERMASTER", "t": 3, "k": "word", "c": ["Army officer in charge of supplies", "What the Q stands for in the Bond films"], "tags": ["film"]}
+{"a": "QUESTIONNAIRE", "t": 2, "k": "word", "c": ["Survey form", "Something to fill out for a pollster"], "tags": []}
+{"a": "REVOLUTIONARY", "t": 2, "k": "word", "c": ["Radically new", "Like the American war of 1775-83"], "tags": ["world"]}
+{"a": "SCRAMBLEDEGGS", "t": 1, "k": "phrase", "c": ["Fluffy breakfast dish", "Diner order that might come \"soft\""], "tags": ["food"]}
+{"a": "SHARPSHOOTERS", "t": 2, "k": "word", "c": ["Expert marksmen", "Three-point specialists, in basketball slang"], "tags": ["sport"]}
+{"a": "SPELLCHECKERS", "t": 3, "k": "word", "c": ["Typo-catching software features", "They put red squiggles under words"], "tags": ["mathcs"]}
+{"a": "STRAWBERRYJAM", "t": 1, "k": "phrase", "c": ["Red spread for toast", "Preserves that pair with peanut butter"], "tags": ["food"]}
+{"a": "SWEETPOTATOES", "t": 1, "k": "phrase", "c": ["Orange tubers in a Thanksgiving casserole", "They're often topped with marshmallows"], "tags": ["food"]}
+{"a": "THUNDERSTRUCK", "t": 3, "k": "word", "c": ["Utterly amazed", "1990 AC/DC hit"], "tags": ["music"]}
+{"a": "TRANSATLANTIC", "t": 2, "k": "word", "c": ["Crossing from New York to London, say", "Like Lindbergh's famous 1927 flight"], "tags": ["travel"]}
+{"a": "UNDERSTANDING", "t": 1, "k": "word", "c": ["Comprehension", "Sympathetically tolerant"], "tags": []}
+{"a": "UNPREDICTABLE", "t": 2, "k": "word", "c": ["Hard to forecast", "Like a knuckleball's path"], "tags": []}
+{"a": "VALEDICTORIAN", "t": 2, "k": "word", "c": ["Top-ranked graduate", "Head of the class?"], "tags": []}
+{"a": "VIDEOCASSETTE", "t": 3, "k": "word", "c": ["VHS tape", "Something to rewind before returning, once"], "tags": ["film"]}
+{"a": "WATERFOUNTAIN", "t": 1, "k": "phrase", "c": ["Place for a drink in a school hallway", "Bubbler"], "tags": []}
+{"a": "WOOLGATHERING", "t": 4, "k": "word", "c": ["Daydreaming", "Being miles away, in a way"], "tags": []}
+{"a": "PUZZLEMASTERS", "t": 3, "k": "word", "c": ["Hosts of brainteaser segments", "Experts in enigmas"], "tags": ["puzzles"]}
+{"a": "TURINGMACHINE", "t": 4, "k": "phrase", "c": ["Abstract computer with an infinite tape", "Theoretical device central to the halting problem"], "tags": ["mathcs"]}
+{"a": "GRILLEDCHEESE", "t": 1, "k": "phrase", "c": ["Melty sandwich served with tomato soup", "Diner order browned in butter"], "tags": ["food"]}
+{"a": "MACARONISALAD", "t": 2, "k": "phrase", "c": ["Picnic side dish of elbow pasta and mayo", "Deli-counter scoop"], "tags": ["food"]}
+{"a": "VALENTINESDAY", "t": 1, "k": "proper", "c": ["February 14", "Occasion for roses and heart-shaped boxes"], "tags": []}
+{"a": "LINEARALGEBRA", "t": 3, "k": "phrase", "c": ["Math course about vectors and matrices", "Subject featuring eigenvalues"], "tags": ["mathcs"]}
+{"a": "WORDTOTHEWISE", "t": 3, "k": "phrase", "c": ["Bit of friendly advice", "\"Here's a tip ...\""], "tags": []}
+{"a": "BACKSEATDRIVER", "t": 2, "k": "phrase", "c": ["Passenger who gives unwanted directions", "One saying \"You missed the turn!\""], "tags": []}
+{"a": "MULTIPLICATION", "t": 1, "k": "word", "c": ["Times tables operation", "Repeated addition"], "tags": ["mathcs"]}
+{"a": "OBSTACLECOURSE", "t": 2, "k": "phrase", "c": ["Boot camp challenge with walls and ropes", "\"American Ninja Warrior\" setup"], "tags": ["sport"]}
+{"a": "WHIPPERSNAPPER", "t": 3, "k": "word", "c": ["Impertinent youngster", "Codger's term for an upstart"], "tags": []}
+{"a": "EXTEMPORANEOUS", "t": 4, "k": "word", "c": ["Delivered with little preparation, as a speech", "Kind of speaking event in forensics competitions"], "tags": []}
+{"a": "ACAPPELLAGROUP", "t": 3, "k": "phrase", "c": ["Singers performing without instruments", "Pentatonix, for one"], "tags": ["music"]}
+{"a": "CARNEGIEMELLON", "t": 3, "k": "proper", "c": ["Pittsburgh university whose teams are the Tartans", "School with a Scottish terrier mascot named Scotty"], "tags": ["home"]}
+{"a": "ANDREWCARNEGIE", "t": 3, "k": "proper", "c": ["Steel magnate who funded thousands of libraries", "Scottish-born industrialist behind a New York concert hall"], "tags": ["home"]}
+{"a": "SALTWATERTAFFY", "t": 2, "k": "phrase", "c": ["Chewy boardwalk candy", "Atlantic City confection sold by the box"], "tags": ["home", "food"]}
+{"a": "CRUCIVERBALIST", "t": 4, "k": "word", "c": ["Crossword enthusiast", "One who thinks inside the boxes?"], "tags": ["puzzles"]}
+{"a": "CLOAKANDDAGGER", "t": 3, "k": "phrase", "c": ["Involving spies and secrecy", "Full of intrigue and hush-hush meetings"], "tags": []}
+{"a": "DRESSREHEARSAL", "t": 2, "k": "phrase", "c": ["Final run-through in costume", "It comes just before opening night"], "tags": ["film"]}
+{"a": "MASHEDPOTATOES", "t": 1, "k": "phrase", "c": ["Thanksgiving side dish with gravy", "Whipped spuds"], "tags": ["food"]}
+{"a": "WHEELOFFORTUNE", "t": 1, "k": "proper", "c": ["Game show with a spinning prize circle", "Where contestants buy vowels"], "tags": ["puzzles"]}
+{"a": "XRAYTECHNICIAN", "t": 3, "k": "phrase", "c": ["Hospital worker who takes radiographs", "One who sees right through you?"], "tags": ["science"]}
+{"a": "ABOVEANDBEYOND", "t": 2, "k": "phrase", "c": ["Exceeding what's required", "Where the dedicated go"], "tags": []}
+{"a": "BREAKFASTINBED", "t": 2, "k": "phrase", "c": ["Mother's Day treat on a tray", "Meal eaten under the covers"], "tags": ["food"]}
+{"a": "CHAINREACTIONS", "t": 3, "k": "phrase", "c": ["Series of events, each causing the next", "Domino effects"], "tags": ["science"]}
+{"a": "CONSTANTINOPLE", "t": 2, "k": "proper", "c": ["Former name of Istanbul", "Capital of the Byzantine Empire"], "tags": ["world"]}
+{"a": "DISCOMBOBULATE", "t": 3, "k": "word", "c": ["Confuse, humorously", "Throw for a loop"], "tags": []}
+{"a": "ELECTRICGUITAR", "t": 1, "k": "phrase", "c": ["Instrument plugged into an amp", "Fender Stratocaster, for one"], "tags": ["music"]}
+{"a": "FIGUREOFSPEECH", "t": 2, "k": "phrase", "c": ["Metaphor or simile", "Expression not meant literally"], "tags": ["puzzles"]}
+{"a": "ONTHEOTHERHAND", "t": 2, "k": "phrase", "c": ["\"Then again ...\"", "Phrase introducing a counterpoint"], "tags": []}
+{"a": "PENNSYLVANIANS", "t": 2, "k": "proper", "c": ["People from Pittsburgh or Philadelphia", "Keystone State residents"], "tags": ["home"]}
+{"a": "PINEAPPLEJUICE", "t": 2, "k": "phrase", "c": ["Piña colada ingredient", "Dole drink"], "tags": ["food"]}
+{"a": "RECOMMENDATION", "t": 2, "k": "word", "c": ["Letter requested by a job applicant", "\"You should try the tiramisu,\" e.g."], "tags": []}
+{"a": "SCIENCEFICTION", "t": 1, "k": "phrase", "c": ["Genre of \"Dune\" and \"Star Trek\"", "Asimov's field"], "tags": ["film"]}
+{"a": "SPECIALEFFECTS", "t": 2, "k": "phrase", "c": ["Movie explosions and CGI creatures", "Green-screen wizardry"], "tags": ["film"]}
+{"a": "TELEPHONEBOOTH", "t": 2, "k": "phrase", "c": ["Where Clark Kent might change", "Glass enclosure for a pay call"], "tags": []}
+{"a": "TREASUREISLAND", "t": 2, "k": "proper", "c": ["Novel featuring Long John Silver", "Robert Louis Stevenson adventure"], "tags": []}
+{"a": "WINTEROLYMPICS", "t": 2, "k": "proper", "c": ["Quadrennial event with skiing and curling", "Milan-Cortina happening of 2026"], "tags": ["sport"]}
+{"a": "AROUNDTHEWORLD", "t": 2, "k": "phrase", "c": ["Circling the globe", "Where Phileas Fogg went in 80 days"], "tags": ["travel"]}
+{"a": "STAGEDIRECTION", "t": 3, "k": "phrase", "c": ["\"Exit, pursued by a bear,\" for one", "Italicized instruction in a script"], "tags": ["film"]}
+{"a": "TRAFFICSIGNALS", "t": 2, "k": "phrase", "c": ["Red, yellow and green lights", "Intersection regulators"], "tags": ["travel"]}
+{"a": "INTERPRETATION", "t": 2, "k": "word", "c": ["Explanation of meaning", "An actor's take on a role"], "tags": []}
+{"a": "TRANSFORMATION", "t": 2, "k": "word", "c": ["Complete change", "Caterpillar-to-butterfly process"], "tags": []}
+{"a": "MERRYCHRISTMAS", "t": 1, "k": "phrase", "c": ["December 25 greeting", "Words on a holiday card"], "tags": []}
+{"a": "SLEEPINGBEAUTY", "t": 1, "k": "proper", "c": ["Fairy tale princess awakened by a kiss", "Tchaikovsky ballet with Princess Aurora"], "tags": ["film", "music"]}
+{"a": "TRAINOFTHOUGHT", "t": 2, "k": "phrase", "c": ["What a distraction makes you lose", "Sequence of connected ideas"], "tags": []}
+{"a": "TIMESIGNATURES", "t": 3, "k": "phrase", "c": ["4/4 and 3/4, in music", "Stacked numbers at the start of a staff"], "tags": ["music"]}
+{"a": "SECONDHELPINGS", "t": 2, "k": "phrase", "c": ["More servings at dinner", "What a satisfied guest asks for"], "tags": ["food"]}
+{"a": "TAKEARAINCHECK", "t": 2, "k": "phrase", "c": ["Postpone accepting an invitation", "Politely defer"], "tags": []}
+{"a": "EXCUSEMYFRENCH", "t": 3, "k": "phrase", "c": ["\"Pardon the swearing\"", "Apology after a salty word"], "tags": []}
+{"a": "PLEASEDASPUNCH", "t": 3, "k": "phrase", "c": ["Delighted", "Grinning from ear to ear"], "tags": []}
+{"a": "FAMILYREUNIONS", "t": 2, "k": "phrase", "c": ["Gatherings of far-flung relatives", "Events with matching T-shirts, often"], "tags": []}
+{"a": "BACKTOSQUAREONE", "t": 2, "k": "phrase", "c": ["Starting over from the beginning", "Where a failed plan sends you"], "tags": []}
+{"a": "MIDDLEOFNOWHERE", "t": 2, "k": "phrase", "c": ["Extremely remote place, with \"the\"", "Where the nearest gas station is 50 miles away, with \"the\""], "tags": ["travel"]}
+{"a": "VOICEPERCUSSION", "t": 4, "k": "phrase", "c": ["Beatboxing in an a cappella group", "Drum sounds made with the mouth"], "tags": ["music"]}
+{"a": "CROSSWORDPUZZLE", "t": 1, "k": "phrase", "c": ["Black-and-white grid filled in from clues", "What a constructor makes"], "tags": ["puzzles"]}
+{"a": "JACKOFALLTRADES", "t": 2, "k": "phrase", "c": ["Handyman who can do a bit of everything", "Versatile sort who's proverbially master of none"], "tags": []}
+{"a": "IMAGINARYNUMBER", "t": 3, "k": "phrase", "c": ["Multiple of the square root of -1", "3i or -7i"], "tags": ["mathcs"]}
+{"a": "HUCKLEBERRYFINN", "t": 2, "k": "proper", "c": ["Twain character who rafts down the Mississippi", "Tom Sawyer's pal"], "tags": []}
+{"a": "INTHENICKOFTIME", "t": 2, "k": "phrase", "c": ["At the last possible moment", "How movie bombs get defused"], "tags": []}
+{"a": "UNDERTHEWEATHER", "t": 2, "k": "phrase", "c": ["Feeling a bit ill", "Not quite 100%"], "tags": []}
+{"a": "AROUNDTHECORNER", "t": 2, "k": "phrase", "c": ["Coming very soon", "Just a block away, perhaps"], "tags": []}
+{"a": "BREAKFASTCEREAL", "t": 1, "k": "phrase", "c": ["Cheerios or Corn Flakes", "Morning bowlful"], "tags": ["food"]}
+{"a": "BUTTERFLYEFFECT", "t": 3, "k": "phrase", "c": ["Idea that tiny changes can have huge consequences", "Chaos theory concept named for a wing flap"], "tags": ["science", "mathcs"]}
+{"a": "CHANGEOFSCENERY", "t": 2, "k": "phrase", "c": ["What a vacation provides", "Move to a new environment"], "tags": ["travel"]}
+{"a": "CONGRATULATIONS", "t": 1, "k": "word", "c": ["\"Well done!\"", "Graduation card word"], "tags": []}
+{"a": "DOUBLEORNOTHING", "t": 2, "k": "phrase", "c": ["Bet that could cancel a debt or make it twice as big", "Loser's risky proposal"], "tags": []}
+{"a": "FIRSTIMPRESSION", "t": 2, "k": "phrase", "c": ["What you make when meeting someone new", "It's formed in seconds, they say"], "tags": []}
+{"a": "GOLDENRETRIEVER", "t": 1, "k": "phrase", "c": ["Friendly dog breed with a long yellow coat", "Popular family pet that loves to fetch"], "tags": []}
+{"a": "INSTANTMESSAGES", "t": 2, "k": "phrase", "c": ["Real-time online chats", "AIM communications"], "tags": ["mathcs"]}

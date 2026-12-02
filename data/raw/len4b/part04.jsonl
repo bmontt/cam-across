@@ -1,0 +1,150 @@
+{"a":"KALE","t":1,"k":"word","c":["Leafy green in smoothies","Money, in dated slang"],"tags":["food"]}
+{"a":"KEEL","t":2,"k":"word","c":["Ship's backbone","Fall (over)"],"tags":[]}
+{"a":"KEEN","t":2,"k":"word","c":["Eager","Sharp, as eyesight"],"tags":[]}
+{"a":"KEEP","t":1,"k":"word","c":["Hold on to","Castle stronghold"],"tags":[]}
+{"a":"KEGS","t":2,"k":"word","c":["Beer barrels","Frat party rentals"],"tags":["food"]}
+{"a":"KELP","t":2,"k":"word","c":["Seaweed that forms underwater forests","Sea otter's anchor"],"tags":["science"]}
+{"a":"KEPT","t":1,"k":"word","c":["Held on to","Stayed fresh"],"tags":[]}
+{"a":"KEYS","t":1,"k":"word","c":["Piano parts","Florida island chain, with \"the\""],"tags":["music"]}
+{"a":"KICK","t":1,"k":"word","c":["Punt","Sharp bite, as of hot sauce"],"tags":["sport"]}
+{"a":"KIDS","t":1,"k":"word","c":["Children","Jokes around"],"tags":[]}
+{"a":"KILN","t":2,"k":"word","c":["Pottery oven","Hot spot in a ceramics studio"],"tags":[]}
+{"a":"KILO","t":2,"k":"word","c":["Metric weight, for short","K, in the NATO alphabet"],"tags":["science"]}
+{"a":"KILT","t":2,"k":"word","c":["Scottish tartan garment","Highland wear with a sporran"],"tags":["world"]}
+{"a":"KIND","t":1,"k":"word","c":["Nice","Sort"],"tags":[]}
+{"a":"KING","t":1,"k":"word","c":["Chess piece that can be checked","Largest standard mattress size"],"tags":["puzzles"]}
+{"a":"KINK","t":2,"k":"word","c":["Twist in a hose","Flaw to work out"],"tags":[]}
+{"a":"KISS","t":1,"k":"word","c":["Smooch","\"Rock and Roll All Nite\" band"],"tags":["music"]}
+{"a":"KITE","t":1,"k":"word","c":["Toy on a string","Bird of prey with a forked tail"],"tags":[]}
+{"a":"KITS","t":2,"k":"word","c":["Model airplane sets","Young foxes"],"tags":[]}
+{"a":"KIWI","t":1,"k":"word","c":["Fuzzy green fruit","New Zealander, informally"],"tags":["food","world"]}
+{"a":"KNEE","t":1,"k":"word","c":["Leg joint","Patella's place"],"tags":["science"]}
+{"a":"KNEW","t":1,"k":"word","c":["Was aware of","Had down cold"],"tags":[]}
+{"a":"KNIT","t":1,"k":"word","c":["Make a sweater","Heal, as a broken bone"],"tags":[]}
+{"a":"KNOB","t":1,"k":"word","c":["Door handle","Radio dial"],"tags":[]}
+{"a":"KNOT","t":1,"k":"word","c":["Shoelace tie","One nautical mile per hour"],"tags":["travel"]}
+{"a":"KNOW","t":1,"k":"word","c":["Be sure of","Have memorized"],"tags":[]}
+{"a":"KOLA","t":3,"k":"word","c":["Nut that flavored early soft drinks","Caffeine-rich nut of West Africa"],"tags":["food"]}
+{"a":"KART","t":2,"k":"word","c":["Go-___","Mario ___ (racing game series)"],"tags":["puzzles"]}
+{"a":"KAYO","t":4,"k":"word","c":["Flatten in the ring","Boxing finish, spelled out phonetically"],"tags":["sport"]}
+{"a":"KHAN","t":2,"k":"proper","c":["Genghis ___","Villain in the second Star Trek film"],"tags":["film","world"]}
+{"a":"KOOK","t":2,"k":"word","c":["Eccentric sort","Wacky character"],"tags":[]}
+{"a":"KETO","t":2,"k":"word","c":["Low-carb diet, for short","Eating plan heavy on fat and light on bread"],"tags":["food"]}
+{"a":"KOHL","t":4,"k":"word","c":["Dark eye makeup","Cosmetic of ancient Egypt"],"tags":[]}
+{"a":"KONA","t":3,"k":"proper","c":["Hawaiian coffee region","District on the Big Island's west coast"],"tags":["food","travel"]}
+{"a":"KIRK","t":2,"k":"proper","c":["Captain of the Enterprise","Douglas of \"Spartacus\""],"tags":["film"]}
+{"a":"KLEE","t":3,"k":"proper","c":["Swiss-born painter Paul","\"Twittering Machine\" artist"],"tags":[]}
+{"a":"KANT","t":3,"k":"proper","c":["Philosopher Immanuel","\"Critique of Pure Reason\" author"],"tags":[]}
+{"a":"KENT","t":2,"k":"proper","c":["Clark of the Daily Planet","English county that includes Dover"],"tags":["world"]}
+{"a":"KERN","t":4,"k":"word","c":["Adjust the spacing between letters","\"Show Boat\" composer Jerome"],"tags":["music"]}
+{"a":"KITH","t":3,"k":"word","c":["___ and kin","Friends, in an old phrase"],"tags":[]}
+{"a":"LABS","t":1,"k":"word","c":["Chemistry class sessions","Retrievers, for short"],"tags":["science"]}
+{"a":"LACE","t":1,"k":"word","c":["Doily material","Tie, as a sneaker"],"tags":[]}
+{"a":"LACK","t":1,"k":"word","c":["Shortage","Be without"],"tags":[]}
+{"a":"LACY","t":2,"k":"word","c":["Like doilies","Full of fine holes, in a good way"],"tags":[]}
+{"a":"LADS","t":2,"k":"word","c":["Young fellows","Lasses' counterparts"],"tags":[]}
+{"a":"LADY","t":1,"k":"word","c":["Gentleman's counterpart","Tramp's love, in a Disney film"],"tags":["film"]}
+{"a":"LAGS","t":2,"k":"word","c":["Falls behind","Online gaming delays"],"tags":["mathcs"]}
+{"a":"LAID","t":1,"k":"word","c":["Put down","Set, as bricks"],"tags":[]}
+{"a":"LAIR","t":2,"k":"word","c":["Villain's hideout","Den"],"tags":[]}
+{"a":"LAKE","t":1,"k":"word","c":["Erie or Tahoe","Superior, for one"],"tags":["world"]}
+{"a":"LAMB","t":1,"k":"word","c":["Young sheep","Gyro meat, often"],"tags":["food"]}
+{"a":"LAMP","t":1,"k":"word","c":["Desk light","Genie's home"],"tags":[]}
+{"a":"LAND","t":1,"k":"word","c":["Touch down","Secure, as a job"],"tags":["travel"]}
+{"a":"LANE","t":1,"k":"word","c":["Bowling alley division","Lois who loves Superman"],"tags":[]}
+{"a":"LAPS","t":1,"k":"word","c":["Pool lengths, back and forth","Places for napkins"],"tags":["sport"]}
+{"a":"LARD","t":2,"k":"word","c":["Pie crust fat","Embellish, as a speech (with)"],"tags":["food"]}
+{"a":"LARK","t":2,"k":"word","c":["Songbird","Carefree adventure"],"tags":[]}
+{"a":"LASH","t":2,"k":"word","c":["Eyelid hair","Tie down securely"],"tags":[]}
+{"a":"LASS","t":2,"k":"word","c":["Scottish girl","Lad's counterpart"],"tags":[]}
+{"a":"LAST","t":1,"k":"word","c":["Final","Endure"],"tags":[]}
+{"a":"LATE","t":1,"k":"word","c":["Tardy","After midnight, say"],"tags":[]}
+{"a":"LAUD","t":3,"k":"word","c":["Commend","Sing the praises of"],"tags":[]}
+{"a":"LAVA","t":1,"k":"word","c":["Volcano's flow","Kind of lamp with floating blobs"],"tags":["science"]}
+{"a":"LAWN","t":1,"k":"word","c":["Mowed area","Croquet surface"],"tags":[]}
+{"a":"LAWS","t":1,"k":"word","c":["Rules passed by legislatures","Newton's three"],"tags":["science"]}
+{"a":"LAYS","t":1,"k":"word","c":["Sets down","Big name in potato chips"],"tags":["food"]}
+{"a":"LAZY","t":1,"k":"word","c":["Not inclined to work","Kind of Susan on a dinner table"],"tags":[]}
+{"a":"LEAD","t":1,"k":"word","c":["Be in front","Starring role"],"tags":["film"]}
+{"a":"LEAF","t":1,"k":"word","c":["Tree part that changes color","Table extender"],"tags":[]}
+{"a":"LEAK","t":1,"k":"word","c":["Drip source","Anonymous tip to the press"],"tags":[]}
+{"a":"LEAN","t":1,"k":"word","c":["Not fatty","Tilt"],"tags":[]}
+{"a":"LEAP","t":1,"k":"word","c":["Jump","Kind of year with 366 days"],"tags":[]}
+{"a":"LEFT","t":1,"k":"word","c":["Opposite of right","Departed"],"tags":[]}
+{"a":"LEGO","t":1,"k":"proper","c":["Plastic brick brand","Danish toy company"],"tags":["puzzles"]}
+{"a":"LEGS","t":1,"k":"word","c":["Limbs to stand on","Stages of a relay"],"tags":["sport"]}
+{"a":"LEIS","t":2,"k":"word","c":["Hawaiian garlands","Rings given at Honolulu arrivals"],"tags":["travel"]}
+{"a":"LEND","t":1,"k":"word","c":["Give temporarily","Provide, as a hand"],"tags":[]}
+{"a":"LENS","t":1,"k":"word","c":["Camera part","Contact, for one"],"tags":["science"]}
+{"a":"LENT","t":2,"k":"word","c":["Period before Easter","Gave for a while"],"tags":[]}
+{"a":"LESS","t":1,"k":"word","c":["Not as much","Minus"],"tags":["mathcs"]}
+{"a":"LEST","t":3,"k":"word","c":["For fear that","\"___ we forget\""],"tags":[]}
+{"a":"LETS","t":1,"k":"word","c":["Allows","Tennis serves that clip the net"],"tags":["sport"]}
+{"a":"LEVY","t":3,"k":"word","c":["Impose, as a tax","Eugene of \"Schitt's Creek\""],"tags":[]}
+{"a":"LIAR","t":1,"k":"word","c":["Fibber","One whose pants are on fire, in a rhyme"],"tags":[]}
+{"a":"LICK","t":2,"k":"word","c":["Ice cream cone action","Short guitar phrase"],"tags":["music"]}
+{"a":"LIDS","t":1,"k":"word","c":["Jar tops","Hats, slangily"],"tags":[]}
+{"a":"LIED","t":2,"k":"word","c":["Told a fib","German art song"],"tags":["music"]}
+{"a":"LIEN","t":3,"k":"word","c":["Legal claim on property","Bank's hold on a house"],"tags":[]}
+{"a":"LIES","t":1,"k":"word","c":["Fibs","Reclines"],"tags":[]}
+{"a":"LIEU","t":3,"k":"word","c":["In ___ of (instead of)","Place, in French"],"tags":[]}
+{"a":"LIFE","t":1,"k":"word","c":["Board game with a spinner","Biography subject"],"tags":["puzzles"]}
+{"a":"LIFT","t":1,"k":"word","c":["Raise","Elevator, in London"],"tags":[]}
+{"a":"LIKE","t":1,"k":"word","c":["Thumbs-up on social media","Similar to"],"tags":[]}
+{"a":"LILT","t":3,"k":"word","c":["Musical way of speaking","Cadence in an Irish brogue"],"tags":["music"]}
+{"a":"LILY","t":1,"k":"word","c":["Easter flower","Tiger or calla"],"tags":[]}
+{"a":"LIMA","t":2,"k":"proper","c":["Capital of Peru","L, in the NATO alphabet"],"tags":["world"]}
+{"a":"LIMB","t":1,"k":"word","c":["Arm or leg","Risky place to go out on"],"tags":[]}
+{"a":"LIME","t":1,"k":"word","c":["Margarita garnish","Whitewash ingredient"],"tags":["food"]}
+{"a":"LIMO","t":1,"k":"word","c":["Prom night ride","Stretch of road?"],"tags":["travel"]}
+{"a":"LIMP","t":1,"k":"word","c":["Not stiff","Walk with a hitch"],"tags":[]}
+{"a":"LINE","t":1,"k":"word","c":["Queue","It's determined by two points"],"tags":["mathcs"]}
+{"a":"LINK","t":1,"k":"word","c":["Chain part","Hero of the Zelda games"],"tags":["puzzles"]}
+{"a":"LINT","t":2,"k":"word","c":["Dryer fuzz","Navel collection"],"tags":[]}
+{"a":"LION","t":1,"k":"word","c":["King of the jungle","Leo's symbol"],"tags":[]}
+{"a":"LIPS","t":1,"k":"word","c":["Kissers","Balm targets"],"tags":[]}
+{"a":"LISP","t":3,"k":"word","c":["Speak like Sylvester the cat","Language with lots of parentheses"],"tags":["mathcs"]}
+{"a":"LIST","t":1,"k":"word","c":["To-do roster","Tilt, as a ship"],"tags":[]}
+{"a":"LIVE","t":1,"k":"word","c":["Not prerecorded","Reside"],"tags":[]}
+{"a":"LOAD","t":1,"k":"word","c":["Laundry batch","Fill, as a dishwasher"],"tags":[]}
+{"a":"LOAF","t":1,"k":"word","c":["Bread unit","Laze about"],"tags":["food"]}
+{"a":"LOAM","t":3,"k":"word","c":["Rich garden soil","Mix of sand, silt and clay"],"tags":["science"]}
+{"a":"LOAN","t":1,"k":"word","c":["Bank offering","Museum exhibit arrangement, often"],"tags":[]}
+{"a":"LOBE","t":2,"k":"word","c":["Ear part","Brain section"],"tags":["science"]}
+{"a":"LOBS","t":2,"k":"word","c":["High, arcing shots","Tosses gently"],"tags":["sport"]}
+{"a":"LOCK","t":1,"k":"word","c":["Door security device","Sure thing"],"tags":[]}
+{"a":"LOFT","t":2,"k":"word","c":["Attic apartment","Angle of a golf club's face"],"tags":["sport"]}
+{"a":"LOGO","t":1,"k":"word","c":["Company symbol","Programming language with turtle graphics"],"tags":["mathcs"]}
+{"a":"LOGS","t":1,"k":"word","c":["Fireplace fuel","Inverses of exponentials, briefly"],"tags":["mathcs"]}
+{"a":"LONE","t":1,"k":"word","c":["Solitary","Kind of wolf or ranger"],"tags":[]}
+{"a":"LONG","t":1,"k":"word","c":["Not short","Yearn (for)"],"tags":[]}
+{"a":"LOOK","t":1,"k":"word","c":["Glance","Fashion ensemble"],"tags":[]}
+{"a":"LOOM","t":2,"k":"word","c":["Weaver's machine","Appear ominously"],"tags":[]}
+{"a":"LOON","t":2,"k":"word","c":["Lake bird with an eerie call","Minnesota's state bird"],"tags":["science"]}
+{"a":"LOOP","t":1,"k":"word","c":["Circle","Chicago's downtown, with \"the\""],"tags":["mathcs"]}
+{"a":"LOOT","t":1,"k":"word","c":["Pirate's haul","Video game rewards"],"tags":["puzzles"]}
+{"a":"LOPE","t":3,"k":"word","c":["Easy, bounding stride","Canter leisurely"],"tags":[]}
+{"a":"LORD","t":1,"k":"word","c":["Manor master","Title for Byron"],"tags":[]}
+{"a":"LORE","t":2,"k":"word","c":["Traditional knowledge","Fan wiki subject"],"tags":[]}
+{"a":"LOSE","t":1,"k":"word","c":["Fail to win","Misplace"],"tags":[]}
+{"a":"LOSS","t":1,"k":"word","c":["Defeat","Entry in a team's right-hand column"],"tags":["sport"]}
+{"a":"LOST","t":1,"k":"word","c":["Unable to find the way","TV drama set on a mysterious island"],"tags":["film"]}
+{"a":"LOTS","t":1,"k":"word","c":["A great deal","Parking areas"],"tags":[]}
+{"a":"LOUD","t":1,"k":"word","c":["Noisy","Garish, as a tie"],"tags":[]}
+{"a":"LOVE","t":1,"k":"word","c":["Deep affection","Zero, in tennis"],"tags":["sport"]}
+{"a":"LOWS","t":2,"k":"word","c":["Weather map minimums","Sounds from a barn"],"tags":["science"]}
+{"a":"LUAU","t":2,"k":"word","c":["Hawaiian feast","Party with poi"],"tags":["food","travel"]}
+{"a":"LUCK","t":1,"k":"word","c":["Fortune","What a rabbit's foot is said to bring"],"tags":[]}
+{"a":"LUGE","t":3,"k":"word","c":["Feet-first Olympic sled","Sport in which riders steer with their calves"],"tags":["sport"]}
+{"a":"LUGS","t":2,"k":"word","c":["Hauls","Nuts that hold a wheel on"],"tags":[]}
+{"a":"LULL","t":2,"k":"word","c":["Quiet period","Soothe to sleep"],"tags":[]}
+{"a":"LUMP","t":1,"k":"word","c":["Sugar cube, e.g.","Gravy flaw"],"tags":["food"]}
+{"a":"LUNG","t":1,"k":"word","c":["Organ that takes in air","Body part with lobes and bronchi"],"tags":["science"]}
+{"a":"LURE","t":2,"k":"word","c":["Fishing bait","Tempt"],"tags":[]}
+{"a":"LURK","t":2,"k":"word","c":["Lie in wait","Read a forum without posting"],"tags":[]}
+{"a":"LUSH","t":2,"k":"word","c":["Thick with greenery","Rich, as orchestration"],"tags":[]}
+{"a":"LUTE","t":3,"k":"word","c":["Renaissance stringed instrument","Pear-shaped relative of the oud"],"tags":["music"]}
+{"a":"LYNX","t":2,"k":"word","c":["Wild cat with tufted ears","Minnesota's WNBA team"],"tags":["sport"]}
+{"a":"LYRE","t":3,"k":"word","c":["Ancient Greek harp","Instrument of Orpheus"],"tags":["music"]}
+{"a":"LAOS","t":2,"k":"proper","c":["Vientiane's country","Landlocked neighbor of Vietnam"],"tags":["world"]}
+{"a":"LEDS","t":2,"k":"abbr","c":["Energy-efficient bulbs, briefly","Indicator lights on a router: Abbr."],"tags":["science"]}

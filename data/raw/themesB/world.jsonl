@@ -1,0 +1,90 @@
+{"a": "PORTUGAL", "t": 1, "k": "proper", "c": ["Country whose capital is Lisbon", "Its flag features an armillary sphere"], "tags": ["world"], "theme": "world"}
+{"a": "MONGOLIA", "t": 2, "k": "proper", "c": ["Country between Russia and China", "Most sparsely populated sovereign country"], "tags": ["world"], "theme": "world"}
+{"a": "TANZANIA", "t": 2, "k": "proper", "c": ["Home of Serengeti National Park", "Nation formed by the 1964 union of Tanganyika and Zanzibar"], "tags": ["world"], "theme": "world"}
+{"a": "CAMBODIA", "t": 2, "k": "proper", "c": ["Country whose flag depicts Angkor Wat", "Kingdom on the Tonle Sap"], "tags": ["world"], "theme": "world"}
+{"a": "ETHIOPIA", "t": 2, "k": "proper", "c": ["Country once known as Abyssinia", "Where the Blue Nile begins"], "tags": ["world"], "theme": "world"}
+{"a": "THAILAND", "t": 1, "k": "proper", "c": ["Country once called Siam", "Where the currency is the baht"], "tags": ["world"], "theme": "world"}
+{"a": "ZIMBABWE", "t": 2, "k": "proper", "c": ["Country formerly called Rhodesia", "Nation named for a ruined medieval stone city"], "tags": ["world"], "theme": "world"}
+{"a": "PARAGUAY", "t": 2, "k": "proper", "c": ["Landlocked neighbor of Brazil and Argentina", "Country whose flag differs on its front and back"], "tags": ["world"], "theme": "world"}
+{"a": "MANDARIN", "t": 1, "k": "proper", "c": ["Most widely spoken form of Chinese", "Tongue with four main tones"], "tags": ["world"], "theme": "world"}
+{"a": "JAPANESE", "t": 1, "k": "proper", "c": ["Language written with kanji", "Tongue that also uses hiragana and katakana"], "tags": ["world"], "theme": "world"}
+{"a": "TRICOLOR", "t": 2, "k": "word", "c": ["Flag like France's or Italy's", "Three-striped national standard"], "tags": ["world"], "theme": "world"}
+{"a": "MERIDIAN", "t": 2, "k": "word", "c": ["Line of longitude", "Greenwich has the prime one"], "tags": ["world"], "theme": "world"}
+{"a": "SILKROAD", "t": 2, "k": "proper", "c": ["Ancient trade route between China and the West", "Network that linked Xi'an and Samarkand"], "tags": ["world"], "theme": "world"}
+{"a": "TIMEZONE", "t": 1, "k": "phrase", "c": ["Eastern or Pacific, e.g.", "China has only one, despite its width"], "tags": ["world", "travel"], "theme": "world"}
+{"a": "SARDINIA", "t": 2, "k": "proper", "c": ["Italian island south of Corsica", "Mediterranean island whose capital is Cagliari"], "tags": ["world"], "theme": "world"}
+{"a": "COLOMBIA", "t": 1, "k": "proper", "c": ["Country whose capital is Bogota", "Only South American nation with coasts on both the Pacific and the Caribbean"], "tags": ["world"], "theme": "world"}
+{"a": "HIMALAYAS", "t": 1, "k": "proper", "c": ["Mountain range containing Everest", "Range whose name is Sanskrit for \"abode of snow\""], "tags": ["world"], "theme": "world"}
+{"a": "ESPERANTO", "t": 2, "k": "proper", "c": ["Invented international language", "Tongue created by L. L. Zamenhof in 1887"], "tags": ["world"], "theme": "world"}
+{"a": "UNIONJACK", "t": 2, "k": "proper", "c": ["Britain's flag", "It appears in the corner of Australia's flag"], "tags": ["world"], "theme": "world"}
+{"a": "LONGITUDE", "t": 2, "k": "word", "c": ["East-west map coordinate", "Problem at sea that John Harrison's chronometer solved"], "tags": ["world"], "theme": "world"}
+{"a": "MONTBLANC", "t": 2, "k": "proper", "c": ["Highest peak in the Alps", "Alpine giant with a road tunnel beneath it linking France and Italy"], "tags": ["world"], "theme": "world"}
+{"a": "ACONCAGUA", "t": 3, "k": "proper", "c": ["Highest mountain in South America", "Tallest peak outside Asia"], "tags": ["world"], "theme": "world"}
+{"a": "MOUNTFUJI", "t": 1, "k": "proper", "c": ["Japan's tallest peak", "Volcano depicted in a famous series of Hokusai prints"], "tags": ["world"], "theme": "world"}
+{"a": "RIOGRANDE", "t": 1, "k": "proper", "c": ["River separating Texas and Mexico", "Its Mexican name is Rio Bravo"], "tags": ["world"], "theme": "world"}
+{"a": "EUPHRATES", "t": 2, "k": "proper", "c": ["River paired with the Tigris", "Longest river of Western Asia"], "tags": ["world"], "theme": "world"}
+{"a": "GREATWALL", "t": 1, "k": "proper", "c": ["China's famous fortification", "Barrier largely rebuilt under the Ming dynasty"], "tags": ["world"], "theme": "world"}
+{"a": "BYZANTIUM", "t": 3, "k": "proper", "c": ["Ancient city that became Constantinople", "Greek colony on the Bosporus, later renamed twice"], "tags": ["world"], "theme": "world"}
+{"a": "PENINSULA", "t": 1, "k": "word", "c": ["Land surrounded by water on three sides", "Florida or Korea, e.g."], "tags": ["world"], "theme": "world"}
+{"a": "PATAGONIA", "t": 2, "k": "proper", "c": ["Southern region of Argentina and Chile", "Land of Torres del Paine"], "tags": ["world", "travel"], "theme": "world"}
+{"a": "SUEZCANAL", "t": 2, "k": "proper", "c": ["Waterway linking the Mediterranean and Red Seas", "Egyptian shortcut opened in 1869"], "tags": ["world"], "theme": "world"}
+{"a": "COSTARICA", "t": 1, "k": "proper", "c": ["Country between Nicaragua and Panama", "Nation that abolished its army in 1948"], "tags": ["world"], "theme": "world"}
+{"a": "ARGENTINA", "t": 1, "k": "proper", "c": ["Country whose capital is Buenos Aires", "Nation named from the Latin for \"silver\""], "tags": ["world"], "theme": "world"}
+{"a": "INDONESIA", "t": 1, "k": "proper", "c": ["Country that includes Java and Sumatra", "World's largest archipelagic state"], "tags": ["world"], "theme": "world"}
+{"a": "VENEZUELA", "t": 1, "k": "proper", "c": ["Country whose capital is Caracas", "Its name means \"little Venice\""], "tags": ["world"], "theme": "world"}
+{"a": "LITHUANIA", "t": 2, "k": "proper", "c": ["Baltic country whose capital is Vilnius", "First Soviet republic to declare independence, in 1990"], "tags": ["world"], "theme": "world"}
+{"a": "AUSTRALIA", "t": 1, "k": "proper", "c": ["Country that is also a continent", "Its name comes from the Latin for \"southern\""], "tags": ["world"], "theme": "world"}
+{"a": "CONTINENT", "t": 1, "k": "word", "c": ["Africa or Asia", "One of seven, by the usual count"], "tags": ["world"], "theme": "world"}
+{"a": "GUATEMALA", "t": 2, "k": "proper", "c": ["Central American country bordering Mexico", "Where the quetzal is both the national bird and the currency"], "tags": ["world"], "theme": "world"}
+{"a": "MATTERHORN", "t": 2, "k": "proper", "c": ["Pyramid-shaped Alpine peak", "Mountain above Zermatt"], "tags": ["world"], "theme": "world"}
+{"a": "GOBIDESERT", "t": 2, "k": "proper", "c": ["Arid region of Mongolia and China", "Dry expanse crossed by the Trans-Mongolian Railway"], "tags": ["world"], "theme": "world"}
+{"a": "BERLINWALL", "t": 1, "k": "proper", "c": ["Cold War barrier that fell in 1989", "Checkpoint Charlie was a gap in it"], "tags": ["world"], "theme": "world"}
+{"a": "MAGNACARTA", "t": 2, "k": "proper", "c": ["Charter sealed by King John in 1215", "\"Great\" document of Runnymede"], "tags": ["world"], "theme": "world"}
+{"a": "STONEHENGE", "t": 1, "k": "proper", "c": ["Prehistoric monument on Salisbury Plain", "Circle of sarsens"], "tags": ["world"], "theme": "world"}
+{"a": "HEMISPHERE", "t": 2, "k": "word", "c": ["Half of the globe", "Northern or Southern division"], "tags": ["world"], "theme": "world"}
+{"a": "NEWZEALAND", "t": 1, "k": "proper", "c": ["Country whose people are called Kiwis", "Aotearoa, by another name"], "tags": ["world"], "theme": "world"}
+{"a": "MADAGASCAR", "t": 1, "k": "proper", "c": ["Island nation off southeastern Africa", "Only natural home of lemurs"], "tags": ["world"], "theme": "world"}
+{"a": "KAZAKHSTAN", "t": 2, "k": "proper", "c": ["Largest landlocked country", "Home of the Baikonur Cosmodrome"], "tags": ["world"], "theme": "world"}
+{"a": "LUXEMBOURG", "t": 2, "k": "proper", "c": ["Small country bordered by Belgium, France and Germany", "World's only remaining grand duchy"], "tags": ["world"], "theme": "world"}
+{"a": "PORTUGUESE", "t": 1, "k": "proper", "c": ["Language of Brazil", "Official tongue of Angola and Mozambique"], "tags": ["world"], "theme": "world"}
+{"a": "CASPIANSEA", "t": 2, "k": "proper", "c": ["World's largest inland body of water", "Baku is on it"], "tags": ["world"], "theme": "world"}
+{"a": "LAKEBAIKAL", "t": 3, "k": "proper", "c": ["World's deepest freshwater body", "Siberian holder of about a fifth of Earth's unfrozen fresh surface water"], "tags": ["world"], "theme": "world"}
+{"a": "BANGLADESH", "t": 2, "k": "proper", "c": ["Country whose capital is Dhaka", "Formerly East Pakistan"], "tags": ["world"], "theme": "world"}
+{"a": "ANTARCTICA", "t": 1, "k": "proper", "c": ["Continent around the South Pole", "Land governed by a 1959 treaty"], "tags": ["world"], "theme": "world"}
+{"a": "MONTENEGRO", "t": 3, "k": "proper", "c": ["Balkan country whose capital is Podgorica", "Nation that split from Serbia in 2006"], "tags": ["world"], "theme": "world"}
+{"a": "KILIMANJARO", "t": 2, "k": "proper", "c": ["Africa's highest mountain", "Peak whose \"snows\" title a Hemingway story"], "tags": ["world"], "theme": "world"}
+{"a": "YELLOWRIVER", "t": 2, "k": "proper", "c": ["China's second-longest waterway", "Huang He, in English"], "tags": ["world"], "theme": "world"}
+{"a": "MISSISSIPPI", "t": 1, "k": "proper", "c": ["River flowing past Memphis and New Orleans", "\"Father of Waters\""], "tags": ["world"], "theme": "world"}
+{"a": "ROMANEMPIRE", "t": 1, "k": "proper", "c": ["Realm ruled by Augustus and Nero", "Its western half fell in A.D. 476"], "tags": ["world"], "theme": "world"}
+{"a": "RENAISSANCE", "t": 2, "k": "proper", "c": ["Era of Leonardo and Michelangelo", "Literally, \"rebirth\""], "tags": ["world"], "theme": "world"}
+{"a": "IRONCURTAIN", "t": 2, "k": "proper", "c": ["Cold War divider of Europe", "Metaphor popularized by Churchill in a 1946 speech in Fulton, Missouri"], "tags": ["world"], "theme": "world"}
+{"a": "BASTILLEDAY", "t": 2, "k": "proper", "c": ["French national holiday on July 14", "Fete marked by a military parade on the Champs-Elysees"], "tags": ["world"], "theme": "world"}
+{"a": "MACHUPICCHU", "t": 2, "k": "proper", "c": ["Inca citadel in the Andes of Peru", "\"Lost city\" publicized by Hiram Bingham in 1911"], "tags": ["world", "travel"], "theme": "world"}
+{"a": "ARCHIPELAGO", "t": 2, "k": "word", "c": ["Chain of islands", "Japan or the Bahamas, geographically"], "tags": ["world"], "theme": "world"}
+{"a": "SCANDINAVIA", "t": 2, "k": "proper", "c": ["Region that includes Norway and Sweden", "Homeland of the Vikings"], "tags": ["world"], "theme": "world"}
+{"a": "PANAMACANAL", "t": 1, "k": "proper", "c": ["Waterway linking the Atlantic and Pacific", "It opened in 1914 with locks at Miraflores"], "tags": ["world"], "theme": "world"}
+{"a": "SWITZERLAND", "t": 1, "k": "proper", "c": ["Alpine country known for banks and chocolate", "Confederation of 26 cantons"], "tags": ["world"], "theme": "world"}
+{"a": "NETHERLANDS", "t": 1, "k": "proper", "c": ["Country known for tulips and windmills", "Where about a quarter of the territory lies below sea level"], "tags": ["world"], "theme": "world"}
+{"a": "PHILIPPINES", "t": 1, "k": "proper", "c": ["Country whose capital is Manila", "Archipelago named for a Spanish king"], "tags": ["world"], "theme": "world"}
+{"a": "SOUTHAFRICA", "t": 1, "k": "proper", "c": ["Nelson Mandela's country", "Nation with three capital cities"], "tags": ["world"], "theme": "world"}
+{"a": "SAUDIARABIA", "t": 1, "k": "proper", "c": ["Country that contains Mecca", "Kingdom whose green flag bears a sword and the Islamic creed"], "tags": ["world"], "theme": "world"}
+{"a": "MESOPOTAMIA", "t": 2, "k": "proper", "c": ["Ancient \"land between the rivers\"", "Home of Sumer and Babylon"], "tags": ["world"], "theme": "world"}
+{"a": "INDIANOCEAN", "t": 2, "k": "proper", "c": ["Body of water between Africa and Australia", "Where the Maldives and Seychelles lie"], "tags": ["world"], "theme": "world"}
+{"a": "MOUNTEVEREST", "t": 1, "k": "proper", "c": ["World's highest peak", "Chomolungma, to Tibetans"], "tags": ["world"], "theme": "world"}
+{"a": "ROSETTASTONE", "t": 2, "k": "proper", "c": ["Artifact that unlocked Egyptian hieroglyphs", "British Museum slab inscribed in three scripts"], "tags": ["world"], "theme": "world"}
+{"a": "SAHARADESERT", "t": 1, "k": "proper", "c": ["Vast arid region of North Africa", "Expanse whose first name is from the Arabic for its second"], "tags": ["world"], "theme": "world"}
+{"a": "GREATBRITAIN", "t": 1, "k": "proper", "c": ["Island containing England, Scotland and Wales", "Largest island in Europe"], "tags": ["world"], "theme": "world"}
+{"a": "TURKMENISTAN", "t": 3, "k": "proper", "c": ["Central Asian country whose capital is Ashgabat", "Site of the burning \"Door to Hell\" gas crater"], "tags": ["world"], "theme": "world"}
+{"a": "ARCTICCIRCLE", "t": 2, "k": "proper", "c": ["Line of latitude around the far north", "Above it, the midnight sun shines"], "tags": ["world"], "theme": "world"}
+{"a": "PACIFICOCEAN", "t": 1, "k": "proper", "c": ["Largest body of water on Earth", "Magellan named it for its calm"], "tags": ["world"], "theme": "world"}
+{"a": "LAKETITICACA", "t": 3, "k": "proper", "c": ["Large body of water on the Peru-Bolivia border", "Andean home of floating reed islands"], "tags": ["world"], "theme": "world"}
+{"a": "LIECHTENSTEIN", "t": 3, "k": "proper", "c": ["Tiny principality between Switzerland and Austria", "One of only two doubly landlocked countries"], "tags": ["world"], "theme": "world"}
+{"a": "CZECHREPUBLIC", "t": 2, "k": "proper", "c": ["Country whose capital is Prague", "Bohemia and Moravia, today"], "tags": ["world"], "theme": "world"}
+{"a": "UNITEDKINGDOM", "t": 1, "k": "proper", "c": ["England, Scotland, Wales and Northern Ireland, collectively", "Sovereign state that left the E.U. in 2020"], "tags": ["world"], "theme": "world"}
+{"a": "MEDITERRANEAN", "t": 1, "k": "proper", "c": ["Sea between Europe and Africa", "Literally, \"in the middle of land\""], "tags": ["world"], "theme": "world"}
+{"a": "OTTOMANEMPIRE", "t": 2, "k": "proper", "c": ["Turkish realm that lasted until 1922", "Suleiman the Magnificent's domain"], "tags": ["world"], "theme": "world"}
+{"a": "VICTORIAFALLS", "t": 2, "k": "proper", "c": ["Huge cataract on the Zambezi", "\"The smoke that thunders\""], "tags": ["world", "travel"], "theme": "world"}
+{"a": "ATLANTICOCEAN", "t": 1, "k": "proper", "c": ["Body of water between the Americas and Europe", "What Lindbergh crossed solo in 1927"], "tags": ["world"], "theme": "world"}
+{"a": "ROCKOFGIBRALTAR", "t": 2, "k": "proper", "c": ["British-held promontory at the mouth of the Mediterranean", "One of the Pillars of Hercules"], "tags": ["world"], "theme": "world"}
+{"a": "NORTHERNIRELAND", "t": 2, "k": "proper", "c": ["Part of the U.K. whose capital is Belfast", "Home of the Giant's Causeway"], "tags": ["world"], "theme": "world"}
+{"a": "HOLYROMANEMPIRE", "t": 3, "k": "proper", "c": ["Central European realm founded in 962 and dissolved in 1806", "Voltaire quipped that it was none of the three things in its name"], "tags": ["world"], "theme": "world"}

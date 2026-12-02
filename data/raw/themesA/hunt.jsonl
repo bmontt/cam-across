@@ -1,0 +1,30 @@
+{"a":"METAMETA","t":4,"k":"word","c":["Puzzle built from the answers to a hunt's round-capping puzzles","Top of a puzzle hunt's pyramid, combining the answers of several capstones"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"TEAMMATE","t":2,"k":"word","c":["Fellow solver on a puzzle-hunt squad","With 'Hunt,' online puzzle event from the group that wrote the 2023 MIT Mystery Hunt"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"GALACTIC","t":3,"k":"word","c":["___ Puzzle Hunt, annual online event since 2017","Trendsetters' adjective, in the name of the group that wrote the 2021 MIT Mystery Hunt"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"INDEXING","t":3,"k":"word","c":["Puzzle-hunt technique of taking the nth letter of a word","Pulling letters out by number, in Mystery Hunt jargon"],"tags":["puzzles","mathcs"],"theme":"hunt"}
+{"a":"TEAMWORK","t":1,"k":"word","c":["Collaboration, essential to any puzzle hunt","What lets dozens of Mystery Hunt solvers share one spreadsheet"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"PUZZLERS","t":2,"k":"word","c":["MIT Mystery Hunt participants","They descend on MIT each January to seek a hidden coin"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"CAMBRIDGE","t":1,"k":"proper","c":["Massachusetts city where the MIT Mystery Hunt is held","City across the Charles from Boston that fills with puzzle hunters each January"],"tags":["puzzles","world"],"theme":"hunt"}
+{"a":"RUNAROUND","t":3,"k":"word","c":["Final campus-spanning stage of an MIT Mystery Hunt","Hunt finale that sends the first-place team trekking toward the coin"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"BACKSOLVE","t":4,"k":"word","c":["Deduce a hunt puzzle's answer from the meta instead of the puzzle itself","Work in reverse from a metapuzzle, in Mystery Hunt slang"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"SEMAPHORE","t":3,"k":"word","c":["Flag-signaling system often used as a puzzle-hunt code","Encoding with arm positions, a staple of Mystery Hunt reference sheets"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"MORSECODE","t":1,"k":"proper","c":["Dots and dashes, a common puzzle-hunt cipher","What a Mystery Hunt solver suspects when data comes in long and short beats"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"AHAMOMENT","t":2,"k":"phrase","c":["Flash of insight that cracks a hunt puzzle","What a well-written Mystery Hunt puzzle is designed to deliver"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"GREATDOME","t":4,"k":"proper","c":["Iconic MIT landmark overlooking Killian Court, seen by Mystery Hunt visitors","Building 10 topper where pranksters once parked a police car, on the Mystery Hunt's home campus"],"tags":["puzzles","world"],"theme":"hunt"}
+{"a":"CLASSROOM","t":1,"k":"word","c":["Typical MIT team base during Mystery Hunt","Lecture space taken over by a puzzle-hunt team for a January weekend at MIT"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"METAPUZZLE","t":3,"k":"word","c":["Capstone challenge that uses the answers from a hunt round","Its feeders' answers are its inputs, at Mystery Hunt"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"EXTRACTION","t":3,"k":"word","c":["Final step of getting an answer out of a solved hunt puzzle","Stage of a Mystery Hunt puzzle that might involve indexing or reading first letters"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"PUZZLEHUNT","t":2,"k":"phrase","c":["Team event of interlocking brainteasers capped by metas, like MIT's annual January tradition","DASH or Galactic, e.g."],"tags":["puzzles"],"theme":"hunt"}
+{"a":"FLAVORTEXT","t":4,"k":"phrase","c":["Hint-laden blurb at the top of a hunt puzzle","Mystery Hunt puzzle intro whose odd wording is rarely accidental"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"TESTSOLVER","t":4,"k":"phrase","c":["Person who tries out a hunt puzzle before it goes live","Guinea pig for a Mystery Hunt writing team"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"REDHERRING","t":2,"k":"phrase","c":["Misleading clue in a mystery or a hunt puzzle","False trail that good puzzle-hunt editors try to remove"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"ALLNIGHTER","t":1,"k":"word","c":["Sleepless session common at the MIT Mystery Hunt","What Friday becomes for many a Mystery Hunt team"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"MYSTERYHUNT","t":3,"k":"proper","c":["MIT's annual January puzzle marathon","MIT event begun by Brad Schaefer in 1981 whose winners find a coin"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"SPREADSHEET","t":1,"k":"word","c":["Shared grid of cells where a puzzle-hunt team tracks its work","Mystery Hunt team's collaborative workspace, often one per puzzle"],"tags":["puzzles","mathcs"],"theme":"hunt"}
+{"a":"CAESARSHIFT","t":3,"k":"phrase","c":["Cipher that moves each letter a fixed number of places, common in puzzle hunts","ROT13 is one, as any Mystery Hunt solver knows"],"tags":["puzzles","mathcs"],"theme":"hunt"}
+{"a":"WINNINGTEAM","t":2,"k":"phrase","c":["Group that finds the Mystery Hunt coin first","Squad whose prize is writing next year's MIT Mystery Hunt"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"HINTREQUEST","t":3,"k":"phrase","c":["Stuck hunt team's plea to the organizers","Appeal for a nudge in an online puzzle hunt"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"PUZZLEDPINT","t":5,"k":"proper","c":["Monthly hunt-style solving event held in pubs","Beginner-friendly solving night with a bar-glass name, a gateway to bigger hunts"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"BRADSCHAEFER","t":5,"k":"proper","c":["Founder of the MIT Mystery Hunt in 1981","MIT graduate student who wrote the first Mystery Hunt"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"HEADQUARTERS","t":1,"k":"word","c":["A Mystery Hunt team's base of operations","HQ, in full, for a puzzle-hunt team"],"tags":["puzzles"],"theme":"hunt"}
+{"a":"KENDALLSQUARE","t":3,"k":"proper","c":["Cambridge neighborhood and Red Line stop beside MIT, home of the Mystery Hunt","Tech hub where out-of-town Mystery Hunt solvers step off the T"],"tags":["puzzles","travel"],"theme":"hunt"}

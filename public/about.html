@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cam Across — about</title>
+<meta name="theme-color" content="#fffdf8">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="What Cam Across is, how each puzzle is made, and how the site plays.">
+<meta property="og:site_name" content="Cam Across">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cam Across — about">
+<meta property="og:description" content="What Cam Across is, how each puzzle is made, and how the site plays.">
+<meta property="og:url" content="https://camacross.dev/about">
+<meta property="og:image" content="https://camacross.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Cam Across logo beside an empty 5×5 crossword grid: a 5×5 crossword a day">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/js/boot.js"></script>
+<script type="speculationrules">{"prefetch":[{"where":{"or":[{"href_matches":"/*"},{"href_matches":"/*\\?*"}]},"eagerness":"moderate"}]}</script>
+<link rel="canonical" href="https://camacross.dev/about">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/transitions.css">
+<link rel="stylesheet" href="/css/rail.css">
+<link rel="stylesheet" href="/css/about.css">
+</head>
+<body>
+<header class="bar">
+  <a class="name" href="/" aria-label="Cam Across, today's puzzle"><span class="xw logo" aria-hidden="true" style="--cols:6;--rows:3"><b data-n="1" style="--r:1;--c:1">A</b><b class="y" data-n="2" style="--r:1;--c:2">C</b><b style="--r:1;--c:3">R</b><b style="--r:1;--c:4">O</b><b style="--r:1;--c:5">S</b><b style="--r:1;--c:6">S</b><b class="s" style="--r:2;--c:2">A</b><b class="s" style="--r:3;--c:2">M</b><b class="k" style="--r:2;--c:1"></b><b class="k" style="--r:2;--c:3"></b></span></a>
+  <nav class="nav" aria-label="Site">
+    <a class="icon" href="/" title="Today's puzzle" aria-label="Today's puzzle">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16"/></svg>
+    </a>
+    <a class="icon" href="/archive" title="Archive" aria-label="Archive">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+    </a>
+    <button class="icon" id="themeBtn" title="Light or dark" aria-label="Switch between light and dark">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+    </button>
+  </nav>
+</header>
+<main class="ab">
+  <div class="ab-stage" id="stage" aria-hidden="true"></div>
+  <div class="ab-chapters page">
+
+    <section class="ab-chapter" data-scene="open" aria-labelledby="ab-t1">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">1</span>
+        <h1 id="ab-t1">A small crossword, every day</h1>
+        <p>Cam Across is a gift for Cameron Montag from his brother Brody: one new crossword each day, for a year.</p>
+        <p>Every puzzle is a 5×5 grid. The first is for 25 December 2026 and the last for 24 December 2027. Each one was made ahead of time from its date, and your browser loads only the file for the day.</p>
+      </div>
+    </section>
+
+    <section class="ab-chapter" data-scene="compose" aria-labelledby="ab-t2">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">2</span>
+        <h2 id="ab-t2">Pages break into glyphs</h2>
+        <p>Every page change is the page breaking into glyphs and forming again. Each glyph flies to its own tile or letter, so the new page appears exactly where it belongs.</p>
+        <p>The same happens when you pause, resume or finish: the grid, the paused screen and the result card each form out of glyphs. If your system asks for reduced motion, pages simply appear.</p>
+      </div>
+    </section>
+
+    <section class="ab-chapter" data-scene="type" aria-labelledby="ab-t3">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">3</span>
+        <h2 id="ab-t3">Typing</h2>
+        <p>Each letter decodes as you type it, and a ripple runs along an entry when it is full. Use the arrow keys to move; the first press across the entry turns the direction.</p>
+        <p><kbd>Space</kbd> or <kbd>Enter</kbd> changes between Across and Down. <kbd>Tab</kbd> goes to the next clue, <kbd>Shift</kbd>+<kbd>Tab</kbd> to the previous one, and <kbd>Backspace</kbd> removes a letter and steps back.</p>
+        <p>The timer starts by itself when the puzzle opens and stops while the page is hidden.</p>
+      </div>
+    </section>
+
+    <section class="ab-chapter" data-scene="check" aria-labelledby="ab-t4">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">4</span>
+        <h2 id="ab-t4">Check and reveal</h2>
+        <p>Check marks every wrong letter with a slash. Reveal fills in the correct letter and marks it with a corner. Both work on one letter, on the current word or on the whole puzzle.</p>
+        <p>The result card says how much help you used: no help, with checks or with reveals. Only a solve with no help counts for your best time.</p>
+      </div>
+    </section>
+
+    <section class="ab-chapter" data-scene="made" aria-labelledby="ab-t5">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">5</span>
+        <h2 id="ab-t5">How a puzzle is made</h2>
+        <p>For each date, a program tries 64 candidates. A candidate takes one of 10 corner-block patterns and fills it from a fixed bank of words and clues. A candidate has to pass every gate:</p>
+        <ul class="ab-gates">
+          <li>no junk fill</li>
+          <li>no repeated answer and no two forms of one word</li>
+          <li>no clue that gives away another answer</li>
+          <li>at most 1 name, abbreviation or foreign word</li>
+          <li>at most 3 entries that end in S</li>
+          <li>fair crossings: two unfamiliar entries never cross</li>
+        </ul>
+        <p>The hardest candidate that passes wins. Its difficulty score, from 0 to 100, is stored with the puzzle, and every clue is the harder of the bank's two for that word. An answer does not come back for 120 days, and no two puzzles share 3 answers.</p>
+        <p>The date is the seed of a fixed random-number generator (xmur3 into mulberry32), so a date always gives the same grid, clues and solution. Nothing is generated in your browser: there is no server and no AI model at solve time. The bank was written ahead of time, with the help of an AI model, and then checked by a person. The “…” menu of each puzzle shows its seed, its candidate and its score.</p>
+      </div>
+    </section>
+
+    <section class="ab-chapter" data-scene="palette" aria-labelledby="ab-t6">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">6</span>
+        <h2 id="ab-t6">The scene of the day</h2>
+        <p>A date with a holiday takes its colours from a table of 17 holidays. Any other date takes them from what its answers are mostly about, such as music or travel, and the rest take one of 11 everyday palettes. Two days in a row never share an everyday palette.</p>
+        <p>The colours are CSS custom properties with a light set and a dark set. They reach the board, the logo, the clue bar, the glyph effects and the scene.</p>
+        <p>Each of the 38 palettes has a scene: a landscape made of glyphs behind the header, in the colours of the day. Christmas is a snowy forest, Coffee a café in the morning, Harbor a harbor at first light. The scene answers your typing and plays its own moment when you solve the puzzle.</p>
+      </div>
+    </section>
+
+    <section class="ab-chapter" data-scene="rail" aria-labelledby="ab-t7">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">7</span>
+        <h2 id="ab-t7">The rail</h2>
+        <p>One thin line runs beside the clue list, with a notch on it. The notch rests beside the active clue and moves to the next one on a spring, with a small overshoot. Drag it to jump from clue to clue.</p>
+        <p>When the list is taller than its space, the notch is also a scroll handle. It takes its colours from the palette of the day, and a smaller second notch marks the clue that crosses the current one.</p>
+      </div>
+    </section>
+
+    <section class="ab-chapter" data-scene="critter" aria-labelledby="ab-t8">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">8</span>
+        <h2 id="ab-t8">An easter egg</h2>
+        <p>Now and then a small character made of glyphs hops out of the grid and looks around. It is always the same little crossword square on two feet, and it dresses for the scene of the day: a Santa hat at Christmas, a sailor cap in the harbor, headphones for Music. It is rare and harmless: it only draws on top of the page, and it never touches your letters, your clock or your result.</p>
+        <p>It does not always come, and it does not always do the same thing. There is more than one way to find it.</p>
+      </div>
+    </section>
+
+    <section class="ab-chapter" data-scene="day" aria-labelledby="ab-t9">
+      <div class="ab-text">
+        <span class="ab-n" aria-hidden="true">9</span>
+        <h2 id="ab-t9">Your data, and the day</h2>
+        <p>There is no account, no login and no tracking. Your letters, times and streak stay in this browser's local storage, and they are gone if you clear the browser data.</p>
+        <p>The date is the date in New York. A new puzzle comes out at midnight there, and later puzzles stay locked until their day. The same date is the same puzzle for everyone.</p>
+        <p>Share copies a result that shows the shape of your solve and no answers.</p>
+        <p><a class="primary btn" href="/">Today's puzzle</a></p>
+      </div>
+    </section>
+
+  </div>
+</main>
+<script type="module" src="/js/about.js"></script>
+</body>
+</html>

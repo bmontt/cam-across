@@ -1,0 +1,102 @@
+{"a":"ACE","t":1,"k":"word","c":["Top card in the deck","Hole in one, to a golfer"],"tags":["sport"]}
+{"a":"ACT","t":1,"k":"word","c":["Part of a play","Stop dithering"],"tags":[]}
+{"a":"ADD","t":1,"k":"word","c":["Do sums","Throw in"],"tags":["mathcs"]}
+{"a":"ADO","t":2,"k":"word","c":["Fuss and bother","It's about nothing, in a Shakespeare title"],"tags":[]}
+{"a":"ADS","t":1,"k":"word","c":["Commercials","Breaks in the action, often"],"tags":[]}
+{"a":"AFT","t":2,"k":"word","c":["Toward the stern","Where the rudder is, directionally"],"tags":[]}
+{"a":"AGE","t":1,"k":"word","c":["Get older","What a tree's rings reveal"],"tags":[]}
+{"a":"AGO","t":1,"k":"word","c":["In the past","Word after long or years"],"tags":[]}
+{"a":"AID","t":1,"k":"word","c":["Help","Relief, of a sort"],"tags":[]}
+{"a":"AIL","t":2,"k":"word","c":["Feel unwell","Trouble"],"tags":[]}
+{"a":"AIM","t":1,"k":"word","c":["Goal","Draw a bead"],"tags":[]}
+{"a":"AIR","t":1,"k":"word","c":["What we breathe","Broadcast"],"tags":[]}
+{"a":"ALE","t":1,"k":"word","c":["Pub pint","Brew that may be brown or amber"],"tags":["food"]}
+{"a":"ALL","t":1,"k":"word","c":["Everything","Apiece, in a tied score"],"tags":[]}
+{"a":"AMP","t":2,"k":"word","c":["Rock concert equipment","Unit of current, for short"],"tags":["music","science"]}
+{"a":"AND","t":1,"k":"word","c":["Plus","Logic gate that needs two true inputs"],"tags":["mathcs"]}
+{"a":"ANT","t":1,"k":"word","c":["Picnic pest","Member of a colony with a queen"],"tags":["science"]}
+{"a":"ANY","t":1,"k":"word","c":["\"___ questions?\"","Even one"],"tags":[]}
+{"a":"APE","t":1,"k":"word","c":["Gorilla or chimp","Mimic"],"tags":[]}
+{"a":"APP","t":1,"k":"word","c":["Phone download","Starter on a menu, briefly"],"tags":["mathcs"]}
+{"a":"APT","t":2,"k":"word","c":["Fitting","Likely (to)"],"tags":[]}
+{"a":"ARC","t":1,"k":"word","c":["Part of a circle","Shape of a story, to a screenwriter"],"tags":["mathcs"]}
+{"a":"ARE","t":1,"k":"word","c":["\"How ___ you?\"","Second-person form of \"to be\""],"tags":[]}
+{"a":"ARK","t":1,"k":"word","c":["Noah's boat","Relic sought by Indiana Jones in a 1981 film"],"tags":["film"]}
+{"a":"ARM","t":1,"k":"word","c":["Limb with an elbow","Pitcher's asset"],"tags":[]}
+{"a":"ART","t":1,"k":"word","c":["Museum display","It may be abstract"],"tags":[]}
+{"a":"ASH","t":1,"k":"word","c":["Fireplace residue","Wood for baseball bats"],"tags":[]}
+{"a":"ASK","t":1,"k":"word","c":["Pose a question","Price sought by a seller"],"tags":[]}
+{"a":"ASP","t":3,"k":"word","c":["Egyptian snake","Cleopatra's undoing, by tradition"],"tags":["world"]}
+{"a":"ATE","t":1,"k":"word","c":["Had dinner","Put away, so to speak"],"tags":["food"]}
+{"a":"AWE","t":1,"k":"word","c":["Reverent amazement","Leave speechless"],"tags":[]}
+{"a":"AXE","t":1,"k":"word","c":["Lumberjack's tool","Guitar, in rock slang"],"tags":["music"]}
+{"a":"AYE","t":2,"k":"word","c":["Yes vote","Sailor's assent"],"tags":[]}
+{"a":"ABS","t":2,"k":"word","c":["Six-pack muscles","Core group?"],"tags":[]}
+{"a":"AHA","t":1,"k":"word","c":["\"Now I get it!\"","Solver's cry at the breakthrough"],"tags":["puzzles"]}
+{"a":"ALP","t":2,"k":"word","c":["Swiss peak","High point of a European ski trip?"],"tags":["world","travel"]}
+{"a":"AWL","t":3,"k":"word","c":["Tool for punching holes in leather","Pointed item on a cobbler's bench"],"tags":[]}
+{"a":"ARF","t":2,"k":"word","c":["Dog's bark","Sandy's word in the comic strip \"Little Orphan Annie\""],"tags":[]}
+{"a":"ASS","t":2,"k":"word","c":["Donkey","Beast whose head Bottom wears in \"A Midsummer Night's Dream\""],"tags":[]}
+{"a":"ALT","t":2,"k":"abbr","c":["Key near Ctrl","Height: Abbr."],"tags":["mathcs"]}
+{"a":"ATM","t":1,"k":"abbr","c":["Cash dispenser, briefly","PIN requester"],"tags":[]}
+{"a":"AVE","t":1,"k":"abbr","c":["St. crosser","Fifth or Madison, in NYC: Abbr."],"tags":[]}
+{"a":"AKA","t":2,"k":"abbr","c":["Alias letters","Rap sheet abbr."],"tags":[]}
+{"a":"APR","t":1,"k":"abbr","c":["Month after Mar.","Loan figure: Abbr."],"tags":[]}
+{"a":"AUG","t":1,"k":"abbr","c":["Month before Sept.","When the Perseid meteor shower peaks: Abbr."],"tags":["science"]}
+{"a":"ABC","t":1,"k":"proper","c":["\"Good Morning America\" network","Jackson 5 hit of 1970"],"tags":["music"]}
+{"a":"AAA","t":2,"k":"abbr","c":["Roadside assistance org.","Minor-league level just below the majors"],"tags":["sport","travel"]}
+{"a":"ALI","t":1,"k":"proper","c":["Boxer Muhammad","\"The Greatest\" of the ring"],"tags":["sport"]}
+{"a":"AMY","t":2,"k":"proper","c":["Singer Winehouse","Poehler of \"Parks and Recreation\""],"tags":["music","film"]}
+{"a":"ANN","t":2,"k":"proper","c":["Cape ___, Massachusetts","Patchett who wrote \"Bel Canto\""],"tags":[]}
+{"a":"ABE","t":1,"k":"proper","c":["Lincoln, familiarly","Face on a five, informally"],"tags":[]}
+{"a":"ADA","t":3,"k":"proper","c":["Lovelace of early computing","Programming language named for Lord Byron's daughter"],"tags":["mathcs"]}
+{"a":"ANA","t":3,"k":"proper","c":["Santa ___, California","Actress de Armas"],"tags":["film"]}
+{"a":"AVA","t":3,"k":"proper","c":["Director DuVernay","Gardner of old Hollywood"],"tags":["film"]}
+{"a":"AMI","t":3,"k":"foreign","c":["Friend, in French","Pal of Pierre"],"tags":["world"]}
+{"a":"ALA","t":3,"k":"junk","c":["Pie ___ mode","In the style of"],"tags":["food"]}
+{"a":"ANI","t":4,"k":"junk","c":["Singer DiFranco","Black cuckoo of the tropics"],"tags":["music"]}
+{"a":"BAD","t":1,"k":"word","c":["Not good","Spoiled, as milk"],"tags":[]}
+{"a":"BAG","t":1,"k":"word","c":["Grocery sack","Capture, as game"],"tags":[]}
+{"a":"BAH","t":2,"k":"word","c":["Scrooge's cry","\"Humbug!\" preceder"],"tags":[]}
+{"a":"BAN","t":1,"k":"word","c":["Prohibit","Embargo, e.g."],"tags":[]}
+{"a":"BAR","t":1,"k":"word","c":["Place for a pint","Measure, in music"],"tags":["music"]}
+{"a":"BAT","t":1,"k":"word","c":["Baseball club","Mammal that navigates by echolocation"],"tags":["sport","science"]}
+{"a":"BAY","t":1,"k":"word","c":["Inlet","Reddish-brown horse"],"tags":[]}
+{"a":"BED","t":1,"k":"word","c":["Place to sleep","Garden plot"],"tags":[]}
+{"a":"BEE","t":1,"k":"word","c":["Honey maker","Spelling contest"],"tags":["puzzles"]}
+{"a":"BEG","t":1,"k":"word","c":["Plead","Sit up for a treat, maybe"],"tags":[]}
+{"a":"BET","t":1,"k":"word","c":["Wager","Something placed at a track"],"tags":[]}
+{"a":"BIB","t":2,"k":"word","c":["Baby's mealtime garment","Top part of overalls"],"tags":[]}
+{"a":"BID","t":1,"k":"word","c":["Auction offer","One spade, at the bridge table"],"tags":["puzzles"]}
+{"a":"BIG","t":1,"k":"word","c":["Large","1988 Tom Hanks film"],"tags":["film"]}
+{"a":"BIN","t":1,"k":"word","c":["Storage container","Histogram division"],"tags":["mathcs"]}
+{"a":"BIT","t":1,"k":"word","c":["Tiny amount","A zero or a one, in computing"],"tags":["mathcs"]}
+{"a":"BOA","t":2,"k":"word","c":["Feathery scarf","Squeezer in the rainforest"],"tags":[]}
+{"a":"BOB","t":1,"k":"word","c":["Short haircut","Move up and down on the water"],"tags":[]}
+{"a":"BOG","t":2,"k":"word","c":["Swampy ground","Where cranberries grow"],"tags":["food"]}
+{"a":"BOO","t":1,"k":"word","c":["Ghost's shout","Express displeasure from the stands"],"tags":["sport"]}
+{"a":"BOP","t":3,"k":"word","c":["Hit lightly","Jazz style of Dizzy Gillespie, for short"],"tags":["music"]}
+{"a":"BOW","t":1,"k":"word","c":["Archer's weapon","Front of a ship"],"tags":[]}
+{"a":"BOX","t":1,"k":"word","c":["Cardboard container","Spar in a ring"],"tags":["sport"]}
+{"a":"BOY","t":1,"k":"word","c":["Young lad","\"Oh ___!\""],"tags":[]}
+{"a":"BRA","t":2,"k":"word","c":["Bikini top","Support under a blouse"],"tags":[]}
+{"a":"BUD","t":1,"k":"word","c":["Flower-to-be","Pal"],"tags":[]}
+{"a":"BUG","t":1,"k":"word","c":["Insect","Programmer's headache"],"tags":["mathcs"]}
+{"a":"BUN","t":1,"k":"word","c":["Hamburger roll","Hairdo for a ballerina"],"tags":["food"]}
+{"a":"BUS","t":1,"k":"word","c":["School vehicle","Clear tables in a restaurant"],"tags":[]}
+{"a":"BUT","t":1,"k":"word","c":["However","Objection's opener"],"tags":[]}
+{"a":"BUY","t":1,"k":"word","c":["Purchase","Believe, informally"],"tags":[]}
+{"a":"BYE","t":1,"k":"word","c":["\"So long!\"","Free pass to the next round of a tournament"],"tags":["sport"]}
+{"a":"BAA","t":2,"k":"word","c":["Sheep's sound","Lamb's line?"],"tags":[]}
+{"a":"BIO","t":2,"k":"word","c":["Life story, briefly","Science class with dissections, for short"],"tags":["science"]}
+{"a":"BRO","t":2,"k":"word","c":["Sis's sibling","Dude"],"tags":[]}
+{"a":"BOT","t":2,"k":"word","c":["Automated program, for short","Spam account, perhaps"],"tags":["mathcs"]}
+{"a":"BAM","t":2,"k":"word","c":["Sound of a sudden impact","Emeril's exclamation"],"tags":["food"]}
+{"a":"BIZ","t":3,"k":"word","c":["Show ___","Trade, slangily"],"tags":[]}
+{"a":"BEN","t":1,"k":"proper","c":["Big ___ (London landmark)","Franklin on the $100 bill, familiarly"],"tags":["world"]}
+{"a":"BMW","t":2,"k":"proper","c":["German luxury car","Maker of the 3 Series"],"tags":[]}
+{"a":"BBC","t":2,"k":"abbr","c":["British TV network, for short","\"Doctor Who\" airer"],"tags":["world"]}
+{"a":"BBQ","t":1,"k":"abbr","c":["Cookout, briefly","Ribs style, for short"],"tags":["food"]}
+{"a":"BTW","t":2,"k":"abbr","c":["\"Incidentally,\" in a text","Texter's aside"],"tags":[]}
+{"a":"BLT","t":1,"k":"abbr","c":["Sandwich with bacon, for short","Deli order named for its three fillings, briefly"],"tags":["food"]}
+{"a":"BFF","t":2,"k":"abbr","c":["Closest pal, in texts","Tight bud, briefly"],"tags":[]}

@@ -1,0 +1,147 @@
+{"a": "DANCERS", "t": 1, "k": "word", "c": ["Ballet company members", "Rockettes, for example"], "tags": ["music"]}
+{"a": "DATASET", "t": 3, "k": "word", "c": ["Collection of records for analysis", "Training material for a machine learning model"], "tags": ["mathcs"]}
+{"a": "DAZZLED", "t": 3, "k": "word", "c": ["Blinded by brilliance", "Wowed"], "tags": []}
+{"a": "DEADAIR", "t": 4, "k": "phrase", "c": ["Unintended silence on the radio", "Broadcaster's dreaded gap"], "tags": []}
+{"a": "DEADEND", "t": 2, "k": "phrase", "c": ["Street with no outlet", "Fruitless line of inquiry"], "tags": ["travel"]}
+{"a": "DEADSEA", "t": 3, "k": "proper", "c": ["Very salty lake between Israel and Jordan", "Body of water whose shore is the lowest land on Earth"], "tags": ["world", "travel"]}
+{"a": "DEALERS", "t": 2, "k": "word", "c": ["Blackjack card distributors", "Car lot businesses"], "tags": ["puzzles"]}
+{"a": "DEAREST", "t": 2, "k": "word", "c": ["Most beloved", "Affectionate letter opener"], "tags": []}
+{"a": "DEBATED", "t": 2, "k": "word", "c": ["Argued formally", "Went back and forth on"], "tags": []}
+{"a": "DEBATER", "t": 3, "k": "word", "c": ["One arguing the affirmative or the negative", "Lincoln or Douglas, in 1858"], "tags": ["world"]}
+{"a": "DEBRIEF", "t": 3, "k": "word", "c": ["Question after a mission", "Meeting to review how things went"], "tags": []}
+{"a": "DECADES", "t": 1, "k": "word", "c": ["Ten-year spans", "The Sixties and the Nineties"], "tags": []}
+{"a": "DECIBEL", "t": 3, "k": "word", "c": ["Unit of loudness", "One-tenth of a unit named for Alexander Graham Bell"], "tags": ["science", "music"]}
+{"a": "DECIMAL", "t": 2, "k": "word", "c": ["Kind of point in 3.14", "Base-ten"], "tags": ["mathcs"]}
+{"a": "DECLARE", "t": 2, "k": "word", "c": ["State firmly", "Introduce, as a variable"], "tags": ["mathcs"]}
+{"a": "DECODED", "t": 2, "k": "word", "c": ["Cracked, as a secret message", "Translated from cipher"], "tags": ["puzzles"]}
+{"a": "DEEPEND", "t": 3, "k": "phrase", "c": ["Part of a pool with a diving board", "What one goes off when losing it"], "tags": []}
+{"a": "DEFAULT", "t": 2, "k": "word", "c": ["Preset option", "Fail to repay a loan"], "tags": ["mathcs"]}
+{"a": "DEGREES", "t": 1, "k": "word", "c": ["Thermometer units", "There are 180 of them in a triangle"], "tags": ["mathcs"]}
+{"a": "DELAYED", "t": 1, "k": "word", "c": ["Running late, as a flight", "Held up"], "tags": ["travel"]}
+{"a": "DELETED", "t": 1, "k": "word", "c": ["Erased", "Like scenes found in the bonus features"], "tags": ["film"]}
+{"a": "DELIGHT", "t": 2, "k": "word", "c": ["Great pleasure", "Turkish ___ (rosewater candy)"], "tags": ["food"]}
+{"a": "DELIVER", "t": 1, "k": "word", "c": ["Bring to the door, as a pizza", "Come through"], "tags": []}
+{"a": "DENMARK", "t": 2, "k": "proper", "c": ["Country whose capital is Copenhagen", "Setting of \"Hamlet\""], "tags": ["world", "travel"]}
+{"a": "DENOTES", "t": 3, "k": "word", "c": ["Stands for", "Signifies"], "tags": []}
+{"a": "DENSITY", "t": 2, "k": "word", "c": ["Mass divided by volume", "Population ___"], "tags": ["science"]}
+{"a": "DENTIST", "t": 1, "k": "word", "c": ["Tooth doctor", "Professional with a drill and a chair"], "tags": []}
+{"a": "DEPOSIT", "t": 2, "k": "word", "c": ["Put into a bank account", "Layer of ore"], "tags": []}
+{"a": "DERIDES", "t": 4, "k": "word", "c": ["Mocks", "Pours scorn on"], "tags": []}
+{"a": "DERIVED", "t": 3, "k": "word", "c": ["Obtained from a source", "Like SI units such as the newton and the joule"], "tags": ["mathcs"]}
+{"a": "DESERTS", "t": 2, "k": "word", "c": ["Sahara and Mojave", "Abandons"], "tags": ["world"]}
+{"a": "DESIRES", "t": 2, "k": "word", "c": ["Wants", "Heart's longings"], "tags": []}
+{"a": "DESKTOP", "t": 2, "k": "word", "c": ["Computer that is not a laptop", "Screen full of icons"], "tags": ["mathcs"]}
+{"a": "DESSERT", "t": 1, "k": "word", "c": ["Final course", "Pie or cake"], "tags": ["food"]}
+{"a": "DESTINY", "t": 2, "k": "word", "c": ["Fate", "What is written in the stars"], "tags": []}
+{"a": "DETAILS", "t": 1, "k": "word", "c": ["Fine points", "Where the devil is, proverbially"], "tags": []}
+{"a": "DETESTS", "t": 3, "k": "word", "c": ["Hates", "Cannot stand"], "tags": []}
+{"a": "DETOURS", "t": 2, "k": "word", "c": ["Roundabout routes", "Results of road closures"], "tags": ["travel"]}
+{"a": "DETROIT", "t": 1, "k": "proper", "c": ["Motor City", "Birthplace of Motown Records"], "tags": ["world", "music"]}
+{"a": "DEVELOP", "t": 2, "k": "word", "c": ["Grow and mature", "Write software"], "tags": ["mathcs"]}
+{"a": "DIAGRAM", "t": 2, "k": "word", "c": ["Explanatory drawing", "Venn creation"], "tags": ["mathcs"]}
+{"a": "DIAMOND", "t": 1, "k": "word", "c": ["Engagement ring gem", "Baseball infield"], "tags": ["sport", "science"]}
+{"a": "DIETERS", "t": 3, "k": "word", "c": ["People counting calories", "They may skip the bread basket"], "tags": ["food"]}
+{"a": "DIGITAL", "t": 2, "k": "word", "c": ["Not analog", "Like a clock without hands"], "tags": ["mathcs"]}
+{"a": "DILATED", "t": 3, "k": "word", "c": ["Widened, as pupils", "Scaled up or down from a center point, in geometry"], "tags": ["mathcs", "science"]}
+{"a": "DILEMMA", "t": 3, "k": "word", "c": ["Tough choice between two options", "Prisoner's ___ (game theory classic)"], "tags": ["mathcs"]}
+{"a": "DINEOUT", "t": 3, "k": "phrase", "c": ["Eat at a restaurant", "Skip cooking, in a way"], "tags": ["food"]}
+{"a": "DINETTE", "t": 4, "k": "word", "c": ["Small eating area off a kitchen", "Kind of set with a table and chairs"], "tags": []}
+{"a": "DIORAMA", "t": 3, "k": "word", "c": ["Three-dimensional scene in a shoebox", "Natural history museum display"], "tags": []}
+{"a": "DIPLOMA", "t": 2, "k": "word", "c": ["Graduation document", "Sheepskin"], "tags": []}
+{"a": "DISCARD", "t": 2, "k": "word", "c": ["Throw away", "Card laid face up to end a rummy turn"], "tags": ["puzzles"]}
+{"a": "DISPLAY", "t": 1, "k": "word", "c": ["Show", "Monitor"], "tags": ["mathcs"]}
+{"a": "DISTANT", "t": 2, "k": "word", "c": ["Far away", "Emotionally cool"], "tags": []}
+{"a": "DIVERSE", "t": 2, "k": "word", "c": ["Varied", "Like a rainforest's wildlife"], "tags": []}
+{"a": "DIVIDED", "t": 1, "k": "word", "c": ["Split", "Like a highway with a median"], "tags": ["mathcs"]}
+{"a": "DOLPHIN", "t": 1, "k": "word", "c": ["Intelligent marine mammal", "Miami football player"], "tags": ["science", "sport"]}
+{"a": "DOODLES", "t": 2, "k": "word", "c": ["Margin scribbles", "Special Google logos"], "tags": []}
+{"a": "DOORMAT", "t": 2, "k": "word", "c": ["Place to wipe your shoes", "Pushover"], "tags": []}
+{"a": "DORMANT", "t": 3, "k": "word", "c": ["Inactive, as a volcano", "Asleep for the winter"], "tags": ["science"]}
+{"a": "DOUBLES", "t": 2, "k": "word", "c": ["Two-base hits", "Tennis for four"], "tags": ["sport"]}
+{"a": "DRAGONS", "t": 1, "k": "word", "c": ["Fire-breathing beasts", "Daenerys Targaryen's trio"], "tags": ["film"]}
+{"a": "DRAWERS", "t": 2, "k": "word", "c": ["Parts of a dresser", "Sliding compartments"], "tags": []}
+{"a": "DREAMER", "t": 2, "k": "word", "c": ["Idealist with big plans", "What John Lennon calls himself in \"Imagine\""], "tags": ["music"]}
+{"a": "DRESSER", "t": 2, "k": "word", "c": ["Bedroom chest for clothes", "Backstage wardrobe assistant"], "tags": []}
+{"a": "DRIZZLE", "t": 2, "k": "word", "c": ["Light rain", "Pour in a thin stream, as olive oil"], "tags": ["food", "science"]}
+{"a": "DRSEUSS", "t": 2, "k": "proper", "c": ["\"Green Eggs and Ham\" author", "Pen name of Theodor Geisel"], "tags": []}
+{"a": "DRYRUNS", "t": 3, "k": "phrase", "c": ["Practice sessions", "Rehearsals without the real thing"], "tags": []}
+{"a": "DUCHESS", "t": 3, "k": "word", "c": ["Title for Meghan Markle, of Sussex", "Baby-nursing character in \"Alice's Adventures in Wonderland\""], "tags": []}
+{"a": "DURABLE", "t": 2, "k": "word", "c": ["Built to last", "Like goods such as washers and cars"], "tags": []}
+{"a": "DYNASTY", "t": 2, "k": "word", "c": ["Ming or Tang", "Team that wins title after title"], "tags": ["world", "sport"]}
+{"a": "EARDRUM", "t": 2, "k": "word", "c": ["Membrane that vibrates with sound", "Tympanum"], "tags": ["science"]}
+{"a": "EARLIER", "t": 1, "k": "word", "c": ["Before now", "Higher up on the page"], "tags": []}
+{"a": "EARLOBE", "t": 2, "k": "word", "c": ["Common spot for a piercing", "Stud site"], "tags": []}
+{"a": "EARNEST", "t": 2, "k": "word", "c": ["Sincere", "\"The Importance of Being ___\""], "tags": []}
+{"a": "EARRING", "t": 1, "k": "word", "c": ["Hoop or stud", "Jewelry in a Vermeer title"], "tags": []}
+{"a": "EARSHOT", "t": 3, "k": "word", "c": ["Hearing range", "Within ___ (close enough to listen)"], "tags": []}
+{"a": "EASESIN", "t": 3, "k": "phrase", "c": ["Enters gradually", "Parks carefully"], "tags": []}
+{"a": "EASIEST", "t": 1, "k": "word", "c": ["Least difficult", "Like a Monday crossword, among the week's"], "tags": ["puzzles"]}
+{"a": "EASTERN", "t": 1, "k": "word", "c": ["Like Maine and Florida, among U.S. states", "___ Standard Time"], "tags": ["world"]}
+{"a": "EATSOUT", "t": 2, "k": "phrase", "c": ["Goes to a restaurant", "Leaves the dishes to someone else, say"], "tags": ["food"]}
+{"a": "ECLIPSE", "t": 2, "k": "word", "c": ["Event when the moon blocks the sun", "Outshine"], "tags": ["science"]}
+{"a": "ECOLOGY", "t": 3, "k": "word", "c": ["Study of organisms and their environments", "Science of food webs"], "tags": ["science"]}
+{"a": "ECONOMY", "t": 2, "k": "word", "c": ["Coach class", "System of production and trade"], "tags": ["travel"]}
+{"a": "EDITION", "t": 2, "k": "word", "c": ["Version of a published book", "First ___ (collector's prize)"], "tags": []}
+{"a": "EDITORS", "t": 2, "k": "word", "c": ["Newspaper bosses", "Vim and Emacs"], "tags": ["mathcs", "puzzles"]}
+{"a": "EDUCATE", "t": 2, "k": "word", "c": ["Teach", "Bring up to speed"], "tags": []}
+{"a": "EGGROLL", "t": 2, "k": "phrase", "c": ["Crispy fried Chinese restaurant appetizer", "White House lawn event at Easter"], "tags": ["food"]}
+{"a": "EGOTIST", "t": 3, "k": "word", "c": ["Self-centered sort", "One whose favorite subject is \"me\""], "tags": []}
+{"a": "ELAPSED", "t": 3, "k": "word", "c": ["Went by, as time", "Ticked away"], "tags": []}
+{"a": "ELASTIC", "t": 2, "k": "word", "c": ["Stretchy", "Waistband material"], "tags": ["science"]}
+{"a": "ELATION", "t": 3, "k": "word", "c": ["Great joy", "Feeling after a personal best"], "tags": []}
+{"a": "ELEANOR", "t": 2, "k": "proper", "c": ["First lady Roosevelt", "\"___ Rigby\""], "tags": ["world", "music"]}
+{"a": "ELECTED", "t": 1, "k": "word", "c": ["Voted into office", "Chose"], "tags": []}
+{"a": "ELEGANT", "t": 2, "k": "word", "c": ["Graceful and stylish", "Like a short, clever proof"], "tags": ["mathcs"]}
+{"a": "ELEMENT", "t": 1, "k": "word", "c": ["Hydrogen or helium", "Member of a set"], "tags": ["science", "mathcs"]}
+{"a": "ELEVATE", "t": 2, "k": "word", "c": ["Raise up", "Promote"], "tags": []}
+{"a": "ELLIPSE", "t": 3, "k": "word", "c": ["Oval shape", "Curve with two foci"], "tags": ["mathcs"]}
+{"a": "EMAILED", "t": 2, "k": "word", "c": ["Sent a message from an inbox", "Contacted with an attachment, perhaps"], "tags": ["mathcs"]}
+{"a": "EMANATE", "t": 4, "k": "word", "c": ["Flow out from a source", "Radiate"], "tags": []}
+{"a": "EMERALD", "t": 2, "k": "word", "c": ["Green gem", "May birthstone"], "tags": ["science"]}
+{"a": "EMOTION", "t": 1, "k": "word", "c": ["Joy or anger", "Feeling"], "tags": []}
+{"a": "EMPEROR", "t": 2, "k": "word", "c": ["Ruler such as Augustus", "Largest penguin species"], "tags": ["world", "science"]}
+{"a": "EMPIRES", "t": 2, "k": "word", "c": ["Roman and Ottoman realms", "Vast domains"], "tags": ["world"]}
+{"a": "ENACTED", "t": 3, "k": "word", "c": ["Passed into law", "Performed on stage"], "tags": []}
+{"a": "ENCORES", "t": 2, "k": "word", "c": ["Extra songs after the applause", "Curtain call performances"], "tags": ["music"]}
+{"a": "ENDLESS", "t": 2, "k": "word", "c": ["Going on forever", "Like a loop with no exit condition"], "tags": ["mathcs"]}
+{"a": "ENDZONE", "t": 2, "k": "phrase", "c": ["Where a touchdown is scored", "Area beyond the goal line"], "tags": ["sport"]}
+{"a": "ENGINES", "t": 1, "k": "word", "c": ["Car motors", "Search tools such as Google and Bing"], "tags": ["mathcs"]}
+{"a": "ENGLISH", "t": 1, "k": "proper", "c": ["Language of Shakespeare", "Spin on a cue ball"], "tags": ["world"]}
+{"a": "ENLISTS", "t": 3, "k": "word", "c": ["Joins the army", "Signs up"], "tags": []}
+{"a": "ENRAGED", "t": 3, "k": "word", "c": ["Made furious", "Seeing red"], "tags": []}
+{"a": "ENTERED", "t": 1, "k": "word", "c": ["Came in", "Typed in, as an answer"], "tags": ["puzzles"]}
+{"a": "ENTICES", "t": 3, "k": "word", "c": ["Tempts", "Lures in"], "tags": []}
+{"a": "ENTRANT", "t": 3, "k": "word", "c": ["Contest participant", "One of hundreds at a crossword tournament"], "tags": ["puzzles"]}
+{"a": "ENTREES", "t": 2, "k": "word", "c": ["Main courses", "Menu section after appetizers"], "tags": ["food"]}
+{"a": "ENZYMES", "t": 3, "k": "word", "c": ["Biological catalysts", "Lactase and amylase"], "tags": ["science"]}
+{"a": "EPISODE", "t": 1, "k": "word", "c": ["Single installment of a TV series", "Pilot, for one"], "tags": ["film"]}
+{"a": "EPITOME", "t": 4, "k": "word", "c": ["Perfect example", "Embodiment"], "tags": []}
+{"a": "EPSILON", "t": 3, "k": "word", "c": ["Fifth letter of the Greek alphabet", "Arbitrarily small positive quantity, in analysis"], "tags": ["mathcs", "world"]}
+{"a": "EQUATOR", "t": 1, "k": "word", "c": ["Line at zero degrees latitude", "It crosses Ecuador, Kenya and Indonesia"], "tags": ["world"]}
+{"a": "EQUINOX", "t": 3, "k": "word", "c": ["First day of spring or fall", "Time when day and night are about the same length"], "tags": ["science"]}
+{"a": "ERASERS", "t": 1, "k": "word", "c": ["Pencil ends", "Pink rubber rectangles in a school supply kit"], "tags": ["puzzles"]}
+{"a": "ERITREA", "t": 4, "k": "proper", "c": ["Red Sea nation whose capital is Asmara", "Country that became independent from Ethiopia in 1993"], "tags": ["world"]}
+{"a": "ERODING", "t": 3, "k": "word", "c": ["Wearing away, as a shoreline", "Slowly being washed off"], "tags": ["science"]}
+{"a": "EROSION", "t": 2, "k": "word", "c": ["Gradual wearing away of soil or rock", "Canyon-carving process"], "tags": ["science"]}
+{"a": "ERRANDS", "t": 2, "k": "word", "c": ["Short trips to the bank or post office", "Things to run on a Saturday"], "tags": []}
+{"a": "ERUDITE", "t": 4, "k": "word", "c": ["Learned", "Well-read and scholarly"], "tags": []}
+{"a": "ESCAPED", "t": 1, "k": "word", "c": ["Got away", "Preceded by a backslash, as a special character"], "tags": ["mathcs"]}
+{"a": "ESSENCE", "t": 3, "k": "word", "c": ["Basic nature", "Time is of the ___"], "tags": []}
+{"a": "ESTATES", "t": 2, "k": "word", "c": ["Grand properties", "What executors handle"], "tags": []}
+{"a": "ESTONIA", "t": 3, "k": "proper", "c": ["Country whose capital is Tallinn", "Northernmost of the three Baltic states"], "tags": ["world", "travel"]}
+{"a": "ETAILER", "t": 4, "k": "junk", "c": ["Online merchant", "Seller without a storefront"], "tags": ["mathcs"]}
+{"a": "ETCHING", "t": 3, "k": "word", "c": ["Print made from an acid-cut plate", "Rembrandt work"], "tags": []}
+{"a": "ETERNAL", "t": 2, "k": "word", "c": ["Everlasting", "Rome is called the ___ City"], "tags": ["world"]}
+{"a": "EVASIVE", "t": 3, "k": "word", "c": ["Dodging the question", "Kind of maneuvers taken by a pilot"], "tags": []}
+{"a": "EVENING", "t": 1, "k": "word", "c": ["Time after sunset", "Leveling"], "tags": []}
+{"a": "EXAMPLE", "t": 1, "k": "word", "c": ["Illustrative case", "For ___ (\"say\")"], "tags": []}
+{"a": "EXCERPT", "t": 3, "k": "word", "c": ["Passage taken from a longer work", "Short selection on a book jacket"], "tags": []}
+{"a": "EXHIBIT", "t": 2, "k": "word", "c": ["Museum display", "Courtroom item labeled A or B"], "tags": []}
+{"a": "EXPANSE", "t": 3, "k": "word", "c": ["Wide open area", "Vast stretch of sea or sky"], "tags": []}
+{"a": "EXPIRES", "t": 2, "k": "word", "c": ["Runs out, as a coupon", "Is no longer valid"], "tags": []}
+{"a": "EXPLORE", "t": 1, "k": "word", "c": ["Travel through to learn about", "Poke around"], "tags": ["travel"]}
+{"a": "EXPRESS", "t": 1, "k": "word", "c": ["Fast train with few stops", "Put into words"], "tags": ["travel"]}
+{"a": "EXTENDS", "t": 2, "k": "word", "c": ["Stretches out", "Java keyword for inheritance"], "tags": ["mathcs"]}
+{"a": "EXTREME", "t": 2, "k": "word", "c": ["Far from moderate", "Like skateboarding and BMX at the X Games"], "tags": ["sport"]}
+{"a": "EYEBROW", "t": 2, "k": "word", "c": ["Facial arch that may be plucked", "It may be raised in surprise"], "tags": []}
+{"a": "EYELASH", "t": 2, "k": "word", "c": ["Hair on the lid", "Thing to wish on, some say"], "tags": []}

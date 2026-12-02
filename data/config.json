@@ -1,0 +1,6 @@
+{
+  "launch": "2026-12-25",
+  "days": 365,
+  "bankVersion": "cam-bank-v1",
+  "timezone": "America/New_York"
+}

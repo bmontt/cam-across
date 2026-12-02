@@ -1,0 +1,111 @@
+{"a":"VAGUE","t":1,"k":"word","c":["Not clear","Hazy on the details"],"tags":[]}
+{"a":"VALET","t":2,"k":"word","c":["Parking attendant","Jeeves, to Bertie Wooster"],"tags":[]}
+{"a":"VALID","t":1,"k":"word","c":["Legally acceptable","Like an argument whose conclusion follows from its premises"],"tags":["mathcs"]}
+{"a":"VALOR","t":2,"k":"word","c":["Bravery in battle","Medal-worthy quality"],"tags":[]}
+{"a":"VALUE","t":1,"k":"word","c":["Worth","Key's partner in a dictionary entry, to a programmer"],"tags":["mathcs"]}
+{"a":"VALVE","t":2,"k":"word","c":["Flow controller in a pipe","One of three on a standard trumpet"],"tags":["music"]}
+{"a":"VANES","t":3,"k":"word","c":["Rooftop wind indicators","Turbine blades"],"tags":["science"]}
+{"a":"VAPOR","t":2,"k":"word","c":["Steam, e.g.","What a jet's trail is made of"],"tags":["science"]}
+{"a":"VASES","t":1,"k":"word","c":["Flower holders","Prized Ming dynasty porcelain pieces"],"tags":[]}
+{"a":"VAULT","t":1,"k":"word","c":["Bank's secure room","Gymnastics event with a runway"],"tags":["sport"]}
+{"a":"VEERS","t":2,"k":"word","c":["Swerves","Goes off on a tangent"],"tags":[]}
+{"a":"VEGAN","t":1,"k":"word","c":["Avoiding all animal products","Like oat milk"],"tags":["food"]}
+{"a":"VEILS","t":2,"k":"word","c":["Bridal face coverings","Conceals"],"tags":[]}
+{"a":"VEINS","t":1,"k":"word","c":["Blood vessels to the heart","Streaks in marble"],"tags":["science"]}
+{"a":"VENOM","t":2,"k":"word","c":["Snake's poison","Spite"],"tags":["science"]}
+{"a":"VENTS","t":1,"k":"word","c":["Air duct openings","Lets off steam"],"tags":[]}
+{"a":"VENUE","t":2,"k":"word","c":["Concert location","Thing changed by some court motions"],"tags":["music"]}
+{"a":"VENUS","t":1,"k":"proper","c":["Second planet from the sun","Tennis great Williams"],"tags":["science","sport"]}
+{"a":"VERBS","t":1,"k":"word","c":["Action words","They get conjugated"],"tags":["puzzles"]}
+{"a":"VERDI","t":2,"k":"proper","c":["'Aida' composer","Composer of 'Rigoletto' and 'Otello'"],"tags":["music"]}
+{"a":"VERGE","t":2,"k":"word","c":["Brink","Border (on)"],"tags":[]}
+{"a":"VERSE","t":1,"k":"word","c":["Part of a song before the chorus","Poetry"],"tags":["music"]}
+{"a":"VERVE","t":3,"k":"word","c":["Enthusiasm and energy","Jazz record label founded by Norman Granz"],"tags":["music"]}
+{"a":"VESTS","t":2,"k":"word","c":["Sleeveless garments","Becomes fully owned, as stock options"],"tags":[]}
+{"a":"VEXED","t":3,"k":"word","c":["Annoyed","Much-debated, as a question"],"tags":[]}
+{"a":"VIALS","t":2,"k":"word","c":["Small glass containers","Lab sample holders"],"tags":["science"]}
+{"a":"VIBES","t":2,"k":"word","c":["Good or bad feelings, informally","Mallet instrument in a jazz combo, for short"],"tags":["music"]}
+{"a":"VICES","t":2,"k":"word","c":["Virtues' opposites","Habits one resolves to quit"],"tags":[]}
+{"a":"VIDEO","t":1,"k":"word","c":["YouTube upload","Kind of call with cameras on"],"tags":["film"]}
+{"a":"VIEWS","t":1,"k":"word","c":["Opinions","YouTube tally"],"tags":[]}
+{"a":"VIGIL","t":3,"k":"word","c":["Overnight watch","Candlelit gathering"],"tags":[]}
+{"a":"VIGOR","t":2,"k":"word","c":["Energy and strength","Vim's partner"],"tags":[]}
+{"a":"VILLA","t":2,"k":"word","c":["Italian country house","Aston ___ (English soccer club)"],"tags":["travel","sport"]}
+{"a":"VINES","t":1,"k":"word","c":["Climbing plants","Tarzan's swings"],"tags":["science"]}
+{"a":"VINYL","t":2,"k":"word","c":["Record material","LPs, collectively"],"tags":["music"]}
+{"a":"VIOLA","t":2,"k":"word","c":["Instrument slightly larger than a violin","Heroine of 'Twelfth Night'"],"tags":["music"]}
+{"a":"VIPER","t":2,"k":"word","c":["Venomous snake","Dodge sports car"],"tags":["science"]}
+{"a":"VIRAL","t":1,"k":"word","c":["Spreading fast online","Like a meme at its peak"],"tags":[]}
+{"a":"VISAS","t":2,"k":"word","c":["Entry documents for travelers","Cards that aren't Amex or Mastercard"],"tags":["travel"]}
+{"a":"VISIT","t":1,"k":"word","c":["Go see","Doctor's appointment, to an insurer"],"tags":["travel"]}
+{"a":"VISOR","t":2,"k":"word","c":["Sun-blocking flap in a car","Brimmed headwear with no top"],"tags":[]}
+{"a":"VISTA","t":2,"k":"word","c":["Scenic view","Windows version released in 2007"],"tags":["travel","mathcs"]}
+{"a":"VITAL","t":1,"k":"word","c":["Essential","Kind of sign checked by a nurse"],"tags":["science"]}
+{"a":"VIVID","t":2,"k":"word","c":["Bright and intense","Like dreams you remember"],"tags":[]}
+{"a":"VIXEN","t":2,"k":"word","c":["Female fox","One of Santa's reindeer"],"tags":[]}
+{"a":"VOCAL","t":1,"k":"word","c":["Outspoken","Singer's track in a mix"],"tags":["music"]}
+{"a":"VOGUE","t":2,"k":"word","c":["Popular fashion","Madonna No. 1 hit of 1990"],"tags":["music"]}
+{"a":"VOICE","t":1,"k":"word","c":["Singer's instrument","Active or passive, in grammar"],"tags":["music"]}
+{"a":"VOIDS","t":2,"k":"word","c":["Empty spaces","Cancels, as a check"],"tags":[]}
+{"a":"VOILA","t":2,"k":"foreign","c":["'Ta-da!,' in French","Magician's cry borrowed from Paris"],"tags":["world"]}
+{"a":"VOLTS","t":2,"k":"word","c":["Units of electric potential","Joules per coulomb"],"tags":["science"]}
+{"a":"VOLVO","t":2,"k":"proper","c":["Swedish automaker","Car brand whose name is Latin for 'I roll'"],"tags":["world"]}
+{"a":"VOTED","t":1,"k":"word","c":["Cast a ballot","Pulled a lever, once"],"tags":[]}
+{"a":"VOTER","t":1,"k":"word","c":["Ballot caster","One getting a sticker on Election Day"],"tags":[]}
+{"a":"VOTES","t":1,"k":"word","c":["Ballots","Yeas and nays"],"tags":[]}
+{"a":"VOUCH","t":3,"k":"word","c":["Attest (for)","Put one's own reputation behind someone, with 'for'"],"tags":[]}
+{"a":"VOWED","t":2,"k":"word","c":["Promised solemnly","Said 'I do,' say"],"tags":[]}
+{"a":"VOWEL","t":1,"k":"word","c":["A, E, I, O or U","Purchase on 'Wheel of Fortune'"],"tags":["puzzles"]}
+{"a":"VYING","t":3,"k":"word","c":["Competing","In contention (for)"],"tags":["sport"]}
+{"a":"XAXIS","t":2,"k":"phrase","c":["Horizontal line on a graph","Where y equals zero"],"tags":["mathcs"]}
+{"a":"XENON","t":3,"k":"word","c":["Noble gas used in headlights","Element 54"],"tags":["science"]}
+{"a":"XEROX","t":2,"k":"proper","c":["Photocopier giant","Company whose PARC lab pioneered the graphical interface"],"tags":["mathcs"]}
+{"a":"XRAYS","t":2,"k":"word","c":["Dentist's images","Wilhelm Roentgen's 1895 discovery"],"tags":["science"]}
+{"a":"XYLEM","t":4,"k":"word","c":["Plant tissue that carries water upward","Phloem's partner"],"tags":["science"]}
+{"a":"YACHT","t":1,"k":"word","c":["Luxury boat","America's Cup entrant"],"tags":["sport","travel"]}
+{"a":"YAHOO","t":2,"k":"proper","c":["Early web portal with an exclamation point","Brute in 'Gulliver's Travels'"],"tags":["mathcs"]}
+{"a":"YALIE","t":3,"k":"proper","c":["New Haven student","Certain Bulldog"],"tags":[]}
+{"a":"YAPPY","t":3,"k":"word","c":["Barking a lot, like a small dog","Chattering nonstop"],"tags":[]}
+{"a":"YARDS","t":1,"k":"word","c":["Football field units","Three-foot lengths"],"tags":["sport"]}
+{"a":"YARNS","t":2,"k":"word","c":["Knitting supplies","Tall tales"],"tags":[]}
+{"a":"YAWNS","t":1,"k":"word","c":["Signs of sleepiness","Total bores"],"tags":[]}
+{"a":"YEARN","t":2,"k":"word","c":["Long (for)","Pine"],"tags":[]}
+{"a":"YEARS","t":1,"k":"word","c":["Decade's ten","What candles on a cake count"],"tags":[]}
+{"a":"YEAST","t":2,"k":"word","c":["Bread-rising agent","Brewer's fungus"],"tags":["food","science"]}
+{"a":"YELLS","t":1,"k":"word","c":["Shouts","Cheerleaders' cries"],"tags":[]}
+{"a":"YELPS","t":2,"k":"word","c":["Sharp dog cries","Reviews a restaurant online, informally"],"tags":[]}
+{"a":"YEMEN","t":2,"k":"proper","c":["Country south of Saudi Arabia","Its capital is Sana'a"],"tags":["world"]}
+{"a":"YESES","t":2,"k":"word","c":["Affirmative votes","Nods, in effect"],"tags":[]}
+{"a":"YETIS","t":2,"k":"word","c":["Abominable Snowmen","Legendary Himalayan creatures"],"tags":["world"]}
+{"a":"YIELD","t":1,"k":"word","c":["Word on a triangular road sign","Return on a bond"],"tags":[]}
+{"a":"YIKES","t":1,"k":"word","c":["'Uh-oh!'","Reaction to a scary bill"],"tags":[]}
+{"a":"YODEL","t":2,"k":"word","c":["Sing like an Alpine herder","Flip quickly between chest voice and falsetto"],"tags":["music"]}
+{"a":"YOGIS","t":2,"k":"word","c":["People doing downward dog","Berra and Bear"],"tags":["sport"]}
+{"a":"YOKES","t":3,"k":"word","c":["Oxen harnesses","Pilots' control wheels"],"tags":[]}
+{"a":"YOLKS","t":1,"k":"word","c":["Egg centers","Parts left out of some omelets"],"tags":["food"]}
+{"a":"YOUNG","t":1,"k":"word","c":["Not old","Offspring, collectively"],"tags":[]}
+{"a":"YOURS","t":1,"k":"word","c":["Not mine","Letter-closing word"],"tags":[]}
+{"a":"YOUTH","t":1,"k":"word","c":["Early years of life","Kind of hostel"],"tags":["travel"]}
+{"a":"YOYOS","t":2,"k":"word","c":["Toys that can 'sleep' and 'walk the dog'","Fluctuates up and down"],"tags":["puzzles"]}
+{"a":"YUCCA","t":3,"k":"word","c":["Spiky desert plant","State flower of New Mexico"],"tags":["science"]}
+{"a":"YUCKY","t":1,"k":"word","c":["Gross, to a kid","Like cough syrup, to many tots"],"tags":[]}
+{"a":"YUKON","t":2,"k":"proper","c":["Canadian territory bordering Alaska","Klondike Gold Rush locale"],"tags":["world"]}
+{"a":"YUMMY","t":1,"k":"word","c":["Delicious, to a kid","Worth licking the spoon for"],"tags":["food"]}
+{"a":"YURTS","t":3,"k":"word","c":["Round tents of Central Asia","Glamping options"],"tags":["world","travel"]}
+{"a":"ZAXIS","t":3,"k":"phrase","c":["Line for depth on a 3-D graph","Where x and y are both zero"],"tags":["mathcs"]}
+{"a":"ZEBRA","t":1,"k":"word","c":["Striped African animal","Football referee, slangily"],"tags":["sport"]}
+{"a":"ZELDA","t":2,"k":"proper","c":["Princess of Hyrule","Jazz Age figure Fitzgerald"],"tags":["puzzles"]}
+{"a":"ZEROS","t":1,"k":"word","c":["Six of them follow the 1 in a million","Roots of a polynomial"],"tags":["mathcs"]}
+{"a":"ZESTS","t":3,"k":"word","c":["Citrus peels used for flavor","Works a Microplane over a lime, say"],"tags":["food"]}
+{"a":"ZESTY","t":2,"k":"word","c":["Full of flavor","Piquant"],"tags":["food"]}
+{"a":"ZILCH","t":2,"k":"word","c":["Nothing at all","Goose egg"],"tags":[]}
+{"a":"ZINES","t":3,"k":"word","c":["Photocopied, self-published booklets","DIY periodicals of punk culture"],"tags":[]}
+{"a":"ZINGS","t":3,"k":"word","c":["Moves with a high-pitched hum","Hits with a sharp one-liner"],"tags":[]}
+{"a":"ZIPIT","t":2,"k":"phrase","c":["'Hush!'","Rude request for silence"],"tags":[]}
+{"a":"ZIPPY","t":2,"k":"word","c":["Fast and energetic","Peppy"],"tags":[]}
+{"a":"ZLOTY","t":4,"k":"word","c":["Polish currency","100 groszy"],"tags":["world"]}
+{"a":"ZONED","t":2,"k":"word","c":["Designated for commercial use, say","Spaced (out)"],"tags":[]}
+{"a":"ZONES","t":1,"k":"word","c":["Areas","Defensive schemes that aren't man-to-man"],"tags":["sport"]}
+{"a":"ZOOMS","t":1,"k":"word","c":["Speeds by","Remote meetings, informally"],"tags":[]}
+{"a":"ZORRO","t":2,"k":"proper","c":["Masked hero who carves a Z","Don Diego de la Vega's alter ego"],"tags":["film"]}
+{"a":"ZUMBA","t":2,"k":"proper","c":["Latin dance fitness class","Workout set to salsa and merengue"],"tags":["music","sport"]}

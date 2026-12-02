@@ -1,0 +1,49 @@
+{"a":"XRAYED","t":3,"k":"word","c":["Scanned at the dentist","Examined, as luggage at security"],"tags":["science"]}
+{"a":"XANADU","t":4,"k":"proper","c":["Site of Kubla Khan's pleasure dome","1980 Olivia Newton-John roller-disco film"],"tags":["film"]}
+{"a":"XAVIER","t":3,"k":"proper","c":["Professor who leads the X-Men","Cincinnati university"],"tags":["film"]}
+{"a":"XFILES","t":3,"k":"proper","c":["Mulder and Scully's show, with \"The\"","Series with the tagline \"The truth is out there,\" with \"The\""],"tags":["film"]}
+{"a":"YACHTS","t":2,"k":"word","c":["Luxury boats","America's Cup racers"],"tags":["sport"]}
+{"a":"YAMMER","t":4,"k":"word","c":["Talk on and on","Jabber"],"tags":[]}
+{"a":"YAWNED","t":2,"k":"word","c":["Showed boredom","Opened wide, sleepily"],"tags":[]}
+{"a":"YEARLY","t":1,"k":"word","c":["Annual","Once per orbit of the sun"],"tags":[]}
+{"a":"YEARNS","t":3,"k":"word","c":["Longs","Pines"],"tags":[]}
+{"a":"YEASTS","t":3,"k":"word","c":["Bread risers","Fungi used in brewing"],"tags":["food","science"]}
+{"a":"YELLED","t":1,"k":"word","c":["Shouted","Raised one's voice"],"tags":[]}
+{"a":"YELLOW","t":1,"k":"word","c":["Banana color","Wordle color for a misplaced letter"],"tags":["puzzles"]}
+{"a":"YELPED","t":2,"k":"word","c":["Cried out like a puppy","Posted a restaurant review, in a way"],"tags":[]}
+{"a":"YEOMAN","t":4,"k":"word","c":["Navy petty officer doing clerical work","Kind of service that's loyal and hardworking"],"tags":[]}
+{"a":"YESMAN","t":3,"k":"phrase","c":["Sycophant","Boss's rubber stamp"],"tags":[]}
+{"a":"YESSIR","t":2,"k":"phrase","c":["Polite affirmative","Private's reply"],"tags":[]}
+{"a":"YIELDS","t":2,"k":"word","c":["Gives way","Returns on investments"],"tags":[]}
+{"a":"YIPPEE","t":2,"k":"word","c":["\"Hooray!\"","Cry of delight"],"tags":[]}
+{"a":"YOGURT","t":1,"k":"word","c":["Dairy product in a parfait","Tzatziki base"],"tags":["food"]}
+{"a":"YONDER","t":3,"k":"word","c":["Over there","At a distance, folksily"],"tags":[]}
+{"a":"YOUBET","t":2,"k":"phrase","c":["\"Absolutely!\"","Folksy \"you're welcome\""],"tags":[]}
+{"a":"YOUTHS","t":2,"k":"word","c":["Young people","Teens, e.g."],"tags":[]}
+{"a":"YUPPIE","t":3,"k":"word","c":["1980s label for a well-paid city dweller","Young urban professional, briefly"],"tags":[]}
+{"a":"YANKEE","t":1,"k":"proper","c":["Bronx baseball player","Y, in the NATO alphabet"],"tags":["sport"]}
+{"a":"YOYOMA","t":2,"k":"proper","c":["World-famous cellist","Founder of the Silkroad Ensemble"],"tags":["music"]}
+{"a":"ZANIER","t":3,"k":"word","c":["More wacky","Goofier"],"tags":[]}
+{"a":"ZAPPED","t":2,"k":"word","c":["Microwaved","Hit with a laser"],"tags":[]}
+{"a":"ZEBRAS","t":1,"k":"word","c":["Striped African animals","Referees, slangily"],"tags":["sport"]}
+{"a":"ZENITH","t":3,"k":"word","c":["Highest point","Point directly overhead"],"tags":["science"]}
+{"a":"ZEPHYR","t":4,"k":"word","c":["Gentle breeze","West wind"],"tags":[]}
+{"a":"ZEROED","t":3,"k":"word","c":["Aimed (in on)","Reset, as a scale"],"tags":[]}
+{"a":"ZEROES","t":2,"k":"word","c":["Nothings","Goose eggs"],"tags":["mathcs"]}
+{"a":"ZEROIN","t":2,"k":"phrase","c":["Focus closely","Take careful aim"],"tags":[]}
+{"a":"ZESTED","t":3,"k":"word","c":["Grated citrus peel from","Prepped a lemon, in a way"],"tags":["food"]}
+{"a":"ZIGZAG","t":2,"k":"word","c":["Line with sharp turns","Go back and forth"],"tags":[]}
+{"a":"ZINGER","t":3,"k":"word","c":["Witty comeback","Sharp one-liner"],"tags":[]}
+{"a":"ZINNIA","t":4,"k":"word","c":["Colorful garden flower","Daisy relative named for a German botanist"],"tags":["science"]}
+{"a":"ZIPPED","t":2,"k":"word","c":["Closed, as a jacket","Compressed, as a file"],"tags":["mathcs"]}
+{"a":"ZIPPER","t":1,"k":"word","c":["Jacket fastener","Merge method in which lanes alternate"],"tags":[]}
+{"a":"ZITHER","t":4,"k":"word","c":["Stringed instrument played flat","Instrument in the theme from \"The Third Man\""],"tags":["music","film"]}
+{"a":"ZODIAC","t":2,"k":"word","c":["Band of twelve signs","Home of Leo and Virgo"],"tags":[]}
+{"a":"ZOMBIE","t":2,"k":"word","c":["Walking dead creature","Process that lingers after it exits, in Unix"],"tags":["mathcs","film"]}
+{"a":"ZONING","t":3,"k":"word","c":["Land-use rules","Spacing (out)"],"tags":[]}
+{"a":"ZOOMED","t":2,"k":"word","c":["Moved fast","Held a video meeting"],"tags":[]}
+{"a":"ZOOMIN","t":2,"k":"phrase","c":["Get a closer look","Enlarge a photo's detail"],"tags":[]}
+{"a":"ZYDECO","t":4,"k":"word","c":["Louisiana accordion music","Creole dance music with a washboard"],"tags":["music"]}
+{"a":"ZURICH","t":2,"k":"proper","c":["Largest city in Switzerland","Banking hub on the Limmat"],"tags":["world"]}
+{"a":"ZAMBIA","t":3,"k":"proper","c":["Country whose capital is Lusaka","Nation sharing Victoria Falls with Zimbabwe"],"tags":["world"]}
+{"a":"ZAGREB","t":4,"k":"proper","c":["Capital of Croatia","City on the Sava"],"tags":["world"]}

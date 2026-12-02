@@ -1,0 +1,76 @@
+{"a":"GADGET","t":1,"k":"word","c":["Handy device","Inspector of cartoons"],"tags":[]}
+{"a":"GAINED","t":1,"k":"word","c":["Acquired","Picked up, as yards"],"tags":[]}
+{"a":"GALAXY","t":1,"k":"word","c":["Milky Way, for one","Samsung phone line"],"tags":["science"]}
+{"a":"GALLEY","t":3,"k":"word","c":["Ship's kitchen","Proof for a book editor"],"tags":[]}
+{"a":"GALLON","t":1,"k":"word","c":["Four quarts","Milk jug size"],"tags":[]}
+{"a":"GALLOP","t":2,"k":"word","c":["Horse's fastest gait","Run at full tilt"],"tags":[]}
+{"a":"GALORE","t":3,"k":"word","c":["In abundance","Aplenty"],"tags":[]}
+{"a":"GAMBIT","t":3,"k":"word","c":["Chess opening sacrifice","Calculated first move"],"tags":["puzzles"]}
+{"a":"GAMERS","t":2,"k":"word","c":["Xbox enthusiasts","Twitch streamers, often"],"tags":["puzzles"]}
+{"a":"GANDER","t":3,"k":"word","c":["Male goose","Quick look, informally"],"tags":[]}
+{"a":"GARAGE","t":1,"k":"word","c":["Car's home","Kind of band or sale"],"tags":[]}
+{"a":"GARBLE","t":3,"k":"word","c":["Scramble, as a message","Make unintelligible"],"tags":[]}
+{"a":"GARDEN","t":1,"k":"word","c":["Vegetable plot","New Jersey, the ___ State"],"tags":["home"]}
+{"a":"GARLIC","t":1,"k":"word","c":["Pungent bulb","Vampire repellent"],"tags":["food"]}
+{"a":"GARNET","t":3,"k":"word","c":["January birthstone","Deep red gem"],"tags":[]}
+{"a":"GASCAP","t":3,"k":"phrase","c":["Fuel tank cover","It twists off at the pump"],"tags":[]}
+{"a":"GATHER","t":1,"k":"word","c":["Collect","Infer"],"tags":[]}
+{"a":"GAZEBO","t":2,"k":"word","c":["Backyard pavilion","Open-sided park shelter"],"tags":[]}
+{"a":"GAZING","t":2,"k":"word","c":["Looking steadily","Staring dreamily"],"tags":[]}
+{"a":"GEARED","t":2,"k":"word","c":["Aimed (toward)","Equipped, with \"up\""],"tags":[]}
+{"a":"GENEVA","t":2,"k":"proper","c":["Swiss city on a lake","Home of the Red Cross headquarters"],"tags":["world"]}
+{"a":"GENIUS","t":1,"k":"word","c":["Einstein, for one","Apple Store helper"],"tags":[]}
+{"a":"GENRES","t":2,"k":"word","c":["Jazz and rock","Bookstore sections"],"tags":["music"]}
+{"a":"GENTLE","t":1,"k":"word","c":["Mild","Kind of giant"],"tags":[]}
+{"a":"GENTLY","t":1,"k":"word","c":["With a soft touch","How to row your boat, in song"],"tags":[]}
+{"a":"GERBIL","t":2,"k":"word","c":["Small pet rodent","Exercise wheel user"],"tags":[]}
+{"a":"GETOUT","t":2,"k":"phrase","c":["\"Scram!\"","Jordan Peele thriller"],"tags":["film"]}
+{"a":"GETSET","t":2,"k":"phrase","c":["Prepare","Middle of a race-starting trio"],"tags":["sport"]}
+{"a":"GEYSER","t":2,"k":"word","c":["Old Faithful, for one","Hot spring that erupts"],"tags":["science"]}
+{"a":"GIANTS","t":1,"k":"word","c":["Fairy-tale big guys","Football team that plays in East Rutherford, N.J."],"tags":["home","sport"]}
+{"a":"GIFTED","t":1,"k":"word","c":["Talented","Presented"],"tags":[]}
+{"a":"GIGGLE","t":1,"k":"word","c":["Tee-hee","Titter"],"tags":[]}
+{"a":"GINGER","t":1,"k":"word","c":["Sushi condiment","Spice in snaps"],"tags":["food"]}
+{"a":"GLANCE","t":1,"k":"word","c":["Quick look","Bounce (off)"],"tags":[]}
+{"a":"GLAZED","t":2,"k":"word","c":["Kind of doughnut","Like bored eyes"],"tags":["food"]}
+{"a":"GLIDER","t":2,"k":"word","c":["Engineless aircraft","Porch swing alternative"],"tags":[]}
+{"a":"GLITCH","t":2,"k":"word","c":["Minor malfunction","Bug"],"tags":["mathcs"]}
+{"a":"GLOBAL","t":1,"k":"word","c":["Worldwide","Like a variable visible everywhere in a program"],"tags":["mathcs"]}
+{"a":"GLOBES","t":2,"k":"word","c":["Classroom spheres","Golden ___ (Hollywood awards)"],"tags":["world"]}
+{"a":"GLOSSY","t":2,"k":"word","c":["Shiny","Slick magazine"],"tags":[]}
+{"a":"GLOVES","t":1,"k":"word","c":["Hand warmers","Boxing pair"],"tags":["sport"]}
+{"a":"GOALIE","t":1,"k":"word","c":["Net minder","Player in a crease"],"tags":["sport"]}
+{"a":"GOBLET","t":2,"k":"word","c":["Stemmed drinking vessel","\"Harry Potter and the ___ of Fire\""],"tags":[]}
+{"a":"GOBLIN","t":2,"k":"word","c":["Mischievous imp","Gringotts banker"],"tags":[]}
+{"a":"GOESBY","t":3,"k":"phrase","c":["Passes","Answers to, as a nickname"],"tags":[]}
+{"a":"GOKART","t":3,"k":"phrase","c":["Small racing vehicle","Amusement park racer"],"tags":["sport"]}
+{"a":"GOLDEN","t":1,"k":"word","c":["___ retriever","Like a 50th anniversary"],"tags":[]}
+{"a":"GOLFER","t":1,"k":"word","c":["One who yells \"Fore!\"","Links player"],"tags":["sport"]}
+{"a":"GOOGLE","t":1,"k":"proper","c":["Search engine giant","Company whose name plays on the term for 10 to the 100th power"],"tags":["mathcs"]}
+{"a":"GOSPEL","t":2,"k":"word","c":["Church music genre","Absolute truth"],"tags":["music"]}
+{"a":"GOSSIP","t":1,"k":"word","c":["Rumor spreader","Dish"],"tags":[]}
+{"a":"GOTHIC","t":2,"k":"word","c":["Like Notre-Dame's architecture","\"American ___\" (Grant Wood painting)"],"tags":[]}
+{"a":"GOVERN","t":2,"k":"word","c":["Rule","Run a state"],"tags":[]}
+{"a":"GRADES","t":1,"k":"word","c":["Report card marks","Slopes"],"tags":[]}
+{"a":"GRAINS","t":1,"k":"word","c":["Wheat and oats","Bits of sand"],"tags":["food"]}
+{"a":"GRAMMY","t":2,"k":"proper","c":["Music award shaped like a phonograph","Award Beyonce has won more often than anyone"],"tags":["music"]}
+{"a":"GRAPES","t":1,"k":"word","c":["Vineyard fruit","Raisins, originally"],"tags":["food"]}
+{"a":"GRAPHS","t":1,"k":"word","c":["Charts","Sets of vertices and edges"],"tags":["mathcs"]}
+{"a":"GRATED","t":2,"k":"word","c":["Shredded, as cheese","Got on one's nerves"],"tags":["food"]}
+{"a":"GRAVEL","t":2,"k":"word","c":["Driveway stones","Unpaved road surface"],"tags":[]}
+{"a":"GREASE","t":1,"k":"word","c":["Mechanic's lubricant","Musical with Danny and Sandy"],"tags":["film","music"]}
+{"a":"GREECE","t":1,"k":"proper","c":["Country with Athens","Birthplace of the Olympics"],"tags":["world"]}
+{"a":"GREENS","t":1,"k":"word","c":["Salad leaves","Putting surfaces"],"tags":["food","sport"]}
+{"a":"GRILLE","t":3,"k":"word","c":["Car's front grating","Radiator cover"],"tags":[]}
+{"a":"GROCER","t":2,"k":"word","c":["Food seller","Produce dealer"],"tags":["food"]}
+{"a":"GROOVE","t":2,"k":"word","c":["Record's track","Rhythmic feel"],"tags":["music"]}
+{"a":"GROTTO","t":3,"k":"word","c":["Small cave","Capri's Blue ___"],"tags":["travel"]}
+{"a":"GROUND","t":1,"k":"word","c":["Soil","Like coffee beans after milling"],"tags":[]}
+{"a":"GROUPS","t":1,"k":"word","c":["Bands","Sets with an associative operation, an identity and inverses"],"tags":["mathcs"]}
+{"a":"GROWTH","t":1,"k":"word","c":["Increase","Kind of spurt in adolescence"],"tags":[]}
+{"a":"GUESTS","t":1,"k":"word","c":["Party attendees","Talk show bookings"],"tags":[]}
+{"a":"GUIDES","t":1,"k":"word","c":["Tour leaders","Steers"],"tags":["travel"]}
+{"a":"GUITAR","t":1,"k":"word","c":["Six-stringed instrument","Axe, in rock slang"],"tags":["music"]}
+{"a":"GUTTER","t":1,"k":"word","c":["Roof drain","Bowler's bane"],"tags":["sport"]}
+{"a":"GUZZLE","t":2,"k":"word","c":["Drink greedily","Burn through, as gas"],"tags":[]}
+{"a":"GYPSUM","t":4,"k":"word","c":["Mineral in drywall","Plaster of Paris source"],"tags":["science"]}

@@ -1,0 +1,11 @@
+node_modules/
+.vercel/
+.DS_Store
+*.log
+# superseded output kept for reference (15x15 run, generator v1)
+archive/
+# local review builds
+review/
+.claude/
+# the brief for bank authors holds personal facts: local only
+scripts/bank/BRIEF.md

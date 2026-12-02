@@ -1,0 +1,140 @@
+{"a":"HASHTAGS","t":2,"k":"word","c":["Symbols before trending topics","Pound signs, repurposed"],"tags":[]}
+{"a":"HATTRICK","t":2,"k":"phrase","c":["Three goals in one game","Feat that brings caps onto the ice"],"tags":["sport"]}
+{"a":"HIGHNOON","t":2,"k":"phrase","c":["Midday","1952 Gary Cooper western"],"tags":["film"]}
+{"a":"HOTSAUCE","t":2,"k":"phrase","c":["Tabasco or sriracha","Its kick is measured in Scoville units"],"tags":["food"]}
+{"a":"HOMERUNS","t":1,"k":"phrase","c":["Four-baggers","Josh Gibson and Hank Aaron specialties"],"tags":["sport","home"]}
+{"a":"HELSINKI","t":2,"k":"proper","c":["Capital of Finland","Host city of the 1952 Summer Olympics"],"tags":["world"]}
+{"a":"HONOLULU","t":1,"k":"proper","c":["Capital of Hawaii","City whose name means 'sheltered harbor'"],"tags":["world","travel"]}
+{"a":"HEDGEHOG","t":2,"k":"word","c":["Spiny little mammal","Sonic, for one"],"tags":["science"]}
+{"a":"HAYSTACK","t":2,"k":"word","c":["Where a needle is hard to find","Monet subject, repeatedly"],"tags":[]}
+{"a":"HALLMARK","t":2,"k":"word","c":["Distinguishing feature","Card company with a Christmas-movie channel"],"tags":[]}
+{"a":"HANDSOME","t":1,"k":"word","c":["Good-looking","Sizable, as a reward"],"tags":[]}
+{"a":"HAZELNUT","t":2,"k":"word","c":["Ferrero Rocher center","Filbert"],"tags":["food"]}
+{"a":"HIBISCUS","t":3,"k":"word","c":["Tropical flower in herbal tea","Hawaii's state flower"],"tags":[]}
+{"a":"ICEBERGS","t":1,"k":"word","c":["Floating hazards in the North Atlantic","Their tips are all that show"],"tags":["science"]}
+{"a":"ICECREAM","t":1,"k":"phrase","c":["Sundae base","What a 'brain freeze' usually follows"],"tags":["food"]}
+{"a":"IDENTITY","t":2,"k":"word","c":["Who you are","Matrix with ones down the diagonal"],"tags":["mathcs"]}
+{"a":"IGNITION","t":2,"k":"word","c":["Where a car key goes","Countdown conclusion"],"tags":[]}
+{"a":"ILLUSION","t":2,"k":"word","c":["Magician's trick","Müller-Lyer lines, for one"],"tags":["puzzles"]}
+{"a":"IMPERIAL","t":2,"k":"word","c":["Like British pints and gallons","Like Darth Vader's fleet"],"tags":["film"]}
+{"a":"IMPROVED","t":1,"k":"word","c":["Got better","'New and ___!'"],"tags":[]}
+{"a":"INCREASE","t":1,"k":"word","c":["Go up","Knitter's added stitch"],"tags":[]}
+{"a":"INDICATE","t":2,"k":"word","c":["Point to","Signal a turn, to a Brit"],"tags":[]}
+{"a":"INDUSTRY","t":1,"k":"word","c":["Manufacturing","Diligence"],"tags":[]}
+{"a":"INFINITE","t":2,"k":"word","c":["Endless","Like the set of primes"],"tags":["mathcs"]}
+{"a":"INFORMAL","t":2,"k":"word","c":["Casual","Like 'tu' as opposed to 'vous'"],"tags":["world"]}
+{"a":"INSTANCE","t":2,"k":"word","c":["Example","Object created from a class"],"tags":["mathcs"]}
+{"a":"INSTINCT","t":2,"k":"word","c":["Gut feeling","What tells salmon to swim upstream"],"tags":["science"]}
+{"a":"INTEGERS","t":2,"k":"word","c":["Whole numbers and their negatives","The set Z"],"tags":["mathcs"]}
+{"a":"INTEREST","t":1,"k":"word","c":["Bank account earnings","It can be simple or compound"],"tags":["mathcs"]}
+{"a":"INTERVAL","t":2,"k":"word","c":["Space between","Major third or perfect fifth"],"tags":["music","mathcs"]}
+{"a":"INVENTOR","t":1,"k":"word","c":["Edison or Tesla","Patent holder, often"],"tags":["science"]}
+{"a":"IRONCLAD","t":3,"k":"word","c":["Airtight, as an alibi","The Monitor or the Merrimack"],"tags":["world"]}
+{"a":"ISLANDER","t":2,"k":"word","c":["Resident of Oahu or Maui","New York hockey player"],"tags":["sport"]}
+{"a":"ITERATES","t":3,"k":"word","c":["Repeats, as a loop does","Steps through an array"],"tags":["mathcs"]}
+{"a":"IDEALIST","t":2,"k":"word","c":["Dreamer of a better world","Realist's opposite"],"tags":[]}
+{"a":"ILLINOIS","t":1,"k":"proper","c":["Land of Lincoln","Sufjan Stevens album with the song 'Chicago'"],"tags":["world","music"]}
+{"a":"INASENSE","t":3,"k":"phrase","c":["Sort of","Speaking loosely"],"tags":[]}
+{"a":"INNOTIME","t":2,"k":"phrase","c":["Very quickly","Lickety-split"],"tags":[]}
+{"a":"ITSADEAL","t":2,"k":"phrase","c":["'Shake on it!'","Words that close a negotiation"],"tags":[]}
+{"a":"ICESKATE","t":1,"k":"phrase","c":["Glide on a rink","Bladed boot"],"tags":["sport"]}
+{"a":"INKBLOTS","t":3,"k":"word","c":["Rorschach test images","What a leaky fountain pen leaves"],"tags":[]}
+{"a":"INSTRUCT","t":2,"k":"word","c":["Teach","Give orders to"],"tags":[]}
+{"a":"ISOLATED","t":2,"k":"word","c":["Cut off","Solved for, as a variable"],"tags":["mathcs"]}
+{"a":"IMAGINED","t":2,"k":"word","c":["Dreamed up","Like Narnia or Middle-earth"],"tags":[]}
+{"a":"JACKPOTS","t":2,"k":"word","c":["Big lottery prizes","They grow when nobody wins"],"tags":["puzzles"]}
+{"a":"JAMBOREE","t":3,"k":"word","c":["Big Scout gathering","Noisy celebration"],"tags":[]}
+{"a":"JALAPENO","t":2,"k":"word","c":["Hot pepper on nachos","Chipotle, before smoking and drying"],"tags":["food"]}
+{"a":"JAPANESE","t":1,"k":"proper","c":["Language of Tokyo","Like the names 'sudoku' and 'kakuro'"],"tags":["world","puzzles"]}
+{"a":"JEALOUSY","t":2,"k":"word","c":["Green-eyed monster","Iago's instrument against Othello"],"tags":[]}
+{"a":"JEOPARDY","t":2,"k":"word","c":["Peril","Quiz show on which Ken Jennings won 74 straight games"],"tags":["puzzles"]}
+{"a":"JOKESTER","t":2,"k":"word","c":["Class clown","One with a lot of cracks?"],"tags":[]}
+{"a":"JOURNALS","t":2,"k":"word","c":["Diaries","Where research papers get published"],"tags":["science"]}
+{"a":"JOYSTICK","t":2,"k":"word","c":["Arcade game control","Pilot's lever"],"tags":["puzzles"]}
+{"a":"JUDGMENT","t":2,"k":"word","c":["Court's ruling","Good sense"],"tags":[]}
+{"a":"JUGGLERS","t":2,"k":"word","c":["Circus performers with clubs","Ones who keep several balls in the air"],"tags":[]}
+{"a":"JUNCTION","t":2,"k":"word","c":["Place where roads meet","'Petticoat ___' (1960s sitcom)"],"tags":["travel"]}
+{"a":"JAZZBAND","t":2,"k":"phrase","c":["Combo with a rhythm section and horns","Ensemble that swings"],"tags":["music"]}
+{"a":"JUMPSHOT","t":2,"k":"phrase","c":["Basketball attempt released in midair","Stephen Curry specialty"],"tags":["sport"]}
+{"a":"JUNKMAIL","t":2,"k":"phrase","c":["Unwanted catalogs and fliers","Spam's paper predecessor"],"tags":[]}
+{"a":"JUSTASEC","t":3,"k":"phrase","c":["'Hold on!'","'Be right with you'"],"tags":[]}
+{"a":"JUBILANT","t":2,"k":"word","c":["Overjoyed","Like fans storming the field"],"tags":[]}
+{"a":"JETTISON","t":3,"k":"word","c":["Throw overboard","Drop, as an old plan"],"tags":[]}
+{"a":"JAVELINS","t":2,"k":"word","c":["Spears thrown in track and field","They're thrown in the ninth event of a decathlon"],"tags":["sport"]}
+{"a":"JUNKFOOD","t":1,"k":"phrase","c":["Chips and candy","Empty calories"],"tags":["food"]}
+{"a":"KANGAROO","t":1,"k":"word","c":["Australian hopper","Kind of court with no real authority"],"tags":["science"]}
+{"a":"KEYBOARD","t":1,"k":"word","c":["Typist's tool","QWERTY's home"],"tags":["mathcs"]}
+{"a":"KEEPSAKE","t":2,"k":"word","c":["Memento","Lock of hair or ticket stub, maybe"],"tags":[]}
+{"a":"KERCHIEF","t":3,"k":"word","c":["Cloth worn on the head","Mamma's headwear in 'A Visit From St. Nicholas'"],"tags":[]}
+{"a":"KILOBYTE","t":3,"k":"word","c":["1,024 of a computer's basic storage units, traditionally","Tiny file size, nowadays"],"tags":["mathcs"]}
+{"a":"KILOGRAM","t":2,"k":"word","c":["About 2.2 pounds","Unit redefined in 2019 using the Planck constant"],"tags":["science"]}
+{"a":"KINGDOMS","t":2,"k":"word","c":["Realms","Animalia and Plantae"],"tags":["science"]}
+{"a":"KNAPSACK","t":2,"k":"word","c":["Hiker's bag","Namesake of a classic optimization problem"],"tags":["mathcs"]}
+{"a":"KNITTING","t":1,"k":"word","c":["Craft with needles and yarn","Purl work?"],"tags":[]}
+{"a":"KNOCKOUT","t":2,"k":"word","c":["Boxing finish","Stunner"],"tags":["sport"]}
+{"a":"KEYNOTES","t":3,"k":"word","c":["Main convention speeches","Tonics, in music"],"tags":["music"]}
+{"a":"KICKOFFS","t":2,"k":"word","c":["Starts of football games","Launch events"],"tags":["sport"]}
+{"a":"KOHLRABI","t":4,"k":"word","c":["Cabbage relative with a bulbous stem","Vegetable whose German name means 'cabbage turnip'"],"tags":["food"]}
+{"a":"KENTUCKY","t":1,"k":"proper","c":["Bluegrass State","Derby locale"],"tags":["world"]}
+{"a":"KUMQUATS","t":3,"k":"word","c":["Tiny citrus fruits eaten peel and all","Fruits whose name comes from the Cantonese for 'golden orange'"],"tags":["food"]}
+{"a":"KINGSIZE","t":2,"k":"phrase","c":["Like the largest standard bed","Like an extra-big candy bar"],"tags":[]}
+{"a":"KEEPITUP","t":2,"k":"phrase","c":["'You're doing great!'","Don't stop"],"tags":[]}
+{"a":"KILOWATT","t":3,"k":"word","c":["Unit of power equal to 1,000 joules per second","Electric bill unit, with 'hour'"],"tags":["science"]}
+{"a":"KNOTHOLE","t":3,"k":"word","c":["Opening in a fence board","Free peephole at an old ballpark"],"tags":[]}
+{"a":"KNEEPADS","t":2,"k":"word","c":["Skateboarder's protection","Volleyball player's gear"],"tags":["sport"]}
+{"a":"LABRADOR","t":2,"k":"word","c":["Popular retriever","Newfoundland's partner in a Canadian province"],"tags":["world"]}
+{"a":"LADYBUGS","t":2,"k":"word","c":["Spotted red beetles","Aphid eaters welcomed by gardeners"],"tags":["science"]}
+{"a":"LANDMARK","t":2,"k":"word","c":["Eiffel Tower or Big Ben","Like Brown v. Board of Education"],"tags":["travel"]}
+{"a":"LANGUAGE","t":1,"k":"word","c":["French or Spanish","Python or Java"],"tags":["world","mathcs"]}
+{"a":"LAUGHTER","t":1,"k":"word","c":["Sound from a comedy club","Best medicine, it's said"],"tags":[]}
+{"a":"LAVENDER","t":2,"k":"word","c":["Pale purple","Fragrant herb of Provence"],"tags":[]}
+{"a":"LEAPYEAR","t":2,"k":"phrase","c":["2024 or 2028","When the Summer Olympics are usually held"],"tags":[]}
+{"a":"LEFTOVER","t":1,"k":"word","c":["Remaining","Like day-old takeout"],"tags":["food"]}
+{"a":"LEMONADE","t":1,"k":"word","c":["Summer stand drink","2016 Beyoncé album"],"tags":["food","music"]}
+{"a":"LIFELINE","t":2,"k":"word","c":["Rope thrown to a swimmer","Phone-a-friend, e.g."],"tags":["puzzles"]}
+{"a":"LIKEWISE","t":2,"k":"word","c":["In the same way","Reply to 'Nice to meet you'"],"tags":[]}
+{"a":"LINGUINE","t":2,"k":"word","c":["Flat pasta often served with clams","Pasta whose name means 'little tongues'"],"tags":["food"]}
+{"a":"LISTENER","t":2,"k":"word","c":["Radio audience member","One who's all ears"],"tags":[]}
+{"a":"LITERATE","t":2,"k":"word","c":["Able to read and write","Well-read"],"tags":[]}
+{"a":"LOBSTERS","t":1,"k":"word","c":["Maine crustaceans","They're served with bibs"],"tags":["food"]}
+{"a":"LOCATION","t":1,"k":"word","c":["Place","Word tripled in a real estate maxim"],"tags":[]}
+{"a":"LOLLIPOP","t":1,"k":"word","c":["Candy on a stick","Sucker"],"tags":["food"]}
+{"a":"LANTERNS","t":2,"k":"word","c":["Camping lights","Signals in Paul Revere's ride"],"tags":[]}
+{"a":"LAUREATE","t":3,"k":"word","c":["Nobel winner","Poet ___"],"tags":[]}
+{"a":"LEVERAGE","t":3,"k":"word","c":["Bargaining power","Borrowed money used to amplify returns"],"tags":[]}
+{"a":"LIMERICK","t":2,"k":"word","c":["Five-line humorous poem","Irish city on the Shannon"],"tags":["world","puzzles"]}
+{"a":"LOGICIAN","t":3,"k":"word","c":["Expert in formal reasoning","Kurt Gödel or George Boole, e.g."],"tags":["mathcs"]}
+{"a":"LOOPHOLE","t":2,"k":"word","c":["Tax code gap","Originally, an arrow slit in a castle wall"],"tags":[]}
+{"a":"LASTCALL","t":2,"k":"phrase","c":["Bartender's closing announcement","Final chance to board"],"tags":["travel"]}
+{"a":"LETSROLL","t":3,"k":"phrase","c":["'Time to get going!'","Craps player's eager cry?"],"tags":[]}
+{"a":"LIVEWIRE","t":2,"k":"phrase","c":["Energetic person","Hazard for an electrician"],"tags":[]}
+{"a":"LONGSHOT","t":2,"k":"phrase","c":["Unlikely winner","Half-court heave"],"tags":["sport"]}
+{"a":"LEAPFROG","t":2,"k":"word","c":["Kids' jumping game","Vault past, as a competitor"],"tags":[]}
+{"a":"LIBRETTO","t":4,"k":"word","c":["Text of an opera","Da Ponte's contribution to 'Don Giovanni'"],"tags":["music"]}
+{"a":"LONGHAND","t":3,"k":"word","c":["Cursive writing","Not typed"],"tags":[]}
+{"a":"LUMINOUS","t":3,"k":"word","c":["Glowing","Like a watch dial that reads in the dark"],"tags":[]}
+{"a":"MACARONI","t":1,"k":"word","c":["Elbow pasta","What Yankee Doodle called the feather in his cap"],"tags":["food"]}
+{"a":"MAGAZINE","t":1,"k":"word","c":["Time or Newsweek","Word that comes from the Arabic for 'storehouse'"],"tags":[]}
+{"a":"MAGICIAN","t":1,"k":"word","c":["One who pulls rabbits from hats","Penn or Teller"],"tags":[]}
+{"a":"MAGNOLIA","t":2,"k":"word","c":["Southern flowering tree","State flower of Mississippi"],"tags":[]}
+{"a":"MAJORITY","t":2,"k":"word","c":["More than half","What 51 senators make"],"tags":[]}
+{"a":"MARATHON","t":1,"k":"word","c":["26.2-mile race","Binge-watching session"],"tags":["sport"]}
+{"a":"MARINARA","t":2,"k":"word","c":["Tomato sauce for pasta","Mozzarella stick dip"],"tags":["food"]}
+{"a":"MATERIAL","t":1,"k":"word","c":["Fabric","Comedian's jokes"],"tags":[]}
+{"a":"MATTRESS","t":1,"k":"word","c":["Bed part","Princess-and-pea separator"],"tags":[]}
+{"a":"MAVERICK","t":2,"k":"word","c":["Independent thinker","Tom Cruise's 'Top Gun' call sign"],"tags":["film"]}
+{"a":"MEATBALL","t":1,"k":"word","c":["Spaghetti topper","Easy pitch to hit, in slang"],"tags":["food","sport"]}
+{"a":"MECHANIC","t":2,"k":"word","c":["Car fixer","Game design element"],"tags":["puzzles"]}
+{"a":"MELODIES","t":1,"k":"word","c":["Tunes","What sopranos often carry"],"tags":["music"]}
+{"a":"MERCHANT","t":2,"k":"word","c":["Shopkeeper","Antonio, in a Shakespeare title"],"tags":[]}
+{"a":"MIDNIGHT","t":1,"k":"word","c":["12 a.m.","Cinderella's deadline"],"tags":[]}
+{"a":"MINISTER","t":2,"k":"word","c":["Church leader","Cabinet member, abroad"],"tags":["world"]}
+{"a":"MINUTIAE","t":4,"k":"word","c":["Tiny details","Fine-print stuff"],"tags":[]}
+{"a":"MISCHIEF","t":2,"k":"word","c":["Naughtiness","Collective noun for mice"],"tags":[]}
+{"a":"MOLECULE","t":2,"k":"word","c":["H2O, for one","Buckyball, e.g."],"tags":["science"]}
+{"a":"MOMENTUM","t":2,"k":"word","c":["Mass times velocity","What a team on a hot streak has"],"tags":["science","sport"]}
+{"a":"MONOPOLY","t":1,"k":"word","c":["Game with Boardwalk and Park Place","Antitrust target"],"tags":["puzzles","home"]}
+{"a":"MOUNTAIN","t":1,"k":"word","c":["Everest or Denali","Kind of bike or goat"],"tags":["world"]}
+{"a":"MOVEMENT","t":2,"k":"word","c":["Section of a symphony","Cause with marchers"],"tags":["music"]}
+{"a":"MULTIPLY","t":1,"k":"word","c":["Use the times table","What Genesis says to do after being fruitful"],"tags":["mathcs"]}
+{"a":"MUSHROOM","t":1,"k":"word","c":["Portobello or shiitake","Grow rapidly"],"tags":["food"]}

@@ -1,0 +1,140 @@
+{"a":"RAH","t":2,"k":"word","c":["Cheerleader's cry","Pep rally syllable"],"tags":["sport"]}
+{"a":"REV","t":3,"k":"word","c":["Gun, as an engine","Step on the gas in neutral"],"tags":[]}
+{"a":"RUE","t":3,"k":"word","c":["Regret","Street, in French"],"tags":["world"]}
+{"a":"RHO","t":3,"k":"word","c":["Greek letter that looks like a P","Symbol for density, in physics"],"tags":["science","mathcs"]}
+{"a":"ROO","t":3,"k":"word","c":["Aussie hopper, for short","Kanga's kid"],"tags":[]}
+{"a":"RAD","t":3,"k":"word","c":["Awesome, in '80s slang","Unit of angle equal to about 57.3 degrees, for short"],"tags":["mathcs"]}
+{"a":"RAJ","t":4,"k":"word","c":["British rule in India","Era ended by Indian independence in 1947, with \"the\""],"tags":["world"]}
+{"a":"REC","t":3,"k":"word","c":["Kind of center with a gym, for short","Letter of support, briefly"],"tags":[]}
+{"a":"RBI","t":2,"k":"abbr","c":["Slugger's stat","Sac fly result: Abbr."],"tags":["sport"]}
+{"a":"RNA","t":2,"k":"abbr","c":["Messenger molecule in cells","Single-stranded genetic material: Abbr."],"tags":["science"]}
+{"a":"ROM","t":3,"k":"abbr","c":["Read-only memory, for short","Game file for an emulator"],"tags":["mathcs"]}
+{"a":"RPM","t":2,"k":"abbr","c":["Tachometer letters","45 or 33 1/3, for a record: Abbr."],"tags":["music"]}
+{"a":"RVS","t":2,"k":"abbr","c":["Campers, for short","Winnebagos, e.g.: Abbr."],"tags":["travel"]}
+{"a":"RTE","t":2,"k":"abbr","c":["GPS suggestion: Abbr.","66, for one: Abbr."],"tags":["travel"]}
+{"a":"REM","t":2,"k":"proper","c":["\"Losing My Religion\" band","Dream-stage sleep, for short"],"tags":["music","science"]}
+{"a":"RIO","t":1,"k":"proper","c":["Brazilian city, for short","Host of the 2016 Summer Olympics, familiarly"],"tags":["world","travel","sport"]}
+{"a":"RON","t":2,"k":"proper","c":["Harry Potter's best friend","Howard who directed \"Apollo 13\""],"tags":["film"]}
+{"a":"ROY","t":3,"k":"proper","c":["Rogers of Westerns","Family name on \"Succession\""],"tags":["film"]}
+{"a":"REX","t":3,"k":"proper","c":["T. ___ (dinosaur)","King, in Latin"],"tags":["science"]}
+{"a":"RCA","t":3,"k":"proper","c":["Old TV maker with a dog mascot","Elvis Presley's longtime record label"],"tags":["music"]}
+{"a":"RKO","t":4,"k":"proper","c":["Studio behind \"Citizen Kane\"","\"King Kong\" studio of 1933"],"tags":["film"]}
+{"a":"RIA","t":5,"k":"junk","c":["Narrow coastal inlet","Drowned river valley"],"tags":["world","science"]}
+{"a":"REO","t":5,"k":"junk","c":["Classic car named for Ransom E. Olds","___ Speedwagon"],"tags":["music"]}
+{"a":"SAD","t":1,"k":"word","c":["Unhappy","Blue"],"tags":[]}
+{"a":"SAG","t":2,"k":"word","c":["Droop","Hang loosely in the middle"],"tags":[]}
+{"a":"SAP","t":2,"k":"word","c":["Maple syrup source","Gullible sort"],"tags":["food"]}
+{"a":"SAT","t":1,"k":"word","c":["Took a chair","Posed for a portrait"],"tags":[]}
+{"a":"SAW","t":1,"k":"word","c":["Lumber cutter","Old saying"],"tags":[]}
+{"a":"SAY","t":1,"k":"word","c":["Utter","\"For example ...\""],"tags":[]}
+{"a":"SEA","t":1,"k":"word","c":["Ocean","Red or Black body of water"],"tags":["world"]}
+{"a":"SEE","t":1,"k":"word","c":["Use one's eyes","Bishop's jurisdiction"],"tags":[]}
+{"a":"SET","t":1,"k":"word","c":["Group of matching dishes","Card game of matching shapes, colors and shadings"],"tags":["puzzles","mathcs"]}
+{"a":"SEW","t":1,"k":"word","c":["Use a needle and thread","Wrap (up), as a win"],"tags":[]}
+{"a":"SHE","t":1,"k":"word","c":["That woman","\"___ Loves You\" (Beatles hit)"],"tags":["music"]}
+{"a":"SHY","t":1,"k":"word","c":["Bashful","Short (of)"],"tags":[]}
+{"a":"SIN","t":1,"k":"word","c":["Greed or envy","Trig function: Abbr."],"tags":["mathcs"]}
+{"a":"SIP","t":1,"k":"word","c":["Small drink","Nurse, as a hot tea"],"tags":["food"]}
+{"a":"SIR","t":1,"k":"word","c":["Knight's title","What Elton John became in 1998"],"tags":["music"]}
+{"a":"SIS","t":1,"k":"word","c":["Bro's sibling","Family nickname"],"tags":[]}
+{"a":"SIT","t":1,"k":"word","c":["Take a seat","Dog trainer's command"],"tags":[]}
+{"a":"SIX","t":1,"k":"word","c":["Half a dozen","Smallest perfect number"],"tags":["mathcs"]}
+{"a":"SKI","t":1,"k":"word","c":["Glide down a slope","Compete in a slalom"],"tags":["sport"]}
+{"a":"SKY","t":1,"k":"word","c":["Home of the clouds","The limit, proverbially"],"tags":[]}
+{"a":"SLY","t":1,"k":"word","c":["Cunning","Stallone, to friends"],"tags":["film"]}
+{"a":"SOB","t":1,"k":"word","c":["Cry hard","Kind of story meant to win sympathy"],"tags":[]}
+{"a":"SOD","t":2,"k":"word","c":["Lawn in rolls","Instant yard, of a sort"],"tags":[]}
+{"a":"SON","t":1,"k":"word","c":["Daughter's brother","Junior, to Senior"],"tags":[]}
+{"a":"SOW","t":2,"k":"word","c":["Plant, as seeds","Female pig"],"tags":[]}
+{"a":"SOY","t":1,"k":"word","c":["Kind of sauce for sushi","Tofu bean"],"tags":["food"]}
+{"a":"SPA","t":1,"k":"word","c":["Place for a massage","Belgian town whose name became a word for resorts"],"tags":["travel","world"]}
+{"a":"SPY","t":1,"k":"word","c":["James Bond, for one","Mole"],"tags":["film"]}
+{"a":"STY","t":2,"k":"word","c":["Pig's pen","Messy room, metaphorically"],"tags":[]}
+{"a":"SUB","t":1,"k":"word","c":["Long sandwich","Bench player"],"tags":["food","sport"]}
+{"a":"SUE","t":1,"k":"word","c":["Take to court","Johnny Cash's \"A Boy Named ___\""],"tags":["music"]}
+{"a":"SUM","t":1,"k":"word","c":["Addition result","What a capital sigma denotes, in math"],"tags":["mathcs"]}
+{"a":"SUN","t":1,"k":"word","c":["Our star","Phoenix hoopster"],"tags":["science","sport"]}
+{"a":"SAX","t":2,"k":"word","c":["Jazz horn, for short","Instrument for Lisa Simpson, briefly"],"tags":["music"]}
+{"a":"SKA","t":3,"k":"word","c":["Jamaican music genre","Precursor of reggae"],"tags":["music"]}
+{"a":"SAC","t":3,"k":"word","c":["Baglike structure","Bunt that advances a runner, for short"],"tags":["science","sport"]}
+{"a":"SIC","t":3,"k":"word","c":["Bracketed word after a quoted error","\"Attack!,\" to a dog"],"tags":[]}
+{"a":"SOL","t":3,"k":"word","c":["Note after fa","Sun, in Spanish"],"tags":["music"]}
+{"a":"SUP","t":3,"k":"word","c":["\"How's it going?,\" slangily","Dine"],"tags":[]}
+{"a":"SIM","t":3,"k":"word","c":["Flight ___ (pilot trainer, for short)","Kind of card in a cellphone"],"tags":["mathcs"]}
+{"a":"SHH","t":2,"k":"word","c":["\"Quiet!\"","Librarian's sound"],"tags":[]}
+{"a":"SOS","t":1,"k":"abbr","c":["Distress signal","Three dots, three dashes, three dots"],"tags":[]}
+{"a":"SUV","t":1,"k":"abbr","c":["Big family vehicle, for short","Explorer or Tahoe: Abbr."],"tags":["travel"]}
+{"a":"SEC","t":2,"k":"abbr","c":["Short time, for short","Wall Street watchdog: Abbr."],"tags":[]}
+{"a":"SGT","t":2,"k":"abbr","c":["___ Pepper","Army rank above cpl."],"tags":["music"]}
+{"a":"SPF","t":2,"k":"abbr","c":["Sunscreen bottle letters","30 or 50, on a lotion label: Abbr."],"tags":["travel"]}
+{"a":"SQL","t":4,"k":"abbr","c":["Database query language, for short","Language with SELECT and JOIN: Abbr."],"tags":["mathcs"]}
+{"a":"SRS","t":2,"k":"abbr","c":["12th graders: Abbr.","Prom attendees: Abbr."],"tags":[]}
+{"a":"SEN","t":2,"k":"abbr","c":["D.C. lawmaker: Abbr.","One of 100 on Capitol Hill: Abbr."],"tags":[]}
+{"a":"SNL","t":2,"k":"proper","c":["Lorne Michaels's sketch show, for short","Show with \"Weekend Update,\" briefly"],"tags":["film"]}
+{"a":"SAM","t":1,"k":"proper","c":["Uncle ___","Frodo's loyal companion"],"tags":["film"]}
+{"a":"SAL","t":3,"k":"proper","c":["Mule in the song \"Erie Canal\"","Khan who founded Khan Academy"],"tags":["music","mathcs"]}
+{"a":"SID","t":3,"k":"proper","c":["Caesar of early TV comedy","Toy-torturing kid in \"Toy Story\""],"tags":["film"]}
+{"a":"STU","t":3,"k":"proper","c":["Disco ___ of \"The Simpsons\"","Pickles on \"Rugrats\""],"tags":["film"]}
+{"a":"SRI","t":3,"k":"foreign","c":["___ Lanka","Hindu title of respect"],"tags":["world"]}
+{"a":"SEL","t":4,"k":"foreign","c":["Salt, in French","Seasoning on a Parisian table"],"tags":["food","world"]}
+{"a":"SUR","t":4,"k":"foreign","c":["South, in Spanish","On, in French"],"tags":["world"]}
+{"a":"SAN","t":3,"k":"junk","c":["___ Francisco","Japanese honorific"],"tags":["world"]}
+{"a":"STE","t":4,"k":"junk","c":["Sault ___ Marie","Fr. holy woman"],"tags":["world"]}
+{"a":"SSE","t":3,"k":"junk","c":["Opposite of NNW","Direction from Chicago to Miami: Abbr."],"tags":[]}
+{"a":"SST","t":4,"k":"junk","c":["Concorde, e.g.: Abbr.","Retired fast flier: Abbr."],"tags":["travel"]}
+{"a":"STA","t":3,"k":"junk","c":["RR stop","Depot: Abbr."],"tags":["travel"]}
+{"a":"TAB","t":1,"k":"word","c":["Bar bill","Browser feature"],"tags":["mathcs"]}
+{"a":"TAD","t":2,"k":"word","c":["Little bit","Skosh"],"tags":[]}
+{"a":"TAG","t":1,"k":"word","c":["Playground game","Graffiti signature"],"tags":["puzzles"]}
+{"a":"TAN","t":1,"k":"word","c":["Light brown","Convert into leather"],"tags":[]}
+{"a":"TAP","t":1,"k":"word","c":["Faucet","Dance with metal-soled shoes"],"tags":["music"]}
+{"a":"TAR","t":2,"k":"word","c":["Road-paving goo","Sailor, in old slang"],"tags":[]}
+{"a":"TAX","t":1,"k":"word","c":["April 15 payment","Strain"],"tags":[]}
+{"a":"TEA","t":1,"k":"word","c":["Earl Grey, e.g.","Gossip, in modern slang"],"tags":["food"]}
+{"a":"TEE","t":1,"k":"word","c":["Golf ball peg","Casual shirt"],"tags":["sport"]}
+{"a":"TEN","t":1,"k":"word","c":["Number of fingers","Card just below a jack"],"tags":["puzzles","mathcs"]}
+{"a":"THE","t":1,"k":"word","c":["Most common word in English","Definite article"],"tags":["puzzles"]}
+{"a":"TIC","t":3,"k":"word","c":["Nervous twitch","Start of a three-in-a-row game"],"tags":["puzzles"]}
+{"a":"TIE","t":1,"k":"word","c":["Neckwear","Draw"],"tags":["sport"]}
+{"a":"TIN","t":2,"k":"word","c":["Can metal","Element with the symbol Sn"],"tags":["science"]}
+{"a":"TIP","t":1,"k":"word","c":["Gratuity","Helpful hint"],"tags":[]}
+{"a":"TOE","t":1,"k":"word","c":["Foot digit","___ the line (conform)"],"tags":[]}
+{"a":"TON","t":1,"k":"word","c":["2,000 pounds","Whole lot"],"tags":[]}
+{"a":"TOO","t":1,"k":"word","c":["Also","Excessively"],"tags":[]}
+{"a":"TOP","t":1,"k":"word","c":["Spinning toy","Outdo"],"tags":[]}
+{"a":"TOT","t":1,"k":"word","c":["Toddler","Add (up)"],"tags":[]}
+{"a":"TOW","t":1,"k":"word","c":["Haul, as a stalled car","Ski lift with a rope"],"tags":[]}
+{"a":"TOY","t":1,"k":"word","c":["Plaything","Kind of poodle"],"tags":[]}
+{"a":"TRY","t":1,"k":"word","c":["Attempt","Rugby score"],"tags":["sport"]}
+{"a":"TUB","t":1,"k":"word","c":["Bath vessel","Margarine container"],"tags":[]}
+{"a":"TUG","t":1,"k":"word","c":["Pull hard","Harbor boat"],"tags":[]}
+{"a":"TWO","t":1,"k":"word","c":["Pair","The only even prime"],"tags":["mathcs"]}
+{"a":"TAO","t":3,"k":"word","c":["\"The way,\" in Chinese philosophy","Principle in the title of a Lao-tzu classic"],"tags":["world"]}
+{"a":"TAT","t":3,"k":"word","c":["Bit of body ink, for short","Tit for ___"],"tags":[]}
+{"a":"TAU","t":3,"k":"word","c":["Greek T","Constant equal to two pi, to some math fans"],"tags":["mathcs"]}
+{"a":"THY","t":3,"k":"word","c":["Your, in the Bible","Quaker's possessive"],"tags":[]}
+{"a":"TIS","t":3,"k":"word","c":["\"___ the season ...\"","Carol contraction"],"tags":["music"]}
+{"a":"TSK","t":3,"k":"word","c":["Scolding syllable","\"Shame on you!\""],"tags":[]}
+{"a":"TUX","t":2,"k":"word","c":["Prom rental","Penguin's apparent attire, informally"],"tags":[]}
+{"a":"TAM","t":4,"k":"word","c":["Scottish cap","Beret's pompom-topped cousin"],"tags":["world"]}
+{"a":"TIX","t":3,"k":"word","c":["Admission passes, informally","Box office buys, for short"],"tags":[]}
+{"a":"TOR","t":4,"k":"word","c":["Rocky hill","Craggy peak on Dartmoor"],"tags":["world"]}
+{"a":"TUT","t":3,"k":"proper","c":["Boy king of Egypt","Half of a reproachful cluck"],"tags":["world"]}
+{"a":"TED","t":2,"k":"proper","c":["Kind of talk with \"ideas worth spreading\"","Coach Lasso of TV"],"tags":["film"]}
+{"a":"TIM","t":2,"k":"proper","c":["Apple CEO Cook","Burton who directed \"Beetlejuice\""],"tags":["film"]}
+{"a":"TOM","t":1,"k":"proper","c":["Jerry's cartoon pursuer","Male turkey"],"tags":["film"]}
+{"a":"TEX","t":3,"k":"proper","c":["Cowboy's nickname","Typesetting system created by Donald Knuth"],"tags":["mathcs"]}
+{"a":"TBA","t":2,"k":"abbr","c":["Schedule placeholder: Abbr.","\"Details to come\" letters"],"tags":[]}
+{"a":"TNT","t":2,"k":"abbr","c":["Explosive letters","AC/DC song with the chant \"Oi! Oi! Oi!\""],"tags":["music"]}
+{"a":"TLC","t":2,"k":"abbr","c":["Gentle attention, for short","\"Waterfalls\" trio"],"tags":["music"]}
+{"a":"TSA","t":2,"k":"abbr","c":["Airport screening org.","Org. with a PreCheck program"],"tags":["travel"]}
+{"a":"TVS","t":1,"k":"abbr","c":["Sets in dens","Flat screens, e.g."],"tags":[]}
+{"a":"TKO","t":3,"k":"abbr","c":["Ref's ring decision","Fight stopper, for short"],"tags":["sport"]}
+{"a":"TMI","t":2,"k":"abbr","c":["\"I didn't need to hear that,\" in a text","Response to oversharing: Abbr."],"tags":[]}
+{"a":"TDS","t":2,"k":"abbr","c":["Six-pt. scores","End zone celebrations' causes, briefly"],"tags":["sport"]}
+{"a":"TSP","t":2,"k":"abbr","c":["Recipe amt.","One-third of a tbsp."],"tags":["food"]}
+{"a":"TUE","t":2,"k":"abbr","c":["Day after Mon.","Election Day, e.g.: Abbr."],"tags":[]}
+{"a":"TIA","t":3,"k":"foreign","c":["Aunt, in Spanish","Madre's hermana"],"tags":["world"]}
+{"a":"TET","t":3,"k":"foreign","c":["Vietnamese New Year","Lunar holiday in Hanoi"],"tags":["world"]}
+{"a":"TRI","t":3,"k":"junk","c":["Prefix with cycle or angle","Three, as a prefix"],"tags":[]}
+{"a":"TRA","t":4,"k":"junk","c":["___ la la","Refrain syllable"],"tags":["music"]}

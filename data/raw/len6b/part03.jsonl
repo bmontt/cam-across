@@ -1,0 +1,134 @@
+{"a":"MADRID","t":1,"k":"proper","c":["Capital of Spain","Home of the Prado"],"tags":["world"]}
+{"a":"MAGNET","t":1,"k":"word","c":["Fridge-door sticker","It has two poles but no flag"],"tags":["science"]}
+{"a":"MAILED","t":1,"k":"word","c":["Sent by post","Dropped in a blue box"],"tags":[]}
+{"a":"MAKEUP","t":1,"k":"word","c":["Lipstick and mascara","Kind of exam for an absent student"],"tags":[]}
+{"a":"MALLET","t":2,"k":"word","c":["Croquet club","Xylophone striker"],"tags":["music","sport"]}
+{"a":"MAMMAL","t":1,"k":"word","c":["Whale or human","Platypus, surprisingly to some"],"tags":["science"]}
+{"a":"MANAGE","t":1,"k":"word","c":["Run, as a store","Get by"],"tags":[]}
+{"a":"MANNER","t":2,"k":"word","c":["Way of doing something","Bearing"],"tags":[]}
+{"a":"MANTLE","t":3,"k":"word","c":["Layer between Earth's crust and core","Cloak of responsibility"],"tags":["science"]}
+{"a":"MANUAL","t":2,"k":"word","c":["Instruction booklet","Having a stick shift"],"tags":[]}
+{"a":"MARBLE","t":2,"k":"word","c":["Stone of many statues","Small glass sphere for a shooter"],"tags":[]}
+{"a":"MARGIN","t":2,"k":"word","c":["Edge of a page","Where Fermat said his proof would not fit"],"tags":["mathcs"]}
+{"a":"MARINA","t":2,"k":"word","c":["Boat basin","Place for slips"],"tags":["travel"]}
+{"a":"MARKER","t":1,"k":"word","c":["Whiteboard pen","Board game token"],"tags":["puzzles"]}
+{"a":"MARKET","t":1,"k":"word","c":["Place to buy produce","Bull or bear follower"],"tags":["food"]}
+{"a":"MAROON","t":3,"k":"word","c":["Dark brownish red","Strand on an island"],"tags":[]}
+{"a":"MARVEL","t":2,"k":"word","c":["Comics publisher of the Avengers","Be filled with wonder"],"tags":["film"]}
+{"a":"MASCOT","t":2,"k":"word","c":["Costumed team symbol","Phillie Phanatic, for one"],"tags":["sport"]}
+{"a":"MASHED","t":1,"k":"word","c":["Like some potatoes","Smooshed"],"tags":["food"]}
+{"a":"MASTER","t":1,"k":"word","c":["Expert","Kind of key or bedroom"],"tags":[]}
+{"a":"MATRIX","t":2,"k":"word","c":["Rectangular array of numbers","1999 film with a red pill and a blue pill, with \"The\""],"tags":["mathcs","film"]}
+{"a":"MATTER","t":1,"k":"word","c":["Be important","Anything with mass"],"tags":["science"]}
+{"a":"MATURE","t":2,"k":"word","c":["Fully grown","Age, as cheese"],"tags":[]}
+{"a":"MAYHEM","t":3,"k":"word","c":["Chaos","Pandemonium"],"tags":[]}
+{"a":"MEADOW","t":2,"k":"word","c":["Grassy field","Lea"],"tags":[]}
+{"a":"MEDALS","t":1,"k":"word","c":["Olympic prizes","Gold, silver and bronze"],"tags":["sport"]}
+{"a":"MEDIAN","t":2,"k":"word","c":["Middle value in a data set","Strip dividing a highway"],"tags":["mathcs"]}
+{"a":"MEDLEY","t":2,"k":"word","c":["Mix of songs","Swim race with four strokes"],"tags":["music","sport"]}
+{"a":"MELLOW","t":2,"k":"word","c":["Laid-back","Soften with age"],"tags":[]}
+{"a":"MELODY","t":1,"k":"word","c":["Tune","What the lead sings while others harmonize"],"tags":["music"]}
+{"a":"MELTED","t":1,"k":"word","c":["Turned to liquid","Like the cheese in fondue"],"tags":["food"]}
+{"a":"MEMBER","t":1,"k":"word","c":["One who belongs to a club","Element of a set"],"tags":["mathcs"]}
+{"a":"MEMOIR","t":3,"k":"word","c":["Life story written by its subject","First-person bookshelf section"],"tags":[]}
+{"a":"MEMORY","t":1,"k":"word","c":["Ability to recall","What RAM provides"],"tags":["mathcs"]}
+{"a":"MENTOR","t":2,"k":"word","c":["Wise adviser","Guide for a protege"],"tags":[]}
+{"a":"MERGER","t":2,"k":"word","c":["Corporate combination","Deal reviewed by antitrust lawyers"],"tags":[]}
+{"a":"METEOR","t":2,"k":"word","c":["Shooting star","Streak in the Perseids"],"tags":["science"]}
+{"a":"METHOD","t":2,"k":"word","c":["Way of doing things","Function belonging to a class, in programming"],"tags":["mathcs"]}
+{"a":"METRIC","t":2,"k":"word","c":["Measurement system based on tens","Distance function, in math"],"tags":["mathcs","science"]}
+{"a":"MIDDLE","t":1,"k":"word","c":["Center","Kind of school or name"],"tags":[]}
+{"a":"MIGHTY","t":2,"k":"word","c":["Very strong","Like Casey, in a baseball poem"],"tags":["sport"]}
+{"a":"MINGLE","t":2,"k":"word","c":["Circulate at a party","Work the room"],"tags":[]}
+{"a":"MINION","t":2,"k":"word","c":["Yellow henchman in \"Despicable Me\"","Underling"],"tags":["film"]}
+{"a":"MINUET","t":4,"k":"word","c":["Stately ballroom dance","Dance in 3/4 time often paired with a trio"],"tags":["music"]}
+{"a":"MINUTE","t":1,"k":"word","c":["Sixty seconds","Tiny"],"tags":[]}
+{"a":"MIRAGE","t":2,"k":"word","c":["Desert illusion","Oasis that isn't"],"tags":["science"]}
+{"a":"MIRROR","t":1,"k":"word","c":["Looking glass","Copy precisely"],"tags":[]}
+{"a":"MISHAP","t":3,"k":"word","c":["Minor accident","Spilled coffee, say"],"tags":[]}
+{"a":"MITTEN","t":2,"k":"word","c":["Hand warmer without separate fingers","Shape of Michigan's Lower Peninsula"],"tags":["world"]}
+{"a":"MOBILE","t":2,"k":"word","c":["Easily moved","Hanging sculpture over a crib"],"tags":[]}
+{"a":"MODELS","t":1,"k":"word","c":["Runway walkers","Mathematical simulations"],"tags":["mathcs"]}
+{"a":"MODERN","t":1,"k":"word","c":["Up-to-date","Kind of art at MoMA"],"tags":[]}
+{"a":"MODEST","t":2,"k":"word","c":["Humble","Not large, as an income"],"tags":[]}
+{"a":"MODIFY","t":2,"k":"word","c":["Change slightly","Do an adverb's job"],"tags":[]}
+{"a":"MODULE","t":3,"k":"word","c":["Unit of a course or a spacecraft","Importable unit of code"],"tags":["mathcs"]}
+{"a":"MODULO","t":4,"k":"word","c":["Remainder operation, in math","With respect to a given divisor"],"tags":["mathcs"]}
+{"a":"MOMENT","t":1,"k":"word","c":["Brief instant","Product of force and distance, in physics"],"tags":["science"]}
+{"a":"MONACO","t":2,"k":"proper","c":["Tiny country on the French Riviera","Grand Prix host with a famous casino"],"tags":["world","sport"]}
+{"a":"MONKEY","t":1,"k":"word","c":["Banana-loving primate","Kind of wrench or bars"],"tags":["science"]}
+{"a":"MOSAIC","t":3,"k":"word","c":["Picture made of small tiles","Art of tesserae"],"tags":[]}
+{"a":"MOTHER","t":1,"k":"word","c":["Parent honored in May","___ Nature"],"tags":[]}
+{"a":"MOTION","t":1,"k":"word","c":["Movement","Proposal at a meeting"],"tags":[]}
+{"a":"MOTIVE","t":2,"k":"word","c":["Reason for acting","What a detective seeks along with means and opportunity"],"tags":[]}
+{"a":"MOTORS","t":2,"k":"word","c":["Engines","Drives along"],"tags":[]}
+{"a":"MOUSSE","t":2,"k":"word","c":["Airy chocolate dessert","Hair-styling foam"],"tags":["food"]}
+{"a":"MOVIES","t":1,"k":"word","c":["Films","Multiplex offerings"],"tags":["film"]}
+{"a":"MOZART","t":2,"k":"proper","c":["Composer of \"The Magic Flute\"","Salzburg-born prodigy"],"tags":["music"]}
+{"a":"MUFFIN","t":1,"k":"word","c":["Blueberry bakery item","Cupcake's less sweet cousin"],"tags":["food"]}
+{"a":"MUMBLE","t":2,"k":"word","c":["Speak unclearly","Talk into one's chin"],"tags":[]}
+{"a":"MUPPET","t":2,"k":"word","c":["Kermit or Fozzie","Jim Henson creation"],"tags":["film"]}
+{"a":"MURALS","t":2,"k":"word","c":["Wall paintings","Diego Rivera works"],"tags":[]}
+{"a":"MUSCLE","t":1,"k":"word","c":["Biceps or triceps","Force one's way (in)"],"tags":["science"]}
+{"a":"MUSEUM","t":1,"k":"word","c":["Place to see art exhibits","Building with a gift shop at the exit, often"],"tags":["travel"]}
+{"a":"MUSSEL","t":3,"k":"word","c":["Shellfish often steamed","Bivalve in moules frites"],"tags":["food"]}
+{"a":"MUTINY","t":3,"k":"word","c":["Revolt at sea","What happened on the Bounty"],"tags":["world"]}
+{"a":"MUTUAL","t":2,"k":"word","c":["Shared by two","Kind of fund"],"tags":[]}
+{"a":"MUZZLE","t":3,"k":"word","c":["Dog's snout","Silence"],"tags":[]}
+{"a":"MYRIAD","t":3,"k":"word","c":["Countless","Ten thousand, to the ancient Greeks"],"tags":["mathcs"]}
+{"a":"MYSELF","t":1,"k":"word","c":["\"All by ___\" (alone)","Word after \"I\" for emphasis"],"tags":[]}
+{"a":"MYSTIC","t":3,"k":"word","c":["Spiritual seer","Connecticut seaport in a 1988 pizza film's title"],"tags":["film"]}
+{"a":"MONDAY","t":1,"k":"proper","c":["Start of the workweek","Day of the easiest New York Times crossword"],"tags":["puzzles"]}
+{"a":"MAITAI","t":3,"k":"phrase","c":["Rum cocktail with orgeat","Tiki bar order"],"tags":["food"]}
+{"a":"MEOWED","t":2,"k":"word","c":["Made a cat sound","Asked for kibble, maybe"],"tags":[]}
+{"a":"NACHOS","t":1,"k":"word","c":["Chips topped with melted cheese","Stadium snack with jalapenos"],"tags":["food"]}
+{"a":"NAPKIN","t":1,"k":"word","c":["Lap protector at dinner","Place setting item folded into a swan, perhaps"],"tags":["food"]}
+{"a":"NARROW","t":1,"k":"word","c":["Not wide","Like a close escape"],"tags":[]}
+{"a":"NATION","t":1,"k":"word","c":["Country","Body with a flag and an anthem"],"tags":["world"]}
+{"a":"NATIVE","t":2,"k":"word","c":["Born in a place","Built for a specific platform, as an app"],"tags":["mathcs"]}
+{"a":"NATURE","t":1,"k":"word","c":["The great outdoors","Nurture's counterpart in a debate"],"tags":["science"]}
+{"a":"NEARBY","t":1,"k":"word","c":["Close at hand","Within walking distance"],"tags":[]}
+{"a":"NEARLY","t":1,"k":"word","c":["Almost","Not quite"],"tags":[]}
+{"a":"NEATLY","t":2,"k":"word","c":["In a tidy way","How a well-made bed is tucked"],"tags":[]}
+{"a":"NEBULA","t":3,"k":"word","c":["Cloud of gas and dust in space","Star nursery"],"tags":["science"]}
+{"a":"NECTAR","t":2,"k":"word","c":["Sweet liquid that bees collect","Drink of the Greek gods"],"tags":["science","food"]}
+{"a":"NEEDED","t":1,"k":"word","c":["Required","Couldn't do without"],"tags":[]}
+{"a":"NEEDLE","t":1,"k":"word","c":["Sewing tool","Tease"],"tags":[]}
+{"a":"NEPHEW","t":2,"k":"word","c":["Sibling's son","Huey, Dewey or Louie, to Donald"],"tags":["film"]}
+{"a":"NERVES","t":2,"k":"word","c":["Jitters","Signal carriers in the body"],"tags":["science"]}
+{"a":"NESTED","t":3,"k":"word","c":["Placed one inside another","Like loops within loops"],"tags":["mathcs"]}
+{"a":"NESTLE","t":3,"k":"word","c":["Snuggle","Settle in cozily"],"tags":[]}
+{"a":"NEURON","t":3,"k":"word","c":["Brain cell","Cell with an axon"],"tags":["science"]}
+{"a":"NEWARK","t":2,"k":"proper","c":["New Jersey's most populous city","Home of the Prudential Center and hockey's Devils"],"tags":["home","sport"]}
+{"a":"NEWEST","t":1,"k":"word","c":["Most recently made","Hot off the presses, superlatively"],"tags":[]}
+{"a":"NEWTON","t":2,"k":"proper","c":["Scientist with three laws of motion","Unit of force"],"tags":["science"]}
+{"a":"NIBBLE","t":2,"k":"word","c":["Take small bites","Half a byte"],"tags":["mathcs","food"]}
+{"a":"NICKEL","t":1,"k":"word","c":["Five-cent coin","Element with the symbol Ni"],"tags":["science"]}
+{"a":"NIECES","t":2,"k":"word","c":["Sibling's daughters","Some guests at a family reunion"],"tags":[]}
+{"a":"NIMBLE","t":2,"k":"word","c":["Quick and agile","Like Jack in a candlestick rhyme"],"tags":[]}
+{"a":"NINETY","t":1,"k":"word","c":["Degrees in a right angle","Number of feet between baseball bases"],"tags":["mathcs","sport"]}
+{"a":"NODDED","t":2,"k":"word","c":["Signaled yes with the head","Drifted (off)"],"tags":[]}
+{"a":"NOISES","t":1,"k":"word","c":["Sounds","Bumps in the night"],"tags":[]}
+{"a":"NOMADS","t":3,"k":"word","c":["Wanderers with no fixed home","People who move with the seasons"],"tags":["world"]}
+{"a":"NOODLE","t":1,"k":"word","c":["Strand of pasta","Improvise idly on a guitar"],"tags":["food","music"]}
+{"a":"NORMAL","t":1,"k":"word","c":["Usual","Perpendicular, in geometry"],"tags":["mathcs"]}
+{"a":"NORWAY","t":1,"k":"proper","c":["Land of fjords","Country that awards the Nobel Peace Prize"],"tags":["world"]}
+{"a":"NOTARY","t":3,"k":"word","c":["Official who witnesses signatures","One with a stamp and a seal"],"tags":[]}
+{"a":"NOTICE","t":1,"k":"word","c":["Become aware of","Two weeks' ___"],"tags":[]}
+{"a":"NOTION","t":2,"k":"word","c":["Idea","Sewing supply such as a button or zipper"],"tags":[]}
+{"a":"NOUGAT","t":3,"k":"word","c":["Chewy candy bar filling","Confection of honey, nuts and egg white"],"tags":["food"]}
+{"a":"NOVELS","t":1,"k":"word","c":["Long works of fiction","Austen's output"],"tags":[]}
+{"a":"NOVICE","t":2,"k":"word","c":["Beginner","Division for first-year debaters"],"tags":[]}
+{"a":"NOZZLE","t":2,"k":"word","c":["End of a hose","Spray controller"],"tags":[]}
+{"a":"NUANCE","t":3,"k":"word","c":["Subtle shade of meaning","What a blunt take lacks"],"tags":[]}
+{"a":"NUDGED","t":2,"k":"word","c":["Pushed gently","Reminded politely"],"tags":[]}
+{"a":"NUGGET","t":2,"k":"word","c":["Lump of gold","Denver NBA player"],"tags":["sport","food"]}
+{"a":"NUMBER","t":1,"k":"word","c":["Seven or eleven","Less able to feel"],"tags":["mathcs"]}
+{"a":"NURSES","t":1,"k":"word","c":["Hospital caregivers","Sips slowly"],"tags":[]}
+{"a":"NUTMEG","t":2,"k":"word","c":["Eggnog spice","Soccer move that sends the ball between a defender's legs"],"tags":["food","sport"]}
+{"a":"NOBODY","t":1,"k":"word","c":["Not a single person","Odysseus's alias when tricking the Cyclops"],"tags":[]}
+{"a":"NOTYET","t":1,"k":"phrase","c":["\"Be patient\"","Reply to an impatient \"Is it ready?\""],"tags":[]}
+{"a":"NEVADA","t":1,"k":"proper","c":["The Silver State","State whose name is Spanish for \"snow-covered\""],"tags":["world"]}
+{"a":"NAMELY","t":3,"k":"word","c":["That is to say","Viz., spelled out"],"tags":[]}
+{"a":"NINTHS","t":3,"k":"word","c":["Final innings, usually","Fractions equal to about 11%"],"tags":["sport","mathcs"]}
+{"a":"NORDIC","t":3,"k":"word","c":["Scandinavian","Kind of skiing with free heels"],"tags":["sport","world"]}

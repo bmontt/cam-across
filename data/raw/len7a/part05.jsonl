@@ -1,0 +1,138 @@
+{"a": "HANGOUT", "t": 2, "k": "word", "c": ["Favorite spot to spend time with friends", "Casual get-together"], "tags": []}
+{"a": "HANSOLO", "t": 2, "k": "proper", "c": ["Pilot of the Millennium Falcon", "Harrison Ford role in \"Star Wars\""], "tags": ["film"]}
+{"a": "HARBORS", "t": 2, "k": "word", "c": ["Sheltered ports", "Holds, as a grudge"], "tags": ["travel"]}
+{"a": "HARDEST", "t": 1, "k": "word", "c": ["Most difficult", "Like a Saturday crossword, among the week's"], "tags": ["puzzles"]}
+{"a": "HARMONY", "t": 2, "k": "word", "c": ["Pleasing combination of musical notes", "What barbershop quartets sing in"], "tags": ["music"]}
+{"a": "HARNESS", "t": 3, "k": "word", "c": ["Straps for a sled dog or a rock climber", "Put to productive use, as wind power"], "tags": []}
+{"a": "HARVEST", "t": 2, "k": "word", "c": ["Gathering of crops", "Kind of moon in September"], "tags": ["food"]}
+{"a": "HASBEEN", "t": 3, "k": "phrase", "c": ["Star whose fame faded", "One no longer on the A-list"], "tags": []}
+{"a": "HASHTAG", "t": 2, "k": "word", "c": ["Social media label starting with #", "Trending topic marker"], "tags": ["mathcs"]}
+{"a": "HAYRIDE", "t": 3, "k": "word", "c": ["Autumn outing in a wagon", "Pumpkin patch attraction"], "tags": []}
+{"a": "HAYWIRE", "t": 3, "k": "word", "c": ["Out of control", "Where a malfunctioning machine goes"], "tags": []}
+{"a": "HEADSET", "t": 2, "k": "word", "c": ["Earphones with a microphone", "Gear for a gamer or a call center agent"], "tags": []}
+{"a": "HEADSUP", "t": 2, "k": "phrase", "c": ["\"Look out!\"", "Advance warning"], "tags": []}
+{"a": "HEALTHY", "t": 1, "k": "word", "c": ["In good shape", "Like a diet rich in vegetables"], "tags": ["food"]}
+{"a": "HEARSAY", "t": 3, "k": "word", "c": ["Secondhand information", "Testimony that often prompts an objection"], "tags": []}
+{"a": "HEATERS", "t": 2, "k": "word", "c": ["Warming devices", "Fastballs, in baseball slang"], "tags": ["sport"]}
+{"a": "HEAVENS", "t": 2, "k": "word", "c": ["Sky above", "\"Good ___!\""], "tags": []}
+{"a": "HECTARE", "t": 4, "k": "word", "c": ["Metric unit of land area", "10,000 square meters"], "tags": ["mathcs", "world"]}
+{"a": "HEIRESS", "t": 3, "k": "word", "c": ["Woman who inherits a fortune", "Paris Hilton, famously"], "tags": []}
+{"a": "HELIXES", "t": 4, "k": "word", "c": ["Spiral shapes", "Shapes of DNA strands and corkscrews"], "tags": ["science", "mathcs"]}
+{"a": "HEROICS", "t": 3, "k": "word", "c": ["Brave deeds", "Last-minute feats that save the game"], "tags": ["sport"]}
+{"a": "HEROINE", "t": 2, "k": "word", "c": ["Female protagonist", "Jane Eyre or Elizabeth Bennet"], "tags": []}
+{"a": "HERRING", "t": 3, "k": "word", "c": ["Fish that is often pickled", "Red ___ (misleading clue)"], "tags": ["food", "puzzles"]}
+{"a": "HEXAGON", "t": 2, "k": "word", "c": ["Six-sided shape", "Cell of a honeycomb"], "tags": ["mathcs"]}
+{"a": "HICKORY", "t": 3, "k": "word", "c": ["Hardwood used for smoking meat", "First word of a nursery rhyme about a mouse and a clock"], "tags": ["food"]}
+{"a": "HIGHWAY", "t": 1, "k": "word", "c": ["Major road", "Interstate, for one"], "tags": ["travel"]}
+{"a": "HIJINKS", "t": 4, "k": "word", "c": ["Playful mischief", "Shenanigans"], "tags": []}
+{"a": "HILLTOP", "t": 2, "k": "word", "c": ["Summit of a small rise", "Scenic spot for a castle"], "tags": []}
+{"a": "HISTORY", "t": 1, "k": "word", "c": ["Study of the past", "Browser record of visited pages"], "tags": ["world", "mathcs"]}
+{"a": "HOEDOWN", "t": 4, "k": "word", "c": ["Lively square dance party", "Movement of Copland's \"Rodeo\""], "tags": ["music"]}
+{"a": "HOLIDAY", "t": 1, "k": "word", "c": ["Thanksgiving or Labor Day", "Vacation, to a Brit"], "tags": ["travel"]}
+{"a": "HOLLAND", "t": 2, "k": "proper", "c": ["The Netherlands, informally", "Tom who plays Spider-Man"], "tags": ["world", "film"]}
+{"a": "HOMERUN", "t": 1, "k": "phrase", "c": ["Four-base hit", "Dinger"], "tags": ["sport"]}
+{"a": "HONESTY", "t": 2, "k": "word", "c": ["Truthfulness", "The best policy, in a saying"], "tags": []}
+{"a": "HORIZON", "t": 2, "k": "word", "c": ["Line where earth and sky meet", "Event ___ (edge of a black hole)"], "tags": ["science"]}
+{"a": "HORNETS", "t": 2, "k": "word", "c": ["Large stinging wasps", "Charlotte's NBA team"], "tags": ["sport", "science"]}
+{"a": "HOSTESS", "t": 2, "k": "word", "c": ["Woman who greets guests at a restaurant", "Twinkies maker"], "tags": ["food"]}
+{"a": "HOTDOGS", "t": 1, "k": "phrase", "c": ["Ballpark franks", "Shows off on the slopes"], "tags": ["food", "sport"]}
+{"a": "HOTLINE", "t": 3, "k": "word", "c": ["Phone number for urgent calls", "Direct link between world leaders"], "tags": []}
+{"a": "HOTSEAT", "t": 3, "k": "phrase", "c": ["Uncomfortable position under scrutiny", "Where a struggling coach sits, figuratively"], "tags": ["sport"]}
+{"a": "HOTTEST", "t": 1, "k": "word", "c": ["Most popular right now", "Like Venus, among the planets"], "tags": ["science"]}
+{"a": "HOTTUBS", "t": 2, "k": "phrase", "c": ["Bubbling spa pools", "Places to soak after skiing"], "tags": ["travel"]}
+{"a": "HOUSTON", "t": 1, "k": "proper", "c": ["Most populous city in Texas", "Home of NASA's Johnson Space Center"], "tags": ["world", "science"]}
+{"a": "HUNDRED", "t": 1, "k": "word", "c": ["Ten times ten", "Number of U.S. senators"], "tags": ["mathcs"]}
+{"a": "HUNGARY", "t": 2, "k": "proper", "c": ["Country whose capital is Budapest", "Homeland of the Rubik's Cube"], "tags": ["world", "puzzles"]}
+{"a": "HUSBAND", "t": 1, "k": "word", "c": ["Married man", "Use sparingly, as resources"], "tags": []}
+{"a": "HYDRANT", "t": 2, "k": "word", "c": ["Curbside water source for firefighters", "Thing not to park in front of"], "tags": []}
+{"a": "HYGIENE", "t": 3, "k": "word", "c": ["Cleanliness habits", "Dental ___"], "tags": ["science"]}
+{"a": "ICEAGES", "t": 3, "k": "phrase", "c": ["Periods of widespread glaciers", "Times when mammoths roamed"], "tags": ["science"]}
+{"a": "ICEBERG", "t": 2, "k": "word", "c": ["Floating hazard for ships", "Crisp lettuce variety"], "tags": ["food", "science"]}
+{"a": "ICECUBE", "t": 2, "k": "phrase", "c": ["Frozen block in a drink", "Rapper who starred in \"Barbershop\""], "tags": ["music", "film"]}
+{"a": "ICEDTEA", "t": 2, "k": "phrase", "c": ["Cold brewed drink with lemon", "Half of an Arnold Palmer"], "tags": ["food"]}
+{"a": "ICELAND", "t": 2, "k": "proper", "c": ["Country whose capital is Reykjavik", "Island nation whose parliament is the Althing"], "tags": ["world", "travel"]}
+{"a": "ICERINK", "t": 2, "k": "phrase", "c": ["Place for figure skaters", "Zamboni's workplace"], "tags": ["sport"]}
+{"a": "ICICLES", "t": 2, "k": "word", "c": ["Frozen spikes hanging from a roof", "Winter drips that point down"], "tags": ["science"]}
+{"a": "IDEALLY", "t": 2, "k": "word", "c": ["In a perfect world", "If all goes to plan"], "tags": []}
+{"a": "IDOLIZE", "t": 3, "k": "word", "c": ["Admire greatly", "Put on a pedestal"], "tags": []}
+{"a": "IGNITED", "t": 3, "k": "word", "c": ["Set on fire", "Sparked"], "tags": ["science"]}
+{"a": "IGNORED", "t": 1, "k": "word", "c": ["Paid no attention to", "Left on read, say"], "tags": []}
+{"a": "IGUANAS", "t": 3, "k": "word", "c": ["Large tropical lizards", "Seaweed-eating swimmers of the Galápagos"], "tags": ["science"]}
+{"a": "ILLEGAL", "t": 2, "k": "word", "c": ["Against the law", "Like a move that breaks the rules of chess"], "tags": ["puzzles"]}
+{"a": "IMAGERY", "t": 3, "k": "word", "c": ["Vivid descriptive language", "Satellite pictures, collectively"], "tags": []}
+{"a": "IMAGINE", "t": 1, "k": "word", "c": ["Picture in the mind", "1971 John Lennon classic"], "tags": ["music"]}
+{"a": "IMITATE", "t": 2, "k": "word", "c": ["Copy", "Do an impression of"], "tags": []}
+{"a": "IMMENSE", "t": 2, "k": "word", "c": ["Huge", "Vast beyond measure"], "tags": []}
+{"a": "IMPASSE", "t": 4, "k": "word", "c": ["Deadlock", "Point where negotiations stall"], "tags": []}
+{"a": "IMPLIED", "t": 2, "k": "word", "c": ["Suggested without stating", "Logically entailed"], "tags": ["mathcs"]}
+{"a": "IMPORTS", "t": 2, "k": "word", "c": ["Goods brought in from abroad", "Lines at the top of a Python file"], "tags": ["mathcs", "world"]}
+{"a": "IMPRESS", "t": 2, "k": "word", "c": ["Wow", "Make a mark on"], "tags": []}
+{"a": "IMPROVE", "t": 1, "k": "word", "c": ["Get better", "Shave seconds off one's solving time, say"], "tags": ["puzzles"]}
+{"a": "INASNIT", "t": 4, "k": "phrase", "c": ["Peeved", "Huffy and showing it"], "tags": []}
+{"a": "INCLUDE", "t": 1, "k": "word", "c": ["Contain as a part", "Directive beginning with # in a C program"], "tags": ["mathcs"]}
+{"a": "INDEXES", "t": 3, "k": "word", "c": ["Alphabetical lists at the backs of books", "Array positions"], "tags": ["mathcs"]}
+{"a": "INDIANA", "t": 1, "k": "proper", "c": ["The Hoosier State", "Archaeologist Jones"], "tags": ["world", "film"]}
+{"a": "INDOORS", "t": 1, "k": "word", "c": ["Inside the house", "Where recess is held on a rainy day"], "tags": []}
+{"a": "INERTIA", "t": 3, "k": "word", "c": ["Tendency of a body at rest to stay at rest", "Subject of Newton's first law"], "tags": ["science"]}
+{"a": "INFERNO", "t": 3, "k": "word", "c": ["Raging fire", "First part of Dante's \"Divine Comedy\""], "tags": ["world"]}
+{"a": "INFIELD", "t": 2, "k": "word", "c": ["Baseball diamond area", "Where shortstops play"], "tags": ["sport"]}
+{"a": "INFLATE", "t": 2, "k": "word", "c": ["Pump air into", "Exaggerate, as a statistic"], "tags": []}
+{"a": "INHALED", "t": 2, "k": "word", "c": ["Breathed in", "Ate in a flash"], "tags": []}
+{"a": "INITIAL", "t": 2, "k": "word", "c": ["First", "Sign with a single letter"], "tags": []}
+{"a": "INKWELL", "t": 4, "k": "word", "c": ["Receptacle on an old school desk", "Place to dip a quill"], "tags": []}
+{"a": "INQUIRE", "t": 3, "k": "word", "c": ["Ask", "Seek information"], "tags": []}
+{"a": "INSEAMS", "t": 4, "k": "word", "c": ["Pants measurements", "Lines of stitching along the inner legs"], "tags": []}
+{"a": "INSECTS", "t": 1, "k": "word", "c": ["Ants and beetles", "Six-legged creatures"], "tags": ["science"]}
+{"a": "INSIDER", "t": 2, "k": "word", "c": ["One with privileged knowledge", "Kind of trading that is against the law"], "tags": []}
+{"a": "INSIGHT", "t": 2, "k": "word", "c": ["Deep understanding", "Aha moment's reward"], "tags": ["puzzles"]}
+{"a": "INSISTS", "t": 2, "k": "word", "c": ["Refuses to take no for an answer", "Demands firmly"], "tags": []}
+{"a": "INSPIRE", "t": 2, "k": "word", "c": ["Fill with creative energy", "Act as a muse for"], "tags": []}
+{"a": "INSTALL", "t": 2, "k": "word", "c": ["Set up, as software", "Put in, as a dishwasher"], "tags": ["mathcs"]}
+{"a": "INSTEAD", "t": 1, "k": "word", "c": ["As a substitute", "Rather"], "tags": []}
+{"a": "INTEGER", "t": 2, "k": "word", "c": ["Whole number", "-3 or 7, but not 2.5"], "tags": ["mathcs"]}
+{"a": "INTENSE", "t": 2, "k": "word", "c": ["Extreme in degree", "Like a staring contest"], "tags": []}
+{"a": "INTERIM", "t": 3, "k": "word", "c": ["Temporary, as a head coach", "Meantime"], "tags": []}
+{"a": "INTERNS", "t": 2, "k": "word", "c": ["Summer office trainees", "College students gaining work experience"], "tags": []}
+{"a": "INVERSE", "t": 3, "k": "word", "c": ["Opposite", "Subtraction, relative to addition"], "tags": ["mathcs"]}
+{"a": "INVITED", "t": 1, "k": "word", "c": ["Asked to the party", "On the guest list"], "tags": []}
+{"a": "IRELAND", "t": 1, "k": "proper", "c": ["The Emerald Isle", "Country whose capital is Dublin"], "tags": ["world", "travel"]}
+{"a": "IRONMAN", "t": 2, "k": "proper", "c": ["Tony Stark's superhero identity", "Grueling triathlon brand"], "tags": ["film", "sport"]}
+{"a": "IRONORE", "t": 3, "k": "phrase", "c": ["Hematite or magnetite", "Raw material for a steel mill"], "tags": ["science"]}
+{"a": "ISLANDS", "t": 1, "k": "word", "c": ["Maui and Oahu", "Kitchen counters in the middle of the room"], "tags": ["world", "travel"]}
+{"a": "ISOLATE", "t": 3, "k": "word", "c": ["Set apart from others", "Get alone on one side of an equation"], "tags": ["mathcs"]}
+{"a": "ISOTOPE", "t": 3, "k": "word", "c": ["Carbon-14, for one", "Atom with an unusual neutron count"], "tags": ["science"]}
+{"a": "ITALIAN", "t": 1, "k": "proper", "c": ["Language of Rome", "Sub on a deli menu"], "tags": ["world", "food"]}
+{"a": "ITEMIZE", "t": 3, "k": "word", "c": ["List one by one", "Decline the standard deduction"], "tags": []}
+{"a": "ITERATE", "t": 3, "k": "word", "c": ["Loop through, as a list", "Do over and over"], "tags": ["mathcs"]}
+{"a": "IVORIES", "t": 4, "k": "word", "c": ["Piano keys, slangily", "They get tickled"], "tags": ["music"]}
+{"a": "JACKETS", "t": 1, "k": "word", "c": ["Light coats", "Book covers"], "tags": []}
+{"a": "JACKPOT", "t": 2, "k": "word", "c": ["Top lottery prize", "Slot machine payoff"], "tags": ["puzzles"]}
+{"a": "JAGUARS", "t": 2, "k": "word", "c": ["Spotted big cats of the Americas", "Jacksonville's NFL team"], "tags": ["sport", "science"]}
+{"a": "JAMAICA", "t": 1, "k": "proper", "c": ["Island nation whose capital is Kingston", "Birthplace of reggae"], "tags": ["world", "music", "travel"]}
+{"a": "JANITOR", "t": 2, "k": "word", "c": ["School custodian", "Keeper of many keys"], "tags": []}
+{"a": "JANUARY", "t": 1, "k": "word", "c": ["First month of the year", "Month named for a two-faced Roman god"], "tags": ["world"]}
+{"a": "JASMINE", "t": 2, "k": "word", "c": ["Fragrant flower used to scent tea", "Princess of Agrabah"], "tags": ["film", "food"]}
+{"a": "JAVELIN", "t": 3, "k": "word", "c": ["Spear thrown in track and field", "Final throwing event of the decathlon"], "tags": ["sport"]}
+{"a": "JAWBONE", "t": 3, "k": "word", "c": ["Mandible", "Urge strongly through persuasion"], "tags": ["science"]}
+{"a": "JAYWALK", "t": 3, "k": "word", "c": ["Cross the street against the light", "Take a risky shortcut mid-block"], "tags": []}
+{"a": "JAZZAGE", "t": 3, "k": "proper", "c": ["The Roaring Twenties", "Era named by F. Scott Fitzgerald"], "tags": ["music", "world"]}
+{"a": "JEALOUS", "t": 2, "k": "word", "c": ["Green with envy", "Resentful of a rival"], "tags": []}
+{"a": "JERSEYS", "t": 2, "k": "word", "c": ["Numbered team shirts", "Dairy cows from a Channel Island"], "tags": ["sport"]}
+{"a": "JESTERS", "t": 3, "k": "word", "c": ["Court fools", "Wearers of caps with bells"], "tags": []}
+{"a": "JETSKIS", "t": 3, "k": "phrase", "c": ["Personal watercraft at a beach resort", "Rides that leave wakes"], "tags": ["travel", "sport"]}
+{"a": "JEWELER", "t": 2, "k": "word", "c": ["Seller of rings and necklaces", "Professional with a loupe"], "tags": []}
+{"a": "JIGSAWS", "t": 2, "k": "word", "c": ["Puzzles with interlocking pieces", "Power tools for cutting curves"], "tags": ["puzzles"]}
+{"a": "JINGLES", "t": 2, "k": "word", "c": ["Catchy tunes in commercials", "Makes a sound like keys"], "tags": ["music"]}
+{"a": "JITTERS", "t": 3, "k": "word", "c": ["Nervous feeling before a performance", "Result of too much coffee"], "tags": []}
+{"a": "JOGGERS", "t": 2, "k": "word", "c": ["People out for a morning run", "Sweatpants with cuffed ankles"], "tags": ["sport"]}
+{"a": "JOSTLED", "t": 3, "k": "word", "c": ["Bumped in a crowd", "Elbowed for position"], "tags": []}
+{"a": "JOURNAL", "t": 2, "k": "word", "c": ["Diary", "Publication for peer-reviewed research"], "tags": ["science"]}
+{"a": "JOURNEY", "t": 1, "k": "word", "c": ["Long trip", "\"Don't Stop Believin'\" band"], "tags": ["travel", "music"]}
+{"a": "JOYRIDE", "t": 3, "k": "word", "c": ["Reckless spin in a car", "Drive taken purely for thrills"], "tags": []}
+{"a": "JUGGLER", "t": 2, "k": "word", "c": ["Performer who keeps balls in the air", "Circus act with clubs or rings"], "tags": []}
+{"a": "JUKEBOX", "t": 2, "k": "word", "c": ["Coin-operated music player", "Diner fixture loaded with hits"], "tags": ["music"]}
+{"a": "JUMBLES", "t": 3, "k": "word", "c": ["Mixes up", "Scrambled word puzzles in the newspaper"], "tags": ["puzzles"]}
+{"a": "JUNIORS", "t": 2, "k": "word", "c": ["Third-year students", "Sons who share their fathers' names"], "tags": []}
+{"a": "JUPITER", "t": 1, "k": "proper", "c": ["Largest planet", "Home of the Great Red Spot"], "tags": ["science"]}
+{"a": "JUSTICE", "t": 2, "k": "word", "c": ["Fairness under the law", "Supreme Court member"], "tags": []}
+{"a": "JUSTIFY", "t": 3, "k": "word", "c": ["Give a good reason for", "Align along both margins"], "tags": ["mathcs"]}
