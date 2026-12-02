@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cam Across — privacy</title>
+<meta name="theme-color" content="#fffdf8">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="What Cam Across stores about you: nothing without an account, and only your progress with one.">
+<meta property="og:site_name" content="Cam Across">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cam Across — privacy">
+<meta property="og:url" content="https://camacross.dev/privacy">
+<meta property="og:description" content="A crossword a day, from Cam's world to the whole world.">
+<meta property="og:image" content="https://camacross.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Cam Across logo beside an empty 5×5 crossword grid: a 5×5 crossword a day">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/js/boot.js"></script>
+<link rel="canonical" href="https://camacross.dev/privacy">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/transitions.css">
+<link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+<header class="bar">
+  <a class="name" href="/" aria-label="Cam Across, today's puzzle"><span class="xw logo" aria-hidden="true" style="--cols:6;--rows:3"><b data-n="1" style="--r:1;--c:1">A</b><b class="y" data-n="2" style="--r:1;--c:2">C</b><b style="--r:1;--c:3">R</b><b style="--r:1;--c:4">O</b><b style="--r:1;--c:5">S</b><b style="--r:1;--c:6">S</b><b class="s" style="--r:2;--c:2">A</b><b class="s" style="--r:3;--c:2">M</b><b class="k" style="--r:2;--c:1"></b><b class="k" style="--r:2;--c:3"></b></span></a>
+  <nav class="nav" aria-label="Site">
+    <a class="icon" href="/" title="Today's puzzle" aria-label="Today's puzzle">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16"/></svg>
+    </a>
+    <a class="icon" href="/about" title="About" aria-label="About">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg>
+    </a>
+    <button class="icon" id="themeBtn" title="Light or dark" aria-label="Switch between light and dark">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+    </button>
+  </nav>
+</header>
+<main class="page policy">
+  <h1>Privacy</h1>
+  <p>Cam Across is a small crossword site. This page says what it stores about you.</p>
+  <h2>Without an account</h2>
+  <p>There is no tracking, no advertising and no analytics. Your letters, times and streak stay in your browser’s local storage. They never leave your device, and they are gone if you clear the browser data.</p>
+  <h2>If you sign in with Google</h2>
+  <p>Signing in is optional. It keeps your progress and times on all your devices. Nothing goes to Google until you open the sign-in window; Google then tells the site who you are.</p>
+  <p>The site stores a one-way hash of your Google account id and your progress: letters, times, solves and the log of the easter egg. It stores nothing else: no name, no email address, no photo. A cookie keeps you signed in on that device.</p>
+  <p>Your data is used only to show your own progress to you. It is not sold, shared or used for anything else. It is kept by the hosting and database providers of the site (Vercel and Upstash).</p>
+  <h2>Deleting your data</h2>
+  <p>Choose Delete synced data in the account window, from the “…” menu of a puzzle or the account row on the Archive page. The stored copy is deleted at once. Signing out keeps your progress on the device.</p>
+  <h2>Contact</h2>
+  <p>Questions go to the address on the <a href="https://github.com/bmontt/cam-across">project page</a>.</p>
+  <div class="lost-links">
+    <a class="btn primary" href="/">Today’s puzzle</a>
+    <a class="btn secondary" href="/about">About</a>
+  </div>
+</main>
+<script type="module">
+import { initPage, loadManifest } from '/js/page.js';
+import { usePalette } from '/js/theme.js';
+import { nyToday } from '/js/dates.js';
+
+initPage();
+const today = nyToday();
+loadManifest()
+  .then((m) => m.puzzles.find((p) => p.date === today)?.mood ?? null, () => null)
+  .then((mood) => usePalette(today, mood));
+</script>
+</body>
+</html>

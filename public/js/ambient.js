@@ -154,7 +154,7 @@ const loadScenes = () => (registry ||= import('./scenes/index.js'));
 
 const SQUARE = 4;
 // what the scene keeps clear of: the header's tiles and controls, the boards, lists and docks, and the text below
-const CLEAR_BOXES = '.logo > b:not(.k), .nav .icon, .toolbar .timer, .toolbar button, .toolbar .days, .stats, .lost-links, .boardwrap, .clues, .cluebar, .kbd, .months, .archive-key, .ab-text, .ab-stage';
+const CLEAR_BOXES = '.logo > b:not(.k), .nav .icon, .toolbar .timer, .toolbar button, .toolbar .days, .stats, .lost-links, .policy, .boardwrap, .clues, .cluebar, .kbd, .months, .archive-key, .ab-text, .ab-stage';
 const CLEAR_TEXT = '.dateline, main :is(h1, h2, h3, p, li):not(.clues *)';
 const CLEAR_PAD = 4; // px around an element where cells are gone (over half a cell)
 // the feather: past the clear pad the cells dissolve back in over this many px (desktop, phone), by an ordered dither with alpha and size rising together; around the header's controls it is narrower, so the band keeps its scene between them

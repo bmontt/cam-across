@@ -19,7 +19,7 @@ const pngSize = (file) => {
 };
 
 test('the pages are index, archive, about and 404', () => {
-  assert.deepEqual([...PAGES].sort(), ['404.html', 'about.html', 'archive.html', 'index.html']);
+  assert.deepEqual([...PAGES].sort(), ['404.html', 'about.html', 'archive.html', 'index.html', 'privacy.html']);
 });
 
 test('every page carries the link preview, and all pages share one image', () => {

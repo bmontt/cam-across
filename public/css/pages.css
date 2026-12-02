@@ -36,3 +36,9 @@
 .lost { text-align: center; padding-top: 12vh; }
 .lost p { margin: 0 0 24px; }
 .lost-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+
+/* the privacy page: one readable column */
+.policy { max-width: 640px; margin: 0 auto; padding-top: 6vh; }
+.policy h2 { margin: 28px 0 8px; font-size: 18px; }
+.policy p { margin: 0 0 12px; line-height: 1.55; }
+.policy .lost-links { justify-content: flex-start; margin-top: 28px; }
