@@ -105,12 +105,12 @@ flowchart LR
 | `solver.js` | The puzzle page: DOM, saved state, timer. |
 | `game.js` | The rules as pure functions (model, movement, check scope, grid state, share text). |
 | `celebrate.js` | The solve celebration and the result card. |
-| `archive.js`, `about.js` | The calendar; the storybook. |
+| `archive.js`, `about.js` | The calendar; the storybook (the scroll picks the chapter; the seasons change on a clock). |
 | `palette.js` | Holiday table, mood and everyday palettes, contrast, CSS custom properties. |
 | `theme.js` | Light or dark; puts the palette of the day on the page. |
 | `ascii.js` | Glyph engine: element-matched assemble and dissolve, sweep, burst, decode. |
 | `transitions.js` | Page-to-page hand-off. |
-| `ambient.js` | The scene engine behind the whole page: the fixed canvas, grid, clock, the depth layers and their drift, the mask around the content (it follows a scroll), presence by depth, the calm level (a contrast ceiling below the band), colours, particles, the frame rate (lower on battery, none in a hidden tab), the scene switch, the calls into a scene and the reactions to `cam:*` events. |
+| `ambient.js` | The scene engine behind the whole page: the fixed canvas, grid, clock, the depth layers and their drift, the mask around the content (it follows a scroll and its soft edge keeps its shape), the long cross-fade of the About page's seasons, presence by depth, the calm level (a contrast ceiling below the band), colours, particles, the frame rate (lower on battery, none in a hidden tab), the scene switch, the calls into a scene and the reactions to `cam:*` events. |
 | `ambient-field.js` | The WebGL renderer of glyph cells and the glyph atlas. |
 | `ambient-field-2d.js` | The Canvas 2D renderer of the same cells, for browsers without WebGL: the scene looks the same, and only the cells that changed are redrawn. |
 | `scenes/` | One scene per palette: a place seen from the side in four to six depth layers that drift at different speeds, with its reactions and its solve moment. `depth.js` holds the layer model, `kit.js` the helpers (ridges, skylines, treelines), `field.js` the crossword field. See `docs/scenes.md`. |

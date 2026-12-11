@@ -59,11 +59,12 @@ pitch of the logo's tiles (four cells to a square) and is anchored at the top le
 same on every page. What a person reads or uses is kept clear of cells: the logo, the timer and
 controls, the dateline and the text of a page, the board and its gaps, the pause screen, the clue
 list, the clue bar, the phone's dock, the archive's months and key, and the About column and stage. The
-mask keeps a strict clear of 4 px around each element and then dissolves into a feather: about 36 px
+mask keeps a strict clear of 4 px around each element (and up to half a cell more, see "Scrolling") and then dissolves into a feather: about 36 px
 around content (20 px on a phone) and 14 px around the header's controls (10 px on a phone), so the band
 stays dense between them. In the feather an ordered (Bayer) dither thins the cells while their alpha
 and, for ramp glyphs, their height rise together. The contour wobbles with a stable noise, so it is
-irregular and does not move. The vignette of presence starts inside the feather and ends 72 px past it.
+irregular. The noise and the dither are fixed to each box, not to the screen, so the edge keeps its
+shape when the box moves. The vignette of presence starts inside the feather and ends 72 px past it.
 The mask is computed when the layout changes, when a menu opens and while the page scrolls (see "Scrolling").
 `ctx.open(c, r)` gives the smooth feather field (0 over content, 1 outside it), not the dithered cover.
 The result card, the toast and the menus are opaque and sit above the canvas, so they need no mask.
@@ -344,14 +345,31 @@ export default {
 ## Scrolling
 
 The content moves under the fixed canvas, so the mask must follow it at once. The scroll handler computes
-the mask again before the next paint (it does not wait for a frame) and draws. Every cleared box is grown
-by 18 px plus three times the distance scrolled since the last mask, because the next frame moves the
-content as far again; once the page has been still for 150 ms the boxes shrink back over about a tenth
-of a second and the cells return from the content outward. The free rectangles, the margins and the
-`ctx.layout` counter do not change while the page scrolls (they wait for it to stop), and the scene is
-never blank. Pixels of the canvas inside a box that a person reads are 0 at rest and at every step of a
+the mask again before the next paint (it does not wait for a frame) and draws. Nothing grows, shrinks or
+settles back: the edges stay as they are while the page scrolls. Each box is moved onto the lattice (by
+half a cell at most) and grown by half a cell at its top and bottom, so it still holds its element, and
+the wobble of its contour and the dither of its feather are reckoned from its own top row. So the soft
+edge of a box moves with it, a whole cell at a time, and keeps its shape. (Until 2026-12 every box grew by
+the distance scrolled and shrank back when the page stopped, so the edges frayed on every scroll.) The
+free rectangles, the margins and the `ctx.layout` counter do not change while the page scrolls (they
+wait for 150 ms of stillness), and the scene is never blank. Pixels of the canvas inside a box that a person reads are 0 at rest and at every step of a
 scroll. A box is clipped to the viewport before it is counted: its top is negative while the page is
 scrolled.
+
+## The cross-fade
+
+A new `data-palette` swaps the scene through a short fade (out over 250 ms, in over 400 ms). When the
+root has `data-crossfade="<ms>"`, the swap is a cross-fade over that time instead: the engine draws the
+old scene once more with nothing kept clear, keeps that picture on a second canvas (`.ascii-ghost`, above
+the live one) and fades it out while the new scene fades in. While it fades, the picture is cleared again
+wherever the live scene is clear, so content that moves under it (a scroll) stays clear. A new grid (a
+resize) ends it at once. Reduced motion has no cross-fade: the scene changes in one frame.
+
+The About page uses it for its seasons: its own palette, then Christmas, Coffee and Harbor, in turn on a
+clock (each held for 28 s of visible time, then crossed into the next over 10 s), never on the scroll.
+Its colours blend over the same 10 s (the colours of text on a fill change at the middle). Chapter 6
+names the season on the page. Under reduced motion, or with the scene switched off, the page keeps its
+own palette.
 
 ## The scene switch
 
