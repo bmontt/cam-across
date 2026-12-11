@@ -50,10 +50,11 @@ export function initTheme() {
 /**
  * Put a palette on the page and remember it, so the next page paints with it from its first frame.
  * @param {import('./palette.js').Palette} palette
+ * @param {boolean} [remember] false for a palette that only this page shows for a while (the About page's seasons)
  */
-export function showPalette(palette) {
+export function showPalette(palette, remember = true) {
   applyPalette(palette);
-  store.set('palette', { id: palette.id, css: paletteCss(palette) });
+  if (remember) store.set('palette', { id: palette.id, css: paletteCss(palette) });
   syncGlyphColors();
   syncFavicon();
   return palette;

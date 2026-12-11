@@ -7,9 +7,10 @@
 // another at rest; 30 fps on battery that is not charging or with data saving, and a step down to 30 and 20
 // when a frame costs more than its budget; nothing while the page is hidden), the mask that keeps
 // every cell clear of what a person reads or uses (the logo, the controls, the dateline, headings and
-// text, the board, the clues, the dock, the archive and the About column; it is soft at the edges and
-// computed again when the layout changes, in the scroll handler with every box grown by the distance
-// scrolled, and when a menu opens), the colours
+// text, the board, the clues, the dock, the archive and the About column; it is soft at the edges,
+// computed again when the layout changes, in the scroll handler and when a menu opens, and its soft edge
+// is fixed to each box, so it moves with the content and does not change shape while the page
+// scrolls), the colours
 // (the page's glyph ink and the four accents of the day, read live, with light and dark themes) and a
 // capped glyph-particle system. A scene (scenes/) says what to show: it fills a layer of cells each frame,
 // may spawn particles and react to the game.
@@ -26,7 +27,9 @@
 // level, which relaxes toward the page's edges and the regions a scene lifts). A solve (and a finished
 // entry, less) lifts the whole page to full presence for a moment and lifts the calm level with it.
 //
-// The scene follows `data-palette` on the root and switches live with a short fade. Under reduced motion
+// The scene follows `data-palette` on the root and switches live with a short fade; when the root has
+// `data-crossfade="<ms>"`, the old scene instead fades out over that long while the new one fades in
+// (the About page's seasons). Under reduced motion
 // it draws one static frame and nothing drifts. The renderer is WebGL when the browser has it and Canvas 2D
 // when it has not (or when the page URL says `?renderer=2d`, or a lost WebGL context does not come back
 // within a second); `data-scene` on the root says which: `webgl`, `2d` or `off` (no canvas at all, or the
@@ -176,7 +179,7 @@ const FADE_MS = 400, SWAP_MS = 250, POWER_MS = 300; // the fade in, the swap of 
 // back up when it stays under half of it for four
 const RATE_GAP = [14, 30, 48], REST_GAP = 30, COST_BUDGET = [2, 4], COST_FRAMES = 60, COST_OVER = 1.25, COST_SPARE = 0.5, COST_DOWN = 2, COST_UP = 4;
 const LOST_MS = 1000; // a lost WebGL context that has not come back after this long is given up
-const SCROLL_MS = 150, SCROLL_GROW = 18, SCROLL_REACH = 3, SCROLL_SETTLE = 0.12; // quiet time after the last scroll before the layout counts as changed; the px that a scroll grows each cleared box by, plus this many times the distance scrolled since the last mask; the time constant (s) of the boxes shrinking back
+const SCROLL_MS = 150; // quiet time after the last scroll before the layout counts as changed
 const LIVE = 0.03; // a cell this covered counts as live
 // the page calms by depth: full presence in the band, PAGE_BASE beside and below the content, and a vignette toward it
 const PAGE_BASE = 0.6, VIGNETTE_MIN = 0.78, VIGNETTE_PX = 72, BAND_BLEND_PX = 110; // the vignette starts inside the feather and ends VIGNETTE_PX past it
@@ -351,20 +354,23 @@ export function ambient(host) {
   let W = 0, H = 0, band = 0, drop = 0, cols = 0, rows = 0, bandRows = 0, cellD = 7, dpr = 1, origin = [0, 0];
   let feather = FEATHER[0], bandFeather = BAND_FEATHER[0], letterGain = 1;
   let quality = 0, clear = new Float32Array(0), seen = '', gridKey = '', latticeKey = '', cellsKey = '', published = '', colors = null, boardCols = 5;
-  let guard = null, calmGain = null, full = null, edge = null, stat = null, data0 = null, data1 = null, mask = null, room = null, wobble = null, scaleUp = null, near = null, press = null, cover = null, coverFull = null, coverEdge = null, spanBuf = null;
+  let guard = null, calmGain = null, full = null, edge = null, stat = null, data0 = null, data1 = null, mask = null, room = null, phase = null, scaleUp = null, near = null, press = null, cover = null, coverFull = null, coverEdge = null, spanBuf = null;
   let geo = null, layer = null, scene = null, sceneFor = null, pending = null, fade = 0, fadeGoal = 1;
   let staticScene = null, staticLayout = -1, staticDark = false, staticAt = 0, staticSolved = 0;
   let stack = null, rowPress = null, rowGuard = null, calmSig = ''; // a layered scene's depth layers, and the presence and calm level of each row
   const held = { tint: 0, hot: 0, facing: 0 }; // what `quieten` leaves of a cell's accent, crest and light
   let particles = [], spawnDebt = 0, calmGoal = 0, solvedGoal = 0, surge = 0, surgeHold = 0;
-  let scrolling = false, scrollTimer = 0, growPx = 0, scrollAt = scrollY; // growPx: how far each cleared box is grown, in px, while the page scrolls and as it settles back
+  let scrolling = false, scrollTimer = 0;
+  // the cross-fade of the About page's seasons: the old scene's last picture (`shot`, drawn with nothing kept clear) shows in `ghost`, cleared
+  // again wherever the live scene is clear, and fades out over `ghostMs` while the new scene fades in over the same time
+  let crossMs = 0, swapIn = FADE_MS, ghost = null, shot = null, veilCells = null, ghostLeft = 0, ghostMs = 0;
   const cap = () => Math.ceil((scene?.particles?.max ?? 0) * PARTICLE_SHARE[quality]);
 
   // ── what the scene keeps clear of: boxes [x0, y0, x1, y1, kind] in canvas px, kind 0 the header's, 1 content, 2 the dock ──
   const collect = () => {
     const o = c.getBoundingClientRect(), list = [];
     const add = (r, el) => {
-      const x0 = r.left - o.left - CLEAR_PAD, y0 = r.top - o.top - CLEAR_PAD - growPx, x1 = r.right - o.left + CLEAR_PAD, y1 = r.bottom - o.top + CLEAR_PAD + growPx;
+      const x0 = r.left - o.left - CLEAR_PAD, y0 = r.top - o.top - CLEAR_PAD, x1 = r.right - o.left + CLEAR_PAD, y1 = r.bottom - o.top + CLEAR_PAD;
       if (r.width < 1 || r.height < 1 || x1 < -feather || y1 < -feather || x0 > o.width + feather || y0 > o.height + feather) return;
       list.push(x0, y0, x1, y1, el.closest('.bar') ? 0 : el.matches('.kbd') ? 2 : 1);
     };
@@ -403,13 +409,12 @@ export function ambient(host) {
       full = makeLayer(cols, rows); edge = makeLayer(cols, bandRows); stat = null; staticScene = null;
       rowPress = new Float32Array(rows); rowGuard = new Float32Array(rows);
       data0 = new Uint8Array(cols * rows * 4); data1 = new Uint8Array(cols * rows * 4);
-      guard = new Float32Array(cols * rows); mask = new Float32Array(cols * rows); room = new Float32Array(cols * rows); wobble = new Float32Array(cols * rows); scaleUp = new Float32Array(cols * rows); near = new Float32Array(cols * rows); press = new Float32Array(cols * rows);
+      guard = new Float32Array(cols * rows); mask = new Float32Array(cols * rows); room = new Float32Array(cols * rows); phase = new Uint8Array(cols * rows); scaleUp = new Float32Array(cols * rows); near = new Float32Array(cols * rows); press = new Float32Array(cols * rows);
       coverFull = new Float32Array(cols * rows); coverEdge = new Float32Array(cols * bandRows);
       spanBuf = new Int32Array(rows * (cols + 1));
     }
     if (shifted) {
       stack = null;
-      for (let q = 0; q < rows; q++) for (let k = 0; k < cols; k++) wobble[q * cols + k] = noise(xOfCol(k), yOfRow(q));
       const look = { cols, rows, cell: cellD, origin, mono: cssVar('--mono') || 'monospace' };
       renderer.layout(look);
       const share = (v) => Math.max(1, v / GLYPH_REF) ** GLYPH_POWER;
@@ -434,19 +439,24 @@ export function ambient(host) {
     seen = collect();
     // per cell: how open it is (0 on a cleared box, rising smoothly over the feather, whose width wobbles with the noise), and how far content is (for the vignette)
     room.fill(1); near.fill(feather + VIGNETTE_PX);
-    const xs = Float32Array.from({ length: cols }, (_, q) => xOfCol(q));
+    const xs = Float32Array.from({ length: cols }, (_, q) => xOfCol(q)), h = cellD / dpr;
     for (let k = 0; k < clear.length; k += 5) {
-      const x0 = clear[k], y0 = clear[k + 1], x1 = clear[k + 2], y1 = clear[k + 3], content = clear[k + 4] > 0, width = content ? feather : bandFeather;
-      const reach = content ? feather + VIGNETTE_PX : width * (1 + FEATHER_JITTER);
+      // a box is moved onto the lattice (by half a cell at most) and grown by half a cell at its top and bottom, so it still holds its element, and its
+      // soft edge (the wobble of the contour and the dither that thins it) is reckoned from its own top row: while the page scrolls the edge moves
+      // with the box, a whole cell at a time, and keeps its shape. The wobble of a box also takes its size, so two boxes do not share one contour
+      const u = (clear[k + 1] * dpr - origin[1]) / cellD, anchor = Math.round(u), shift = (anchor - u) * h;
+      const x0 = clear[k], y0 = clear[k + 1] + shift - h / 2, x1 = clear[k + 2], y1 = clear[k + 3] + shift + h / 2, content = clear[k + 4] > 0, width = content ? feather : bandFeather;
+      const reach = content ? feather + VIGNETTE_PX : width * (1 + FEATHER_JITTER), seed = (Math.round(x1 - x0) * 7 + Math.round(y1 - y0) * 13) % 997, most = width * (1 + FEATHER_JITTER);
       const c0 = Math.max(0, Math.floor(((x0 - reach) * dpr - origin[0]) / cellD)), c1 = Math.min(cols - 1, Math.ceil(((x1 + reach) * dpr - origin[0]) / cellD));
       const r0 = Math.max(0, Math.floor(((y0 - reach) * dpr - origin[1]) / cellD)), r1 = Math.min(rows - 1, Math.ceil(((y1 + reach) * dpr - origin[1]) / cellD));
       for (let r = r0; r <= r1; r++) {
-        const y = yOfRow(r), dy = Math.max(y0 - y, 0, y - y1);
+        const y = yOfRow(r), dy = Math.max(y0 - y, 0, y - y1), rel = r - anchor;
         for (let q = c0; q <= c1; q++) {
           const x = xs[q], dx = Math.max(x0 - x, 0, x - x1), d = Math.sqrt(dx * dx + dy * dy), i = r * cols + q;
-          const open = smooth(0, 1, d / (width * (1 + FEATHER_JITTER * wobble[i])));
-          if (open < room[i]) room[i] = open;
           if (content && d < near[i]) near[i] = d;
+          if (d >= most || room[i] === 0) continue;
+          const open = d <= 0 ? 0 : smooth(0, 1, d / (width * (1 + FEATHER_JITTER * noise(x + seed, rel * h))));
+          if (open < room[i]) { room[i] = open; phase[i] = rel & 3; }
         }
       }
     }
@@ -455,13 +465,13 @@ export function ambient(host) {
       for (let q = 0; q < cols; q++, i++) {
         const open = room[i];
         if (open >= 1) { mask[i] = scaleUp[i] = 1; continue; }
-        const stays = open > 0 && open * DITHER_GAIN > bayer(q, r);
+        const stays = open > 0 && open * DITHER_GAIN > bayer(q, phase[i]);
         mask[i] = stays ? ALPHA_MIN + (1 - ALPHA_MIN) * open : 0;
         scaleUp[i] = SIZE_MIN + (1 - SIZE_MIN) * open;
       }
     }
-    // while the page scrolls only the mask follows: the grown boxes would move the free rectangles and the margins
-    if (growPx === 0 || !geo) {
+    // while the page scrolls only the mask follows: the free rectangles and the margins wait for it to stop
+    if (!scrolling || !geo) {
       // the rows that lie wholly in the band, and the biggest stretches of them that nothing covers
       const lower = (band * dpr - origin[1]) / cellD, top = Math.ceil(-origin[1] / cellD), bottom = Math.min(Math.floor(lower) - 1, rows - 1);
       const last = Math.floor((H * dpr - origin[1]) / cellD) - 1;
@@ -509,7 +519,7 @@ export function ambient(host) {
     }
     // a count that scenes compare: it moves with the layout, and waits for a scroll to stop
     const key = [gridKey, seen].join('|');
-    if (key !== published && !scrolling && growPx === 0) { ctx.layout++; published = key; }
+    if (key !== published && !scrolling) { ctx.layout++; published = key; }
     Object.assign(ctx, {
       cols, cell: cellD / dpr, width: W, band, lines: [(origin[0] + cellD / 2) / dpr, (origin[1] + cellD / 2) / dpr],
       top: geo.top, bottom: geo.bottom, fade: geo.fade, free: geo.free,
@@ -604,7 +614,30 @@ export function ambient(host) {
     seeing();
     if (regrid && scene) scene.init?.(ctx);
     settle();
+    if (ghostLeft > 0) { if (regrid) dropGhost(); else veil(); }
   };
+
+  // the old scene's picture in the cross-fade, cleared again where the live scene is clear now (the content may have moved under it)
+  let veilImg = null;
+  const veil = () => {
+    if (!ghost) { ghost = makeCanvas(); ghost.classList.add('ascii-ghost'); }
+    if (ghost.previousSibling !== c) c.after(ghost);
+    if (ghost.width !== shot.width || ghost.height !== shot.height) { ghost.width = shot.width; ghost.height = shot.height; }
+    veilCells ||= document.createElement('canvas');
+    if (veilCells.width !== cols || veilCells.height !== rows) { veilCells.width = cols; veilCells.height = rows; veilImg = null; }
+    const v = veilCells.getContext('2d');
+    veilImg ||= v.createImageData(cols, rows);
+    for (let i = 0, m = cols * rows, px = veilImg.data; i < m; i++) px[i * 4 + 3] = byte(mask[i]);
+    v.putImageData(veilImg, 0, 0);
+    const g = ghost.getContext('2d');
+    g.globalCompositeOperation = 'copy';
+    g.drawImage(shot, 0, 0);
+    g.globalCompositeOperation = 'destination-in';
+    g.imageSmoothingEnabled = false;
+    g.drawImage(veilCells, origin[0], origin[1], cols * cellD, rows * cellD);
+    g.globalCompositeOperation = 'source-over';
+  };
+  const dropGhost = () => { ghostLeft = 0; if (ghost) ghost.style.display = 'none'; };
 
   // ── colours: from the page's variables and the palette of the day ──
   const readColors = () => {
@@ -638,7 +671,26 @@ export function ambient(host) {
     const next = sceneFor(root.dataset.palette);
     if (next === (pending || scene)) return;
     if (still || !scene) { activate(next); fadeGoal = 1; if (still) draw(performance.now(), 0, true); return; }
-    pending = next; fadeGoal = 0;
+    const ms = +root.dataset.crossfade || 0;
+    pending = next;
+    if (ms > 0 && fade > 0) crossMs = ms; else fadeGoal = 0;
+  };
+
+  // the start of a cross-fade: the old scene is drawn once more with nothing kept clear and kept as a picture, and the new scene comes in at no strength
+  const cross = (now, started) => {
+    const ms = crossMs;
+    crossMs = 0;
+    mask.fill(1); scaleUp.fill(1); settle();
+    draw(now, started, false, true);
+    shot ||= document.createElement('canvas');
+    shot.width = c.width; shot.height = c.height;
+    shot.getContext('2d').drawImage(c, 0, 0);
+    layoutPage();
+    activate(pending);
+    pending = null;
+    fade = 0; fadeGoal = 1; swapIn = ghostMs = ms; ghostLeft = 1;
+    veil();
+    ghost.style.opacity = power; ghost.style.display = '';
   };
 
   // raise the page toward full presence for a reaction: `[strength, seconds held]`
@@ -777,14 +829,14 @@ export function ambient(host) {
     return strength;
   };
 
-  const draw = (now, started, frameStill) => {
+  const draw = (now, started, frameStill, quiet = false) => {
     if (!scene) return;
     if (!colors) readColors();
     const lit = compose(frameStill);
     const alpha = (still ? 0.85 : Math.min((now - started) / FADE_MS, 1) * fade * (1 - 0.5 * ctx.calm)) * power;
     const planes = scene.layers ? { planes: planesOf(), calm: [CALM_TINT, CALM_HOT], surge: ctx.surge, key: colors.key } : {};
     renderer.draw({ data0, data1, alpha, solved: ctx.solved, lit, dark: colors.dark, ink: colors.ink, hot: colors.hot, acc: colors.acc, ...planes });
-    c.dispatchEvent(frameEvent);
+    if (!quiet) c.dispatchEvent(frameEvent);
   };
 
   // a WebGL context that is lost and stays lost is replaced by a Canvas 2D canvas; the lattice is laid out again on it
@@ -813,16 +865,14 @@ export function ambient(host) {
     let resizing = 0;
     addEventListener('resize', () => { if (!enabled) return; cancelAnimationFrame(resizing); resizing = requestAnimationFrame(sizeUp); });
     // the content moves under a fixed canvas, so the cells that were clear of it are not any more. A scroll event lays the mask out again at
-    // once, before the next paint, with every cleared box grown by the distance scrolled (twice over: the next frame moves as far again),
-    // and draws; the boxes shrink back to their size over a third of a second once the scrolling stops, and the cells return from the
-    // content outward
+    // once, before the next paint, and draws. Nothing grows or settles back: each box's soft edge moves with it and keeps its shape. The free
+    // rectangles, the margins and the layout counter wait until the scrolling stops
     let drawNow = () => {};
     addEventListener('scroll', () => {
       if (!enabled) return;
-      growPx = SCROLL_GROW + SCROLL_REACH * Math.abs(scrollY - scrollAt); scrollAt = scrollY;
       scrolling = true;
       clearTimeout(scrollTimer);
-      scrollTimer = setTimeout(() => { scrolling = false; if (still) { growPx = 0; sizeUp(); } }, SCROLL_MS);
+      scrollTimer = setTimeout(() => { scrolling = false; sizeUp(); }, SCROLL_MS);
       fit();
       drawNow();
     }, { passive: true });
@@ -877,7 +927,11 @@ export function ambient(host) {
     listen('word', () => { raise(SURGE_WORD); });
     for (const name of ['check', 'reveal']) listen(name);
     inject = (kind, detail) => { if (extras.has(kind)) tell(kind, detail); };
-    new MutationObserver(() => { colors = null; requestAnimationFrame(() => { readColors(); follow(); }); }).observe(root, { attributes: true, attributeFilter: ['data-palette', 'data-theme'] });
+    new MutationObserver(() => {
+      const dark = ctx.dark;
+      colors = null;
+      requestAnimationFrame(() => { readColors(); if (ctx.dark !== dark) dropGhost(); follow(); }); // the old scene's picture has the old theme's colours
+    }).observe(root, { attributes: true, attributeFilter: ['data-palette', 'data-theme'] });
 
     // ── the loop: the rate follows the scene, the power and the cost; nothing while hidden or off ──
     const started = performance.now();
@@ -900,11 +954,11 @@ export function ambient(host) {
     };
     let last = 0, sinceColors = 0, slow = 0, drawn = 0, alive = true;
     const frame = (now) => {
-      if (!enabled && power <= 0) { c.style.display = 'none'; root.dataset.scene = 'off'; alive = false; return; }
+      if (!enabled && power <= 0) { c.style.display = 'none'; root.dataset.scene = 'off'; dropGhost(); alive = false; return; }
       requestAnimationFrame(frame);
       if (document.hidden) { last = 0; return; }
       if (!scene) return;
-      const moving = growPx > 0 || Math.abs(calmGoal - ctx.calm) > 0.01 || Math.abs(solvedGoal - ctx.solved) > 0.01 || surge > 0 || fade < 1 || pending || power !== powerGoal;
+      const moving = ghostLeft > 0 || Math.abs(calmGoal - ctx.calm) > 0.01 || Math.abs(solvedGoal - ctx.solved) > 0.01 || surge > 0 || fade < 1 || pending || power !== powerGoal;
       const busy = moving || scene.busy?.(), gap = last ? now - last : 0, pace = RATE_GAP[Math.max(saver ? 1 : 0, costStep)];
       const wanted = scene.layers || busy ? pace : Math.max(REST_GAP, pace);
       if (last && gap < wanted) return;
@@ -923,8 +977,13 @@ export function ambient(host) {
       ctx.dt = dt * (1 - 0.96 * ctx.calm * (1 - solvedGoal)); ctx.time += ctx.dt;
       if (surgeHold > 0) surgeHold -= dt; else surge = Math.max(0, surge - dt);
       ctx.surge = surge;
-      if (!scrolling && growPx > 0) { growPx = growPx < 1 ? 0 : growPx * Math.exp(-dt / SCROLL_SETTLE); fit(); }
-      fade = clamp(fade + ((dt * 1000) / (fadeGoal ? FADE_MS : SWAP_MS)) * (fadeGoal ? 1 : -1), 0, 1);
+      if (pending && crossMs) cross(now, started);
+      fade = clamp(fade + ((dt * 1000) / (fadeGoal ? swapIn : SWAP_MS)) * (fadeGoal ? 1 : -1), 0, 1);
+      if (fade === 1) swapIn = FADE_MS;
+      if (ghostLeft > 0) {
+        ghostLeft = Math.max(0, ghostLeft - (dt * 1000) / ghostMs);
+        if (ghostLeft > 0) ghost.style.opacity = ghostLeft * power; else dropGhost();
+      }
       power = powerGoal > power ? Math.min(powerGoal, power + (dt * 1000) / POWER_MS) : Math.max(powerGoal, power - (dt * 1000) / POWER_MS);
       if (pending && fade === 0) { activate(pending); pending = null; fadeGoal = 1; }
       const p = scene.particles;

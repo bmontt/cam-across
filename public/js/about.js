@@ -9,11 +9,17 @@
 //   leave()       optional: undo what the scene did outside `root`
 // What a scene starts (timers, glyph overlays) goes through `live`, which the controller clears on
 // every change, so nothing runs for a chapter that is not active.
+//
+// The scroll picks the chapter, never the colours: the page's seasons (its own palette and three
+// others) take turns on a clock, each held for a long while and crossed into the next over seconds,
+// so a fast scroll up and down the page changes nothing behind it.
 import { initPage, loadManifest } from './page.js';
 import { usePalette, showPalette } from './theme.js';
+import { store } from './store.js';
+import { setPalette } from './ascii.js';
 import { nyToday, weekdayOf, longDate, fmtTime } from './dates.js';
 import { assemble, dissolve, decode, cellRand, reduced } from './ascii.js';
-import { paletteById } from './palette.js';
+import { paletteById, paletteCss } from './palette.js';
 import { accessoryOf } from './accessories.js';
 import { createRail } from './rail.js';
 import { WAS_WRONG, buildModel, entryAt, turn, isFull, nextEntry, landingCell, helpText, shareText } from './game.js';
@@ -30,6 +36,8 @@ const BATCH = 64;
 const GATES = ['no junk', 'no repeats', 'no giveaways', '1 name at most', '3 S at most', 'fair crossings'];
 /** Three palettes for the scene chapter: a holiday, a mood, an everyday palette. */
 const PREVIEWS = ['christmas', 'mood-food', 'day-harbor'];
+/** The seasons: how long one stays on the page (visible time), and how long the page takes to cross into the next. */
+const SEASON_HOLD_MS = 28000, SEASON_CROSS_MS = 10000;
 /** Width over height of the strip that copies the header's canvas on the stage. */
 const BAND_RATIO = 3.2;
 const SOURCES = { holiday: 'a holiday', mood: 'the mood of its answers', day: 'an everyday palette' };
@@ -190,6 +198,77 @@ function column(...parts) {
 }
 
 const LOGO = '<span class="xw ab-logo" style="--cols:6;--rows:3"><b data-n="1" style="--r:1;--c:1">A</b><b class="y" data-n="2" style="--r:1;--c:2">C</b><b style="--r:1;--c:3">R</b><b style="--r:1;--c:4">O</b><b style="--r:1;--c:5">S</b><b style="--r:1;--c:6">S</b><b class="s" style="--r:2;--c:2">A</b><b class="s" style="--r:3;--c:2">M</b><b class="k" style="--r:2;--c:1"></b><b class="k" style="--r:2;--c:3"></b></span>';
+
+// ── seasons ──────────────────────────────────────────────────────────────────
+
+/** A hex colour `t` of the way from `a` to `b`. */
+function mixHex(a, b, t) {
+  const ch = (h, k) => parseInt(h.slice(1 + 2 * k, 3 + 2 * k), 16);
+  return `#${[0, 1, 2].map((k) => Math.round(ch(a, k) + (ch(b, k) - ch(a, k)) * t).toString(16).padStart(2, '0')).join('')}`;
+}
+
+/** One theme of a palette `t` of the way to another: fills blend, the colours of text on them (`on…`) change at the middle. */
+function mixTheme(a, b, t) {
+  const out = {};
+  for (const [key, v] of Object.entries(b)) {
+    if (Array.isArray(v)) out[key] = v.map((c, i) => mixHex(a[key][i], c, t));
+    else if (typeof v === 'string' && v.startsWith('#')) out[key] = key.startsWith('on') ? (t < 0.5 ? a[key] : v) : mixHex(a[key], v, t);
+    else out[key] = v;
+  }
+  return out;
+}
+
+/**
+ * The page's seasons: its own palette first, then the scene chapter's three, in turn on a clock that
+ * counts only while the page is visible. The root's `data-crossfade` makes the scene engine cross the
+ * old scene into the new one over SEASON_CROSS_MS, and the page's colours blend over the same time.
+ * Under reduced motion, or with the scene switched off, the page keeps its own palette.
+ */
+const seasons = {
+  list: [],
+  at: 0,
+  listeners: new Set(),
+  get current() { return this.list[this.at]; },
+  /** Call `fn(palette)` at each change; returns the way to stop. */
+  watch(fn) { this.listeners.add(fn); return () => this.listeners.delete(fn); },
+  start() {
+    const root = document.documentElement;
+    const home = paletteById(root.dataset.palette);
+    this.list = [home, ...PREVIEWS.map(paletteById).filter((p) => p && p.id !== home?.id)].filter(Boolean);
+    if (reduced() || store.get('scene', 'on') === 'off' || this.list.length < 2) return;
+    root.dataset.crossfade = SEASON_CROSS_MS;
+    let due = SEASON_HOLD_MS, since = 0, timer = 0;
+    const arm = () => { clearTimeout(timer); since = performance.now(); timer = setTimeout(turn, due); };
+    const pause = () => { clearTimeout(timer); due = Math.max(0, due - (performance.now() - since)); };
+    const turn = () => {
+      const from = this.current;
+      this.at = (this.at + 1) % this.list.length;
+      this.cross(from, this.current);
+      due = SEASON_HOLD_MS + SEASON_CROSS_MS;
+      arm();
+    };
+    document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); else arm(); });
+    if (!document.hidden) arm();
+  },
+  /** Blend the page's colours from one palette to the next; the scene engine crosses the scenes in step. */
+  cross(from, to) {
+    const style = document.getElementById('ca-palette');
+    const accents = to[document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'].accents;
+    document.documentElement.dataset.palette = to.id; // the engine starts the cross-fade of the scenes
+    setPalette([...accents]); // the new scene comes in with its own accents
+    this.listeners.forEach((fn) => fn(to));
+    let t = 0, last = 0;
+    const step = (now) => {
+      t = Math.min(1, t + (last ? Math.min(now - last, 100) : 0) / SEASON_CROSS_MS);
+      last = now;
+      if (t < 1 && style) {
+        style.textContent = paletteCss({ light: mixTheme(from.light, to.light, t), dark: mixTheme(from.dark, to.dark, t) });
+        requestAnimationFrame(step);
+      } else showPalette(to, false); // the exact colours, the glyph accents and the tab icon
+    };
+    requestAnimationFrame(step);
+  },
+};
 
 // ── scenes ───────────────────────────────────────────────────────────────────
 
@@ -430,9 +509,10 @@ const made = {
 };
 
 /**
- * 6. The page steps through a holiday, a mood and an everyday palette, and the stage shows what the
- * top of the page does: the engine's canvas fires `frame` after each draw, and the stage copies its
- * top part (the header band) into a small strip. The page's own palette comes back when the chapter ends.
+ * 6. The stage names the season on the page (its own palette, then a holiday, a mood and an everyday
+ * palette, on the seasons' clock) and shows what the top of the page does: the engine's canvas fires
+ * `frame` after each draw, and the stage copies its top part (the header band) into a small strip,
+ * with the old scene's picture on it while the page crosses into the next season.
  */
 const palette = {
   enter(root) {
@@ -463,7 +543,14 @@ const palette = {
         const w = Math.round(strip.clientWidth * (devicePixelRatio || 1)), h = Math.round((w * sh) / sw);
         if (strip.width !== w || strip.height !== h) { strip.width = w; strip.height = h; }
         g.clearRect(0, 0, w, h);
-        g.drawImage(field, Math.round((field.width - sw) / 2), 0, sw, sh, 0, 0, w, h);
+        const sx = Math.round((field.width - sw) / 2);
+        const ghost = document.querySelector('.ascii-ghost');
+        if (ghost && ghost.style.display !== 'none' && ghost.width === field.width) {
+          g.globalAlpha = +ghost.style.opacity || 0;
+          g.drawImage(ghost, sx, 0, sw, sh, 0, 0, w, h);
+          g.globalAlpha = 1;
+        }
+        g.drawImage(field, sx, 0, sw, sh, 0, 0, w, h);
       };
       this.field = field;
       field.addEventListener('frame', this.copy);
@@ -478,25 +565,19 @@ const palette = {
     second.cells.forEach((i) => { if (!view.cells[i].classList.contains('ab-done')) view.letter(i, i < cursor ? model.cells[i].sol : ''); });
     view.focus(cursor, second.cells);
 
-    this.home = paletteById(document.documentElement.dataset.palette);
-    this.name = name;
-    this.source = source;
-    this.accessory = accessory;
-    this.index = -1;
-  },
-  progress(p) {
-    const index = Math.min(PREVIEWS.length - 1, Math.floor(p * PREVIEWS.length));
-    if (index === this.index) return;
-    this.index = index;
-    const chosen = showPalette(paletteById(PREVIEWS[index]));
-    this.name.textContent = chosen.name;
-    this.source.textContent = SOURCES[chosen.source];
-    this.accessory.textContent = `Accessory: ${accessoryOf(chosen.id)?.name ?? 'none'}`;
+    const label = (chosen) => {
+      if (!chosen) return;
+      name.textContent = chosen.name;
+      source.textContent = SOURCES[chosen.source];
+      accessory.textContent = `Accessory: ${accessoryOf(chosen.id)?.name ?? 'none'}`;
+    };
+    label(seasons.current);
+    this.unwatch = seasons.watch(label);
   },
   leave() {
     this.field?.removeEventListener('frame', this.copy);
     this.field = null;
-    if (this.home) showPalette(this.home);
+    this.unwatch?.();
   },
 };
 
@@ -695,6 +776,7 @@ async function main() {
   const today = nyToday();
   app.manifest = await loadManifest().catch(() => null);
   usePalette(today, app.manifest?.puzzles.find((p) => p.date === today)?.mood ?? null);
+  seasons.start();
   if (app.manifest) {
     app.puzzle = await fetch(`/puzzles/${app.manifest.launch}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   }
